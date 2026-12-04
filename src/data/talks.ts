@@ -14,6 +14,16 @@ export const talks: Talk[] = [
     topics: ['Chaos Engineering', 'Spring Boot', 'Resilience', 'Java', 'Testing'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'delivered',
+    links: [
+      {
+        label: { en: 'Github', fr: 'Github' },
+        url: 'https://github.com/ErwanLT/chaos-monkey-application',
+      },
+      {
+        label: { en: 'Article', fr: 'Article' },
+        url: 'https://www.sfeir.dev/back/application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience/'
+      }
+    ],
     references: [
       { label: 'Tremplin devQuest', url: 'https://www.youtube.com/watch?v=u3J6q4bj9Zc' },
       { label: 'JUG Summer Camp 2025', url: 'https://youtu.be/KoZB4NWN7_c?si=6iVyb53oApqTiL0J' },
