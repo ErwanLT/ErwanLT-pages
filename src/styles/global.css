@@ -1939,7 +1939,7 @@ main {
 
 .talk-card__meta {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 1rem;
   margin: 1.2rem 0 0;
   padding-top: 1.1rem;
@@ -1958,6 +1958,102 @@ main {
   margin: 0.2rem 0 0;
   font-size: 0.8rem;
   color: var(--ink-soft);
+}
+
+.talk-card__section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--line);
+}
+
+.talk-card__section .mono-label {
+  margin-bottom: 0.55rem;
+}
+
+.talk-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+
+.talk-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.talk-link:hover {
+  text-decoration: underline;
+}
+
+.talk-references {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+}
+
+.talk-references li {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.talk-references a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 95, 74, 0.35);
+  text-underline-offset: 3px;
+}
+
+.talk-references a:hover {
+  color: var(--accent);
+}
+
+.kit-links {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+
+.kit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.kit-link:hover span {
+  text-decoration: underline;
+}
+
+.kit-link svg {
+  flex-shrink: 0;
+}
+
+.badge--delivered {
+  color: #8a4b12;
+  border-color: rgba(138, 75, 18, 0.25);
+  background: rgba(198, 106, 31, 0.08);
+}
+
+:root[data-theme='dark'] .badge--delivered {
+  color: #f0b06a;
+  border-color: rgba(240, 176, 106, 0.28);
+  background: rgba(240, 176, 106, 0.08);
+}
+
+:root[data-theme='dark'] .talk-references a {
+  text-decoration-color: rgba(122, 199, 168, 0.35);
 }
 
 /* --------------------------------------------------------------------------

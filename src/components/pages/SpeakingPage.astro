@@ -18,17 +18,22 @@ const copy = {
     eyebrow: 'Speaking',
     title: 'Talks about systems that bend — and do not break.',
     lede:
-      'I speak in English and French. The topics below are proposals, not a list of confirmed events.',
-    note: 'Current status',
+      'I speak in French and English. Below are the talks I give or propose, with the material and references when they exist.',
+    note: 'Speaker kit',
     noteBody:
-      'This page currently lists proposed topics rather than confirmed events. These proposals are available for meetups, conferences, internal events and podcasts. If one fits your programme, LinkedIn is the best way to start the conversation.',
+      'Need a bio, a portrait or an abstract for your programme? The speaker kits gather everything in one place.',
     bioLabel: 'Speaker bio',
     bio: 'Erwan Le Tutour is a Java backend engineer at SFEIR, creator and maintainer of Quarkus Goblin, and a technical writer. He favours live demos, concrete failure modes and the trade-offs behind resilience decisions.',
     formats: 'Formats',
     formatItems: ['Conference talk (30–45 min)', 'Deep-dive workshop', 'Internal tech talk', 'Podcast or written interview'],
+    kitEn: 'Speaker kit (English)',
+    kitFr: 'Speaker kit (French)',
     languagesLabel: 'Languages',
     duration: 'Duration',
     topicsLabel: 'Topics',
+    linksLabel: 'Links',
+    referencesLabel: 'References',
+    watch: 'Watch',
     ctaTitle: 'Have a programme in mind?',
     ctaBody:
       'Tell me the audience, the format and the level of depth you need. I can adapt an abstract, propose a live demo and prepare a slide outline.',
@@ -38,17 +43,22 @@ const copy = {
     eyebrow: 'Conférences',
     title: 'Des systèmes qui plient — sans casser.',
     lede:
-      'Je parle en français et en anglais. Les sujets ci-dessous sont des propositions, pas une liste d’événements confirmés.',
-    note: 'Statut actuel',
+      'Je parle en français et en anglais. Voici les talks que je donne ou propose, avec le matériel et les références lorsqu’ils existent.',
+    note: 'Kit conférencier',
     noteBody:
-      'Cette page liste pour l’instant des sujets proposés, pas des événements confirmés. Ces propositions sont disponibles pour des meetups, des conférences, des événements internes et des podcasts. Si l’un d’eux correspond à votre programme, LinkedIn est le meilleur point de départ.',
+      'Besoin d’une bio, d’un portrait ou d’un résumé pour votre programme ? Les kits conférencier regroupent tout au même endroit.',
     bioLabel: 'Bio conférencier',
     bio: 'Erwan Le Tutour est ingénieur backend Java chez SFEIR, créateur et mainteneur de Quarkus Goblin, et auteur technique. Il privilégie les démos en direct, les modes de panne concrets et les compromis derrière les décisions de résilience.',
     formats: 'Formats',
     formatItems: ['Conférence (30–45 min)', 'Atelier approfondi', 'Tech talk interne', 'Podcast ou entretien écrit'],
+    kitEn: 'Kit conférencier (anglais)',
+    kitFr: 'Kit conférencier (français)',
     languagesLabel: 'Langues',
     duration: 'Durée',
     topicsLabel: 'Sujets',
+    linksLabel: 'Liens',
+    referencesLabel: 'Références',
+    watch: 'Voir',
     ctaTitle: 'Un programme en tête ?',
     ctaBody:
       'Précisez le public, le format et le niveau de profondeur souhaité. Je peux adapter un résumé, proposer une démo en direct et préparer un plan de slides.',
@@ -73,6 +83,16 @@ const statusLabel = (status: string) =>
     <div class="side-card">
       <p class="mono-label">{t.note}</p>
       <p>{t.noteBody}</p>
+      <div class="kit-links">
+        <a class="kit-link" href={withBase('/speaker-kit-fr.pdf')} download>
+          <Icon name="arrow-down" size={14} />
+          <span>{t.kitFr}</span>
+        </a>
+        <a class="kit-link" href={withBase('/speaker-kit-en.pdf')} download>
+          <Icon name="arrow-down" size={14} />
+          <span>{t.kitEn}</span>
+        </a>
+      </div>
     </div>
 
     <div class="side-card">
@@ -89,7 +109,7 @@ const statusLabel = (status: string) =>
         <article class="talk-card">
           <div class="talk-card__head">
             <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
-            <span class="badge badge--status">{statusLabel(talk.status)}</span>
+            <span class:list={['badge', 'badge--status', talk.status === 'delivered' && 'badge--delivered']}>{statusLabel(talk.status)}</span>
           </div>
           <h2>{talk.title[lang]}</h2>
           <p class="talk-card__abstract">{talk.abstract[lang]}</p>
@@ -98,15 +118,49 @@ const statusLabel = (status: string) =>
               <dt>{t.languagesLabel}</dt>
               <dd>{talk.languages[lang].join(' · ')}</dd>
             </div>
-            <div>
-              <dt>{t.duration}</dt>
-              <dd>{talk.duration}</dd>
-            </div>
+            {talk.duration && (
+              <div>
+                <dt>{t.duration}</dt>
+                <dd>{talk.duration}</dd>
+              </div>
+            )}
             <div>
               <dt>{t.topicsLabel}</dt>
               <dd>{talk.topics.join(' · ')}</dd>
             </div>
           </dl>
+
+          {talk.links && talk.links.length > 0 && (
+            <div class="talk-card__section">
+              <p class="mono-label">{t.linksLabel}</p>
+              <div class="talk-card__links">
+                {talk.links.map((link) => (
+                  <a class="talk-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                    {link.label[lang]} <Icon name="arrow-up-right" size={13} />
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {talk.references && talk.references.length > 0 && (
+            <div class="talk-card__section">
+              <p class="mono-label">{t.referencesLabel}</p>
+              <ul class="talk-references">
+                {talk.references.map((ref) => (
+                  <li>
+                    {ref.url ? (
+                      <a href={ref.url} target="_blank" rel="noopener noreferrer">
+                        {ref.label} <Icon name="arrow-up-right" size={12} />
+                      </a>
+                    ) : (
+                      <span>{ref.label}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </article>
       ))
     }

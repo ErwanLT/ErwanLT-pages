@@ -52,6 +52,16 @@ export interface Project {
   relatedArticles: string[];
 }
 
+export interface TalkLink {
+  label: Localized;
+  url: string;
+}
+
+export interface TalkReference {
+  label: string;
+  url?: string;
+}
+
 export interface Talk {
   id: string;
   title: Localized;
@@ -59,7 +69,9 @@ export interface Talk {
   topics: string[];
   languages: Localized<string[]>;
   status: 'proposed' | 'accepted' | 'delivered';
-  duration: string;
+  duration?: string;
+  links?: TalkLink[];
+  references?: TalkReference[];
   slidesUrl?: string | null;
   recordingUrl?: string | null;
   event?: string | null;
