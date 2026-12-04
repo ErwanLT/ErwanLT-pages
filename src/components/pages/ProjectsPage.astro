@@ -1,0 +1,93 @@
+---
+import { withBase } from '../../consts';
+import { projectPath, ui } from '../../data/i18n';
+import { projects } from '../../data/projects';
+import type { Lang } from '../../data/types';
+import Icon from '../Icon.astro';
+import PageHeader from '../PageHeader.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = ui[lang];
+
+const copy = {
+  en: {
+    eyebrow: 'Projects',
+    title: 'Tools, experiments and a tavern.',
+    lede:
+      'A small set of projects, each built around a concrete engineering question. The code is public, the documentation is part of the work, and the limits are written down.',
+    aside: 'A note on scope',
+    asideBody:
+      'These are personal projects and demonstration applications. They are not a portfolio of client work, and a demo choice is not a production recommendation.',
+    openSource: 'Open source',
+    demo: 'Demonstration',
+    benchmark: 'Experiment',
+    view: 'View project',
+  },
+  fr: {
+    eyebrow: 'Projets',
+    title: 'Des outils, des expérimentations et une taverne.',
+    lede:
+      'Un petit ensemble de projets, chacun construit autour d’une question d’ingénierie concrète. Le code est public, la documentation fait partie du travail et les limites sont écrites.',
+    aside: 'Note sur le périmètre',
+    asideBody:
+      'Ce sont des projets personnels et des applications de démonstration. Ce n’est pas un portfolio de missions clients, et un choix de démo n’est pas une recommandation de production.',
+    openSource: 'Open source',
+    demo: 'Démonstration',
+    benchmark: 'Expérimentation',
+    view: 'Voir le projet',
+  },
+};
+
+const t = copy[lang];
+
+const kindLabel = (slug: string) =>
+  slug === 'quarkus-goblin' ? t.openSource : slug === 'the-falling-whale' ? t.demo : t.benchmark;
+---
+
+<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+
+<section class="wrap project-list">
+  <aside class="scope-note">
+    <p class="mono-label">{t.aside}</p>
+    <p>{t.asideBody}</p>
+  </aside>
+
+  <div class="project-list__items">
+    {
+      projects.map((project, index) => (
+        <article class="project-row">
+          <div class="project-row__head">
+            <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
+            <span class="badge">{kindLabel(project.slug)}</span>
+          </div>
+
+          <div class="project-row__body">
+            <h2>
+              <a href={withBase(projectPath(lang, project.slug))}>{project.name}</a>
+            </h2>
+            <p class="project-row__status">{project.status[lang]}</p>
+            <p>{project.summary[lang]}</p>
+            <ul class="tag-list" aria-label={strings.technologies}>
+              {project.technologies.slice(0, 6).map((technology) => (
+                <li class="tag">{technology}</li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="project-row__links">
+            <a class="text-link" href={withBase(projectPath(lang, project.slug))}>
+              {t.view} <Icon name="arrow-right" size={15} />
+            </a>
+            <a href={project.repository} target="_blank" rel="noopener noreferrer">
+              {strings.repository} <Icon name="arrow-up-right" size={13} />
+            </a>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+</section>

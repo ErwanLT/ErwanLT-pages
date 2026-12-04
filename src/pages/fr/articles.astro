@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WritingPage from '../../components/pages/WritingPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'fr';
+const path = route('writing', lang);
+const title = 'Articles — Erwan Le Tutour';
+const description =
+  'Un catalogue curatorial d’articles publiés sur Java, Quarkus, l’architecture backend, la résilience, l’open source, l’IA et la culture informatique, avec résumés bilingues.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('writing', 'en')}>
+  <WritingPage lang={lang} />
+</BaseLayout>

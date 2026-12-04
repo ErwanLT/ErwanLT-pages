@@ -1,0 +1,95 @@
+---
+import { navItems, ui } from '../data/i18n';
+import type { Lang } from '../data/types';
+import { withBase } from '../consts';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  path: string;
+  alternatePath: string;
+}
+
+const { lang, path, alternatePath } = Astro.props;
+const items = navItems(lang);
+const strings = ui[lang];
+
+function isActive(href: string): boolean {
+  if (href === `/${lang}/`) return path === href;
+  return path.startsWith(href);
+}
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href={withBase(`/${lang}/`)}>
+      <span class="brand__mark" aria-hidden="true">EL</span>
+      <span class="brand__text">
+        <strong>Erwan Le Tutour</strong>
+        <span>Java · Open source · {lang === 'en' ? 'Writing' : 'Écriture'}</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label={strings.primaryNav}>
+      <ul>
+        {
+          items.map((item) => (
+            <li>
+              <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="header-controls">
+      <a
+        class="lang-switch"
+        href={withBase(alternatePath)}
+        hreflang={lang === 'en' ? 'fr' : 'en'}
+        lang={lang === 'en' ? 'fr' : 'en'}
+        aria-label={strings.languageSwitch}
+      >
+        <span class:list={{ active: lang === 'en' }}>EN</span>
+        <span aria-hidden="true">/</span>
+        <span class:list={{ active: lang === 'fr' }}>FR</span>
+      </a>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        data-theme-toggle
+        aria-label={strings.theme}
+        title={strings.theme}
+      >
+        <span class="theme-toggle__icon theme-toggle__icon--sun"><Icon name="sun" size={17} /></span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon"><Icon name="moon" size={17} /></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const root = document.documentElement;
+  const button = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+
+  function applyTheme(theme: 'light' | 'dark') {
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+    button?.setAttribute('aria-pressed', String(theme === 'dark'));
+    try {
+      localStorage.setItem('theme', theme);
+    } catch {
+      /* The preference simply will not persist. */
+    }
+  }
+
+  if (button) {
+    button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+    button.addEventListener('click', () => {
+      applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+    });
+  }
+</script>

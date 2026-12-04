@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/pages/HomePage.astro';
+import { SITE, absoluteUrl } from '../../consts';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'en';
+const path = route('home', lang);
+const alternatePath = route('home', 'fr');
+const title = 'Erwan Le Tutour — Java backend engineer, open source maintainer & writer';
+const description = SITE.shortDescription.en;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: SITE.name,
+    url: absoluteUrl(path),
+    jobTitle: 'Java Backend Engineer',
+    worksFor: { '@type': 'Organization', name: 'SFEIR' },
+    knowsAbout: [
+      'Java',
+      'Spring Boot',
+      'Quarkus',
+      'Backend architecture',
+      'Resilience engineering',
+      'Chaos engineering',
+      'Open source',
+    ],
+    sameAs: [
+      'https://www.linkedin.com/in/erwan-le-tutour/',
+      'https://github.com/ErwanLT',
+      'https://www.sfeir.dev/author/erwan/',
+      'https://letutour-e.medium.com/',
+      'https://www.youtube.com/@erwanletutour9404',
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: absoluteUrl('/en/'),
+    inLanguage: ['en', 'fr'],
+  },
+];
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={alternatePath} jsonLd={jsonLd}>
+  <HomePage lang={lang} />
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProjectsPage from '../../../components/pages/ProjectsPage.astro';
+import { route } from '../../../data/i18n';
+import type { Lang } from '../../../data/types';
+
+const lang: Lang = 'en';
+const path = route('projects', lang);
+const title = 'Projects — Erwan Le Tutour';
+const description =
+  'Quarkus Goblin, a chaos engineering extension for Quarkus; The Falling Whale, a demonstration tavern application; and a practical Java backend benchmark.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('projects', 'fr')}>
+  <ProjectsPage lang={lang} />
+</BaseLayout>

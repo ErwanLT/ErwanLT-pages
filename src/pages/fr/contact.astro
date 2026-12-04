@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactPage from '../../components/pages/ContactPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'fr';
+const path = route('contact', lang);
+const title = 'Contact — Erwan Le Tutour';
+const description =
+  'Contacter Erwan Le Tutour sur LinkedIn pour des discussions d’ingénierie, des tickets Quarkus Goblin, des programmes de conférence ou des collaborations d’écriture. Sans formulaire ni newsletter.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('contact', 'en')}>
+  <ContactPage lang={lang} />
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SpeakingPage from '../../components/pages/SpeakingPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'en';
+const path = route('speaking', lang);
+const title = 'Speaking — Erwan Le Tutour';
+const description =
+  'Proposed talks on Quarkus, chaos engineering, resilience, open-source maintenance, AI agents and computing history, available in English and French.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('speaking', 'fr')}>
+  <SpeakingPage lang={lang} />
+</BaseLayout>

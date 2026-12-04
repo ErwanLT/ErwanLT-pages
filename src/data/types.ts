@@ -1,0 +1,74 @@
+export type Lang = 'en' | 'fr';
+
+export type Localized<T = string> = Record<Lang, T>;
+
+export interface Category {
+  id: string;
+  label: Localized;
+}
+
+export interface Article {
+  id: string;
+  title: string;
+  url: string;
+  platform: string;
+  platformKey: 'sfeir' | 'medium';
+  language: Lang;
+  publishedAt: string;
+  categories: string[];
+  tags: string[];
+  summary: Localized;
+  englishUrl?: string | null;
+  featured?: boolean;
+}
+
+export interface ProjectSection {
+  title: Localized;
+  paragraphs: Localized<string[]>;
+  bullets?: Localized<string[]>;
+}
+
+export interface ProjectLink {
+  label: Localized;
+  url: string;
+  external?: boolean;
+}
+
+export interface Project {
+  slug: string;
+  name: string;
+  order: number;
+  featured: boolean;
+  role: Localized;
+  status: Localized;
+  summary: Localized;
+  description: Localized;
+  repository: string;
+  documentation?: string;
+  legacyRepository?: string;
+  technologies: string[];
+  sections: ProjectSection[];
+  links: ProjectLink[];
+  relatedArticles: string[];
+}
+
+export interface Talk {
+  id: string;
+  title: Localized;
+  abstract: Localized;
+  topics: string[];
+  languages: Localized<string[]>;
+  status: 'proposed' | 'accepted' | 'delivered';
+  duration: string;
+  slidesUrl?: string | null;
+  recordingUrl?: string | null;
+  event?: string | null;
+}
+
+export interface Profile {
+  name: string;
+  url: string;
+  handle: string;
+  description: Localized;
+  icon: 'github' | 'linkedin' | 'youtube' | 'medium' | 'sfeir';
+}

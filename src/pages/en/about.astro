@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AboutPage from '../../components/pages/AboutPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'en';
+const path = route('about', lang);
+const title = 'About — Erwan Le Tutour';
+const description =
+  'Java backend engineer at SFEIR, creator and maintainer of Quarkus Goblin, and a technical writer covering architecture, resilience, open source and computing culture.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('about', 'fr')}>
+  <AboutPage lang={lang} />
+</BaseLayout>

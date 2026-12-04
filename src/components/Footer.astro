@@ -1,0 +1,68 @@
+---
+import { navItems, ui } from '../data/i18n';
+import type { Lang } from '../data/types';
+import { withBase } from '../consts';
+import { profiles } from '../data/profiles';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = ui[lang];
+const items = navItems(lang);
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href={withBase(`/${lang}/`)}>
+        <span class="brand__mark" aria-hidden="true">EL</span>
+        <span class="brand__text"><strong>Erwan Le Tutour</strong></span>
+      </a>
+      <p>{strings.footerNote}</p>
+    </div>
+
+    <nav class="footer-nav" aria-label={strings.primaryNav}>
+      <ul>
+        {
+          items.map((item) => (
+            <li>
+              <a href={withBase(item.href)}>{item.label}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="footer-social">
+      <ul>
+        {
+          profiles.map((profile) => (
+            <li>
+              <a
+                href={profile.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${profile.name} — ${profile.handle}`}
+              >
+                <Icon name={profile.icon} size={17} />
+                <span>{profile.name}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© {year} Erwan Le Tutour</p>
+    <p>{strings.builtWith}</p>
+    <a href="https://github.com/ErwanLT/ErwanLT-pages" target="_blank" rel="noopener noreferrer">
+      {strings.source} <Icon name="arrow-up-right" size={13} />
+    </a>
+  </div>
+</footer>

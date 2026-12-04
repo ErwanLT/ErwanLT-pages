@@ -1,0 +1,117 @@
+---
+import { SITE, absoluteUrl, withBase } from '../consts';
+import type { Lang } from '../data/types';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  path: string;
+  alternatePath?: string;
+  ogType?: 'website' | 'profile' | 'article';
+  image?: string;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  lang,
+  title,
+  description,
+  path,
+  alternatePath,
+  ogType = 'website',
+  image = SITE.ogImage,
+  noindex = false,
+  jsonLd,
+} = Astro.props;
+
+const canonical = absoluteUrl(path);
+const alternate = alternatePath ? absoluteUrl(alternatePath) : null;
+const ogLocale = SITE.locale[lang];
+const ogLocaleAlternate = SITE.locale[lang === 'en' ? 'fr' : 'en'];
+const imageUrl = absoluteUrl(image);
+const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content={Astro.generator} />
+<meta name="author" content={SITE.name} />
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+
+<link rel="alternate" hreflang={SITE.htmlLang[lang]} href={canonical} />
+{
+  alternate && (
+    <link
+      rel="alternate"
+      hreflang={SITE.htmlLang[lang === 'en' ? 'fr' : 'en']}
+      href={alternate}
+    />
+  )
+}
+{
+  alternate && (
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={lang === 'en' ? canonical : alternate}
+    />
+  )
+}
+
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:locale" content={ogLocale} />
+{alternate && <meta property="og:locale:alternate" content={ogLocaleAlternate} />}
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={`${SITE.name} — ${SITE.tagline[lang]}`} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@1,400;1,600&amp;display=swap"
+/>
+
+<link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+<link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
+<link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+
+<meta name="theme-color" content="#f7f4ed" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)" />
+
+<script is:inline>
+  (() => {
+    try {
+      const stored = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    } catch {
+      document.documentElement.dataset.theme = 'light';
+    }
+  })();
+</script>
+
+{
+  jsonLdBlocks.map((block) => (
+    <script type="application/ld+json" set:html={JSON.stringify(block)} />
+  ))
+}

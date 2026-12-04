@@ -1,0 +1,323 @@
+import type { Project } from './types';
+
+export const projects: Project[] = [
+  {
+    slug: 'quarkus-goblin',
+    name: 'Quarkus Goblin',
+    order: 1,
+    featured: true,
+    role: { en: 'Creator & maintainer', fr: 'Créateur & mainteneur' },
+    status: {
+      en: 'Open source · Development mode only',
+      fr: 'Open source · Mode développement uniquement',
+    },
+    summary: {
+      en: 'A Quarkus extension that injects latency, exceptions, HTTP failures and dependency degradation in development, so teams can prove their resilience mechanisms actually work.',
+      fr: 'Une extension Quarkus qui injecte latence, exceptions, erreurs HTTP et dégradation de dépendances en développement, pour vérifier que les mécanismes de résilience tiennent vraiment.',
+    },
+    description: {
+      en: 'Chaos engineering for Quarkus applications, with a deliberate safety boundary: development only, never production.',
+      fr: 'Du chaos engineering pour les applications Quarkus, avec une frontière de sécurité assumée : le développement uniquement, jamais la production.',
+    },
+    repository: 'https://github.com/Quarkiverse/quarkus-goblin',
+    documentation: 'https://docs.quarkiverse.io/quarkus-goblin/dev/',
+    technologies: [
+      'Java',
+      'Quarkus',
+      'MicroProfile Fault Tolerance',
+      'Dev UI',
+      'Dev MCP',
+      'Micrometer',
+      'OpenTelemetry',
+    ],
+    sections: [
+      {
+        title: { en: 'Why it exists', fr: 'Pourquoi cet outil' },
+        paragraphs: {
+          en: [
+            'Quarkus already gives teams the tools to survive failure: MicroProfile Fault Tolerance, timeouts, retries, circuit breakers, fallbacks and health probes. What it does not give them is an easy way to trigger the failures those mechanisms are supposed to handle. Too often, the first realistic failure is discovered in production.',
+            'Goblin fills that gap during development. It makes failure a deliberate, observable experiment rather than a surprise.',
+          ],
+          fr: [
+            'Quarkus donne déjà aux équipes les outils pour survivre aux pannes : MicroProfile Fault Tolerance, timeouts, retries, disjoncteurs, replis et health probes. Ce qui manque, c’est un moyen simple de déclencher les pannes que ces mécanismes sont censés absorber. Trop souvent, la première panne réaliste est découverte en production.',
+            'Goblin comble ce vide pendant le développement. Il transforme la panne en expérience volontaire et observable, plutôt qu’en surprise.',
+          ],
+        },
+      },
+      {
+        title: { en: 'How it works', fr: 'Comment ça marche' },
+        paragraphs: {
+          en: [
+            'Goblin is a Quarkus extension that injects faults at the HTTP boundary, in the service layer and on outgoing REST Client or Vert.x WebClient calls. Application code stays free of chaos annotations: configuration, the Dev UI and, since 0.4, Dev MCP are the interfaces.',
+            'Assaults can be combined, targeted with a blast radius, saved as scenarios and observed through structured logs, history, metrics and tracing.',
+          ],
+          fr: [
+            'Goblin est une extension Quarkus qui injecte des pannes à la frontière HTTP, dans la couche service et sur les appels sortants REST Client ou Vert.x WebClient. Le code applicatif reste exempt d’annotations de chaos : la configuration, la Dev UI et, depuis la 0.4, Dev MCP sont les interfaces.',
+            'Les assauts peuvent être combinés, ciblés avec un blast radius, enregistrés comme scénarios et observés via les logs structurés, l’historique, les métriques et le tracing.',
+          ],
+        },
+        bullets: {
+          en: [
+            'Latency, exceptions, forced HTTP statuses, dependency degradation, response bodies and headers.',
+            'A service-layer interceptor that composes with MicroProfile Fault Tolerance.',
+            'Targeting by package, annotation and percentage of affected requests.',
+            'Profiles, auto-off, assault history, Prometheus metrics, OpenTelemetry spans and replayable scenarios.',
+          ],
+          fr: [
+            'Latence, exceptions, statuts HTTP forcés, dégradation de dépendances, corps et en-têtes de réponse.',
+            'Un intercepteur de couche service qui se combine avec MicroProfile Fault Tolerance.',
+            'Ciblage par package, annotation et pourcentage de requêtes affectées.',
+            'Profils, auto-off, historique des assauts, métriques Prometheus, spans OpenTelemetry et scénarios rejouables.',
+          ],
+        },
+      },
+      {
+        title: { en: 'Safety boundaries', fr: 'Frontières de sécurité' },
+        paragraphs: {
+          en: [
+            'Goblin is deliberately a development-mode tool. It is declared with provided scope, excluded from the packaged application, and a production build that still carries it fails. It is not a production or staging chaos platform, not a CI verdict engine, and not a native-mode feature.',
+            'Chaos belongs to someone who is watching the application, with an auto-off armed. That constraint is part of the design, not a missing feature.',
+          ],
+          fr: [
+            'Goblin est volontairement un outil de mode développement. Il est déclaré en scope provided, exclu de l’application packagée, et un build de production qui le contient encore échoue. Ce n’est ni une plateforme de chaos de production ou de staging, ni un moteur de verdict pour la CI, ni une fonctionnalité du mode natif.',
+            'Le chaos appartient à quelqu’un qui regarde l’application, avec un auto-off armé. Cette contrainte fait partie du design, ce n’est pas une fonctionnalité manquante.',
+          ],
+        },
+      },
+      {
+        title: { en: 'The AI agent experiment', fr: 'L’expérience de l’agent IA' },
+        paragraphs: {
+          en: [
+            'Version 0.4 opened Goblin to AI agents through Quarkus Dev MCP. The interesting design problem was not giving an agent access to the controls, but making that access safe and legible: a playbook, an inventory of resilience annotations, a RESILIENCE.md contract and a permission model.',
+            'An agent can observe the state, read the history and stop the chaos on its own. It must ask a human before arming an assault. The experiment produced better questions than a rules engine would have — and a useful division of labour: the goblin strikes, the entity concludes, the developer decides.',
+          ],
+          fr: [
+            'La version 0.4 a ouvert Goblin aux agents IA via Quarkus Dev MCP. Le vrai problème de design n’était pas de donner accès aux manettes, mais de rendre cet accès sûr et lisible : un playbook, un inventaire des annotations de résilience, un contrat RESILIENCE.md et un modèle d’autorisation.',
+            'Un agent peut observer l’état, lire l’historique et arrêter le chaos seul. Il doit demander à un humain avant d’armer un assaut. L’expérience a produit de meilleures questions qu’un moteur de règles — et une répartition utile : le gobelin frappe, l’entité conclut, le développeur décide.',
+          ],
+        },
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Source repository', fr: 'Dépôt source' },
+        url: 'https://github.com/Quarkiverse/quarkus-goblin',
+        external: true,
+      },
+      {
+        label: { en: 'Official documentation', fr: 'Documentation officielle' },
+        url: 'https://docs.quarkiverse.io/quarkus-goblin/dev/',
+        external: true,
+      },
+      {
+        label: { en: 'Demo application', fr: 'Application de démonstration' },
+        url: 'https://github.com/ErwanLT/quarkus-goblin-demo',
+        external: true,
+      },
+    ],
+    relatedArticles: ['goblin-chaos', 'goblin-tavern', 'goblin-horde', 'tavern-incident-manual'],
+  },
+  {
+    slug: 'the-falling-whale',
+    name: 'The Falling Whale',
+    order: 2,
+    featured: false,
+    role: { en: 'Designer & maintainer', fr: 'Concepteur & mainteneur' },
+    status: { en: 'Open source · Demonstration project', fr: 'Open source · Projet de démonstration' },
+    summary: {
+      en: 'A Quarkus demonstration application built around a fictional medieval tavern, used to explore backend architecture, fault tolerance, observability, reporting and chaos engineering.',
+      fr: 'Une application de démonstration Quarkus construite autour d’une taverne médiévale fictive, pour explorer l’architecture backend, la tolérance aux pannes, l’observabilité, l’édition et le chaos engineering.',
+    },
+    description: {
+      en: 'A tavern, a set of services, and a narrative way to make architecture and resilience decisions concrete.',
+      fr: 'Une taverne, des services, et une narration pour rendre concrètes les décisions d’architecture et de résilience.',
+    },
+    repository: 'https://github.com/ErwanLT/quarkus-goblin-demo',
+    legacyRepository: 'https://github.com/ErwanLT/quarkus-demo',
+    technologies: [
+      'Java',
+      'Quarkus',
+      'PostgreSQL',
+      'REST Client',
+      'Messaging',
+      'JasperReports',
+      'GraalVM',
+      'Prometheus',
+      'Grafana',
+      'Loki',
+      'Tempo',
+      'Gatling',
+    ],
+    sections: [
+      {
+        title: { en: 'A demo with a story', fr: 'Une démo avec une histoire' },
+        paragraphs: {
+          en: [
+            'The Falling Whale is a fictional medieval tavern used as the domain of a Quarkus demonstration application. Behind the menu, orders, merchants and cellar, each service is an excuse to exercise a real backend concern: persistence, REST calls, caching, messaging, fault tolerance, observability, reporting or native compilation.',
+            'The tavern is not a thin CRUD example. It is a small system with dependencies, failure modes and customers who expect an answer even when something is broken.',
+          ],
+          fr: [
+            'The Falling Whale est une taverne médiévale fictive utilisée comme domaine d’une application de démonstration Quarkus. Derrière la carte, les commandes, les marchands et la cave, chaque service est un prétexte pour exercer une préoccupation backend réelle : persistance, appels REST, cache, messaging, tolérance aux pannes, observabilité, édition ou compilation native.',
+            'La taverne n’est pas un exemple CRUD minimal. C’est un petit système avec des dépendances, des modes de panne et des clients qui attendent une réponse même quand quelque chose casse.',
+          ],
+        },
+      },
+      {
+        title: { en: 'What it explores', fr: 'Ce qu’il explore' },
+        paragraphs: {
+          en: [
+            'The project has been used to explore MicroProfile Fault Tolerance, Quarkus REST Client, PostgreSQL, JasperReports, retries and dead-letter queues, GraalVM native builds, Prometheus, Grafana, Loki and Tempo, Gatling load tests, and Quarkus Goblin.',
+            'Each capability is documented through an article that starts from a concrete tavern problem rather than from a framework feature list.',
+          ],
+          fr: [
+            'Le projet a servi à explorer MicroProfile Fault Tolerance, Quarkus REST Client, PostgreSQL, JasperReports, les retries et dead-letter queues, les builds natifs GraalVM, Prometheus, Grafana, Loki et Tempo, les tests de charge Gatling, et Quarkus Goblin.',
+            'Chaque capacité est documentée par un article qui part d’un problème concret de taverne plutôt que d’une liste de fonctionnalités de framework.',
+          ],
+        },
+        bullets: {
+          en: [
+            'A menu service with cache and fallback behaviour.',
+            'Orders protected by timeouts, rate limiting and explicit error contracts.',
+            'A merchant REST client protected by retry, circuit breaker and fallback.',
+            'Observability, printable tickets, messaging, native builds and chaos experiments.',
+          ],
+          fr: [
+            'Un service de carte avec cache et comportement de repli.',
+            'Des commandes protégées par timeout, rate limiting et contrats d’erreur explicites.',
+            'Un client REST marchand protégé par retry, disjoncteur et repli.',
+            'Observabilité, tickets imprimables, messaging, builds natifs et expériences de chaos.',
+          ],
+        },
+      },
+      {
+        title: { en: 'Why a tavern?', fr: 'Pourquoi une taverne ?' },
+        paragraphs: {
+          en: [
+            'The tavern gives resilience a vocabulary. “What does a customer see when the cellar is down?” and “how long may an order take before it should fail?” are easier to debate with a concrete domain than with an abstract diagram.',
+            'The narrative is a teaching device. The engineering decisions remain the point.',
+          ],
+          fr: [
+            'La taverne donne un vocabulaire à la résilience. « Que voit un client quand la cave est en panne ? » et « combien de temps une commande peut-elle prendre avant d’échouer ? » se discutent plus facilement avec un domaine concret qu’avec un diagramme abstrait.',
+            'La narration est un outil pédagogique. Les décisions d’ingénierie restent le sujet.',
+          ],
+        },
+      },
+      {
+        title: { en: 'A deliberate caveat', fr: 'Une réserve assumée' },
+        paragraphs: {
+          en: [
+            'It is a demonstration project. Some choices exist to make a mechanism visible, not to prescribe how a production system should be built. Read it as a laboratory notebook, not as a template to copy blindly.',
+          ],
+          fr: [
+            'C’est un projet de démonstration. Certains choix existent pour rendre un mécanisme visible, pas pour prescrire la construction d’un système de production. À lire comme un carnet de laboratoire, pas comme un modèle à copier aveuglément.',
+          ],
+        },
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Tavern demo repository', fr: 'Dépôt de la démo taverne' },
+        url: 'https://github.com/ErwanLT/quarkus-goblin-demo',
+        external: true,
+      },
+      {
+        label: { en: 'Earlier Quarkus experiments', fr: 'Premières expérimentations Quarkus' },
+        url: 'https://github.com/ErwanLT/quarkus-demo',
+        external: true,
+      },
+    ],
+    relatedArticles: [
+      'goblin-tavern',
+      'goblin-horde',
+      'tavern-rest-client',
+      'tavern-native-graalvm',
+      'tavern-jasperreports',
+      'tavern-retry-dlq',
+    ],
+  },
+  {
+    slug: 'java-benchmark',
+    name: 'Java Benchmark',
+    order: 3,
+    featured: false,
+    role: { en: 'Author & maintainer', fr: 'Auteur & mainteneur' },
+    status: { en: 'Open source · Experimental benchmark', fr: 'Open source · Benchmark expérimental' },
+    summary: {
+      en: 'A practical comparison of Java backend frameworks using the same application, dataset and JVM, with an emphasis on protocol and the limits of benchmark results.',
+      fr: 'Une comparaison pratique de frameworks backend Java avec la même application, le même jeu de données et la même JVM, en insistant sur le protocole et les limites des résultats.',
+    },
+    description: {
+      en: 'Less a ranking, more an experiment in making framework comparisons reproducible and honest.',
+      fr: 'Moins un classement qu’une expérience pour rendre les comparaisons de frameworks reproductibles et honnêtes.',
+    },
+    repository: 'https://github.com/ErwanLT/java-benchmark',
+    technologies: ['Java', 'Spring Boot', 'Quarkus', 'Struts 2', 'JVM'],
+    sections: [
+      {
+        title: { en: 'Why another benchmark?', fr: 'Pourquoi un benchmark de plus ?' },
+        paragraphs: {
+          en: [
+            'Framework comparisons are often a collection of marketing numbers produced on different applications. This project starts from a simpler question: what happens when the same application, the same dataset and the same JVM are used to compare Spring Boot, Quarkus and Struts 2?',
+          ],
+          fr: [
+            'Les comparaisons de frameworks sont souvent une collection de chiffres marketing produits sur des applications différentes. Ce projet part d’une question plus simple : que se passe-t-il quand la même application, le même jeu de données et la même JVM servent à comparer Spring Boot, Quarkus et Struts 2 ?',
+          ],
+        },
+      },
+      {
+        title: { en: 'What is measured', fr: 'Ce qui est mesuré' },
+        paragraphs: {
+          en: [
+            'The benchmark is a harness and a protocol, not a universal verdict. It documents the application, the workload, the environment and the framework versions so that a reader can reproduce the experiment or challenge its assumptions.',
+            'Startup, throughput and latency are properties of an implementation on a given machine. They do not transfer automatically to another application with another data model or another tuning strategy.',
+          ],
+          fr: [
+            'Le benchmark est un harnais et un protocole, pas un verdict universel. Il documente l’application, la charge, l’environnement et les versions des frameworks, pour que le lecteur puisse reproduire l’expérience ou contester ses hypothèses.',
+            'Le démarrage, le débit et la latence sont les propriétés d’une implémentation sur une machine donnée. Ils ne se transfèrent pas automatiquement à une autre application, avec un autre modèle de données ou une autre stratégie de réglage.',
+          ],
+        },
+      },
+      {
+        title: { en: 'Limits of the exercise', fr: 'Limites de l’exercice' },
+        paragraphs: {
+          en: [
+            'A benchmark measures a specific implementation on specific hardware with a specific dataset. Results are a snapshot and should be read with the protocol, not as a permanent ranking. Framework versions, JVM options and tuning choices can move the conclusion.',
+            'The right use of this project is to reproduce it locally, change one variable at a time, and measure your own workload.',
+          ],
+          fr: [
+            'Un benchmark mesure une implémentation précise sur un matériel précis avec un jeu de données précis. Les résultats sont un instantané et doivent être lus avec le protocole, pas comme un classement permanent. Les versions des frameworks, les options JVM et les choix de réglage peuvent déplacer la conclusion.',
+            'Le bon usage de ce projet est de le reproduire localement, de changer une variable à la fois et de mesurer votre propre charge.',
+          ],
+        },
+      },
+      {
+        title: { en: 'What the project taught me', fr: 'Ce que le projet m’a appris' },
+        paragraphs: {
+          en: [
+            'Most of the work is controlling variables: identical endpoints, identical data, warm-up, measurement windows and a clear account of what was tuned. The project is as much about benchmark discipline as about the frameworks themselves.',
+          ],
+          fr: [
+            'L’essentiel du travail consiste à contrôler les variables : endpoints identiques, données identiques, warm-up, fenêtres de mesure et description claire de ce qui a été réglé. Le projet parle autant de discipline de benchmark que des frameworks eux-mêmes.',
+          ],
+        },
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Source repository', fr: 'Dépôt source' },
+        url: 'https://github.com/ErwanLT/java-benchmark',
+        external: true,
+      },
+      {
+        label: { en: 'Benchmark article on Medium', fr: 'Article du benchmark sur Medium' },
+        url: 'https://medium.com/javarevisited/spring-boot-vs-quarkus-vs-struts-2-a-practical-java-backend-benchmark-96b1f41d669e',
+        external: true,
+      },
+    ],
+    relatedArticles: ['java-benchmark'],
+  },
+];
+
+export function projectBySlug(slug: string): Project | undefined {
+  return projects.find((project) => project.slug === slug);
+}

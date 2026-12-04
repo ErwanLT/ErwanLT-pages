@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f4ed" />
+  <rect x="0" y="0" width="1200" height="630" fill="url(#glow)" opacity="0.55" />
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
+      <stop offset="0%" stop-color="#dfe9e2" />
+      <stop offset="100%" stop-color="#f7f4ed" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="64" y="56" width="44" height="44" rx="9" fill="#1b1d21" />
+  <text x="86" y="84" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f7f4ed">EL</text>
+
+  <text x="122" y="84" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#1b1d21">ERWAN LE TUTOUR</text>
+
+  <text x="64" y="240" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#1b1d21">Java, open source,</text>
+  <text x="64" y="322" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-style="italic" letter-spacing="-2" fill="#1f5f4a">and the stories</text>
+  <text x="64" y="404" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#1b1d21">we tell about software.</text>
+
+  <text x="66" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#474c54">Backend engineer · Creator of Quarkus Goblin · Writer for sfeir.dev</text>
+
+  <line x1="64" y1="548" x2="1136" y2="548" stroke="#dcd5c7" stroke-width="1.5" />
+  <text x="66" y="586" font-family="Courier, monospace" font-size="14" letter-spacing="1.5" fill="#6c726d">erwanlt.github.io/ErwanLT-pages</text>
+
+  <g transform="translate(806 174)">
+    <rect width="330" height="300" rx="16" fill="#14181c" />
+    <circle cx="28" cy="28" r="5" fill="#b9573f" />
+    <circle cx="44" cy="28" r="5" fill="#b0883a" />
+    <circle cx="60" cy="28" r="5" fill="#4f8a64" />
+    <text x="82" y="32" font-family="Courier, monospace" font-size="12" letter-spacing="1" fill="#9aa19a">goblin · dev mode</text>
+    <rect x="236" y="16" width="76" height="24" rx="4" fill="#3a2420" stroke="#5c332b" />
+    <text x="274" y="32" text-anchor="middle" font-family="Courier, monospace" font-size="10" font-weight="700" fill="#f0a495">DEV ONLY</text>
+    <line x1="0" y1="52" x2="330" y2="52" stroke="#2a3037" />
+
+    <text x="24" y="94" font-family="Courier, monospace" font-size="13" fill="#d8ddd7">01  Latency</text>
+    <rect x="272" y="82" width="32" height="16" rx="8" fill="#284a3c" />
+    <circle cx="296" cy="90" r="6" fill="#7cc4a4" />
+    <line x1="20" y1="116" x2="310" y2="116" stroke="#232930" />
+
+    <text x="24" y="152" font-family="Courier, monospace" font-size="13" fill="#d8ddd7">02  Exceptions</text>
+    <rect x="272" y="140" width="32" height="16" rx="8" fill="#2c333a" />
+    <circle cx="280" cy="148" r="6" fill="#7a838a" />
+    <line x1="20" y1="174" x2="310" y2="174" stroke="#232930" />
+
+    <text x="24" y="210" font-family="Courier, monospace" font-size="13" fill="#d8ddd7">03  HTTP status</text>
+    <rect x="272" y="198" width="32" height="16" rx="8" fill="#284a3c" />
+    <circle cx="296" cy="206" r="6" fill="#7cc4a4" />
+    <line x1="20" y1="232" x2="310" y2="232" stroke="#232930" />
+
+    <text x="24" y="268" font-family="Courier, monospace" font-size="13" fill="#d8ddd7">04  Degradation</text>
+    <rect x="272" y="256" width="32" height="16" rx="8" fill="#2c333a" />
+    <circle cx="280" cy="264" r="6" fill="#7a838a" />
+
+    <text x="24" y="292" font-family="Courier, monospace" font-size="9" letter-spacing="1" fill="#68716a">HTTP_IN · SERVICE · HTTP_OUT</text>
+  </g>
+</svg>

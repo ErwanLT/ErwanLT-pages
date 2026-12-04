@@ -1,1 +1,112 @@
-# README
+# Erwan Le Tutour — personal website
+
+A bilingual personal website built with [Astro](https://astro.build/), TypeScript and static HTML. English is the default language; French lives under `/fr/`.
+
+Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.github.io/ErwanLT-pages/**
+
+## What is here
+
+- **Home** — introduction, featured project, selected writing, speaking topics and contact.
+- **About** — role, focus, working principles, expertise and links.
+- **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
+- **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, and client-side filters by category and platform.
+- **Speaking** — proposed talk topics only. No invented events, dates or recordings.
+- **Contact** — LinkedIn and GitHub, without a form, newsletter, analytics or tracking.
+
+The site is fully static. There is no backend, database, comment system, newsletter or third-party analytics.
+
+## Stack
+
+- Astro 7 (static output)
+- TypeScript (strict)
+- `@astrojs/sitemap`
+- Plain CSS with a light/dark theme and system/`localStorage` preference
+- GitHub Actions + GitHub Pages
+
+## Commands
+
+```bash
+npm install       # install dependencies
+npm run dev       # local dev server
+npm run build     # production build to dist/
+npm run preview   # preview the production build
+npm run check     # Astro + TypeScript diagnostics
+```
+
+Node 22 or newer is required.
+
+## Project structure
+
+```text
+src/
+  components/       # shared UI, layout pieces and page bodies
+    pages/          # one component per page, shared by EN and FR routes
+  data/             # typed content: articles, projects, talks, profiles, i18n strings
+  layouts/          # BaseLayout
+  pages/            # EN/FR route files, project dynamic routes, 404, root redirect
+  styles/           # global.css
+public/             # favicon, social image, robots.txt
+.github/workflows/  # Pages deployment
+docs/               # legacy Jekyll site, kept untouched
+```
+
+### Routes
+
+| Page      | English              | French                |
+| --------- | -------------------- | --------------------- |
+| Home      | `/en/`               | `/fr/`                |
+| About     | `/en/about/`         | `/fr/a-propos/`       |
+| Projects  | `/en/projects/`      | `/fr/projets/`        |
+| Project   | `/en/projects/:slug/`| `/fr/projets/:slug/`  |
+| Writing   | `/en/writing/`       | `/fr/articles/`       |
+| Speaking  | `/en/speaking/`      | `/fr/conferences/`    |
+| Contact   | `/en/contact/`       | `/fr/contact/`        |
+
+The site root `/` redirects to `/en/`. The French navigation and metadata are localized.
+
+## Editing content
+
+All content is typed and lives in `src/data/`:
+
+- `articles.ts` — writing catalogue. Add an entry with a canonical URL, original title, language, platform, date, categories, tags and EN/FR summaries. Never rehost the article; keep linking to the publication.
+- `projects.ts` — project pages, technologies, sections, links and related articles.
+- `talks.ts` — speaking topics. Only add `accepted` or `delivered` talks when an event, date and (ideally) slides or a recording are confirmed.
+- `profiles.ts` — public profile links.
+- `i18n.ts` — routes, UI strings and date formatting.
+- `types.ts` — shared content types.
+
+When adding a page, add both an English and a French route under `src/pages/`, pass the matching `path` and `alternatePath` to `BaseLayout`, and add the route to `src/data/i18n.ts` if it belongs in the navigation.
+
+## Deployment
+
+`.github/workflows/deploy.yml` builds the site on every push to `main`, runs `npm run check`, uploads `dist/` and deploys it with GitHub Pages.
+
+For the workflow to publish, the repository must use **GitHub Actions** as its Pages source:
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push to `main` or run the workflow manually.
+
+The previous Jekyll site remains in `docs/` as historical content. The new site is built from the repository root and outputs to `dist/`.
+
+### Base path and custom domain
+
+The project site is served from `/ErwanLT-pages`, configured in `astro.config.mjs` (`base`) and mirrored in `src/consts.ts`. If the site moves to a custom domain or a user/organization Pages repository:
+
+1. Update `site` and remove (or change) `base` in `astro.config.mjs`.
+2. Update `SITE.url` and `SITE.base` in `src/consts.ts`.
+3. Update the sitemap URL in `public/robots.txt`.
+
+## Accessibility and SEO
+
+- Semantic landmarks, skip link, visible focus styles, labelled navigation and external links.
+- Responsive layout from small phones to wide screens.
+- Unique titles, descriptions and canonical URLs.
+- `hreflang` alternates and `x-default`, Open Graph and Twitter metadata.
+- Generated sitemap and `robots.txt`.
+- Structured data: `Person` and `WebSite` on the home page, `SoftwareSourceCode` on project pages.
+- `prefers-reduced-motion` respected; print styles included.
+
+## Legacy content
+
+`docs/` contains the previous Jekyll site and articles. It is intentionally preserved. Do not delete it without checking whether any legacy URLs still need redirects.

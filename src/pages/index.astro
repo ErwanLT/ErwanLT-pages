@@ -1,0 +1,38 @@
+---
+import { absoluteUrl, withBase } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Erwan Le Tutour — English</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={absoluteUrl('/en/')} />
+    <meta http-equiv="refresh" content="0; url=en/" />
+    <script is:inline>
+      window.location.replace('en/');
+    </script>
+    <style>
+      body {
+        font-family: ui-sans-serif, system-ui, sans-serif;
+        background: #f7f4ed;
+        color: #1b1d21;
+        display: grid;
+        min-height: 100vh;
+        place-items: center;
+        margin: 0;
+      }
+      a {
+        color: #1f5f4a;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Redirecting to <a href={withBase('/en/')}>the English site</a>…</p>
+      <p lang="fr">Redirection vers <a href={withBase('/fr/')}>le site en français</a>…</p>
+    </main>
+  </body>
+</html>

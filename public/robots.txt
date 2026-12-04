@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://erwanlt.github.io/ErwanLT-pages/sitemap-index.xml

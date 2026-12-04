@@ -1,0 +1,141 @@
+---
+import { articles, categories } from '../../data/articles';
+import { ui } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+import ArticleCard from '../ArticleCard.astro';
+import PageHeader from '../PageHeader.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = ui[lang];
+const sorted = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+
+const copy = {
+  en: {
+    eyebrow: 'Writing',
+    title: 'A catalogue, not a mirror.',
+    lede:
+      'Selected articles published elsewhere. Each entry links to the canonical publication, keeps its original title and language, and adds a short summary in both languages. Counts and dates are those of the publications.',
+    about: 'About this catalogue',
+    aboutBody:
+      'Most articles are written in French for sfeir.dev; some are also available in English on Medium. The catalogue is curated, not exhaustive: it gathers work around backend engineering, resilience, open source and computing culture. Articles are not rehosted here.',
+    filterLabel: strings.filterByCategory,
+    platformLabel: strings.filterByPlatform,
+    resultLabel: 'results',
+    reset: 'Reset',
+  },
+  fr: {
+    eyebrow: 'Articles',
+    title: 'Un catalogue, pas un miroir.',
+    lede:
+      'Une sélection d’articles publiés ailleurs. Chaque entrée pointe vers la publication d’origine, conserve son titre et sa langue, et ajoute un court résumé dans les deux langues. Les dates sont celles des publications.',
+    about: 'À propos du catalogue',
+    aboutBody:
+      'La plupart des articles sont écrits en français pour sfeir.dev ; certains sont aussi disponibles en anglais sur Medium. Le catalogue est curatorial, pas exhaustif : il rassemble un travail autour de l’ingénierie backend, de la résilience, de l’open source et de la culture informatique. Les articles ne sont pas réhébergés ici.',
+    filterLabel: strings.filterByCategory,
+    platformLabel: strings.filterByPlatform,
+    resultLabel: 'résultats',
+    reset: 'Réinitialiser',
+  },
+};
+
+const t = copy[lang];
+const platforms = [
+  { id: 'sfeir', label: 'SFEIR.dev' },
+  { id: 'medium', label: 'Medium' },
+];
+---
+
+<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+
+<section class="wrap writing-page">
+  <aside class="writing-note">
+    <p class="mono-label">{t.about}</p>
+    <p>{t.aboutBody}</p>
+  </aside>
+
+  <div class="writing-catalogue">
+    <div class="filters" data-filters>
+      <div class="filters__group">
+        <label for="filter-category">{t.filterLabel}</label>
+        <div class="filters__select">
+          <select id="filter-category" data-filter-category>
+            <option value="all">{strings.all}</option>
+            {categories.map((category) => (
+              <option value={category.id}>{category.label[lang]}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <div class="filters__group">
+        <label for="filter-platform">{t.platformLabel}</label>
+        <div class="filters__select">
+          <select id="filter-platform" data-filter-platform>
+            <option value="all">{strings.allPlatforms}</option>
+            {platforms.map((platform) => (
+              <option value={platform.id}>{platform.label}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <p class="filters__count" data-count aria-live="polite">
+        {strings.showing} {sorted.length} {t.resultLabel}
+      </p>
+
+      <button class="filters__reset" type="button" data-reset hidden>
+        {t.reset}
+      </button>
+    </div>
+
+    <p class="filters__empty" data-empty hidden>{strings.noResults}</p>
+
+    <div class="article-list" data-articles>
+      {sorted.map((article) => <ArticleCard article={article} lang={lang} />)}
+    </div>
+  </div>
+</section>
+
+<script>
+  const categorySelect = document.querySelector<HTMLSelectElement>('[data-filter-category]');
+  const platformSelect = document.querySelector<HTMLSelectElement>('[data-filter-platform]');
+  const count = document.querySelector<HTMLElement>('[data-count]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  const reset = document.querySelector<HTMLButtonElement>('[data-reset]');
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-article]'));
+  const countTemplate = count?.textContent ?? '';
+  const [countPrefix, countSuffix = ''] = countTemplate.split(/\d+/);
+
+  function applyFilters() {
+    if (!categorySelect || !platformSelect) return;
+    const category = categorySelect.value;
+    const platform = platformSelect.value;
+    let visible = 0;
+
+    for (const card of cards) {
+      const cardCategories = (card.dataset.categories ?? '').split(' ');
+      const cardPlatform = card.dataset.platform ?? '';
+      const matchCategory = category === 'all' || cardCategories.includes(category);
+      const matchPlatform = platform === 'all' || cardPlatform === platform;
+      const show = matchCategory && matchPlatform;
+      card.hidden = !show;
+      if (show) visible += 1;
+    }
+
+    if (count) count.textContent = `${countPrefix}${visible}${countSuffix}`;
+    if (empty) empty.hidden = visible !== 0;
+    if (reset) reset.hidden = category === 'all' && platform === 'all';
+  }
+
+  categorySelect?.addEventListener('change', applyFilters);
+  platformSelect?.addEventListener('change', applyFilters);
+  reset?.addEventListener('click', () => {
+    if (categorySelect) categorySelect.value = 'all';
+    if (platformSelect) platformSelect.value = 'all';
+    applyFilters();
+  });
+</script>

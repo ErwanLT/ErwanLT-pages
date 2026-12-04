@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../consts';
+import { route, ui } from '../data/i18n';
+import type { Lang } from '../data/types';
+
+const lang: Lang = 'en';
+const path = '/404/';
+const strings = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title="Page not found — Erwan Le Tutour"
+  description="This page does not exist. Return to the home page or browse the writing catalogue."
+  path={path}
+  alternatePath="/fr/"
+  noindex
+>
+  <section class="wrap not-found">
+    <p class="eyebrow">404</p>
+    <h1>This page has wandered off.</h1>
+    <p class="not-found__lede">
+      The address may be wrong, or the page may have moved. The tavern is still open.
+    </p>
+    <div class="hero__actions">
+      <a class="button button--primary" href={withBase(route('home', lang))}>Back home</a>
+      <a class="button button--ghost" href={withBase(route('writing', lang))}>{strings.allWriting}</a>
+    </div>
+    <p class="not-found__fr" lang="fr">
+      Cette page n’existe pas ou plus. <a href={withBase('/fr/')}>Retour au site en français</a>.
+    </p>
+  </section>
+</BaseLayout>

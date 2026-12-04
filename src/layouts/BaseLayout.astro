@@ -1,0 +1,44 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+import type { Lang } from '../data/types';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  path: string;
+  alternatePath: string;
+  ogType?: 'website' | 'profile' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const { lang, title, description, path, alternatePath, ogType, noindex, jsonLd } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang} dir="ltr">
+  <head>
+    <BaseHead
+      lang={lang}
+      title={title}
+      description={description}
+      path={path}
+      alternatePath={alternatePath}
+      ogType={ogType}
+      noindex={noindex}
+      jsonLd={jsonLd}
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'Aller au contenu'}</a>
+    <Header lang={lang} path={path} alternatePath={alternatePath} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

@@ -1,0 +1,149 @@
+---
+import { absoluteUrl, withBase } from '../../consts';
+import { articleById, categoryLabel } from '../../data/articles';
+import { formatDate, route, ui } from '../../data/i18n';
+import type { Lang, Project } from '../../data/types';
+import Icon from '../Icon.astro';
+
+interface Props {
+  lang: Lang;
+  project: Project;
+}
+
+const { lang, project } = Astro.props;
+const strings = ui[lang];
+const related = project.relatedArticles
+  .map((id) => articleById(id))
+  .filter((article): article is NonNullable<typeof article> => Boolean(article));
+const backHref = withBase(route('projects', lang));
+
+const copy = {
+  en: {
+    overview: 'Overview',
+    back: 'All projects',
+    atAGlance: 'At a glance',
+  },
+  fr: {
+    overview: 'Vue d’ensemble',
+    back: 'Tous les projets',
+    atAGlance: 'En bref',
+  },
+};
+
+const t = copy[lang];
+const metaDescription = project.summary[lang];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareSourceCode',
+  name: project.name,
+  description: metaDescription,
+  codeRepository: project.repository,
+  programmingLanguage: project.technologies.includes('Java') ? 'Java' : undefined,
+  author: {
+    '@type': 'Person',
+    name: 'Erwan Le Tutour',
+    url: absoluteUrl(route('home', lang)),
+  },
+};
+---
+
+<article class="wrap project-detail">
+  <nav class="breadcrumb" aria-label={lang === 'en' ? 'Breadcrumb' : 'Fil d’Ariane'}>
+    <a href={backHref}><Icon name="arrow-right" size={14} class="breadcrumb__back" /> {t.back}</a>
+  </nav>
+
+  <header class="project-hero">
+    <div>
+      <p class="eyebrow">{project.role[lang]}</p>
+      <h1>{project.name}</h1>
+      <p class="project-hero__lede">{project.summary[lang]}</p>
+    </div>
+    <aside class="side-card" aria-label={t.atAGlance}>
+      <p class="mono-label">{t.atAGlance}</p>
+      <dl>
+        <div><dt>{strings.role}</dt><dd>{project.role[lang]}</dd></div>
+        <div><dt>{strings.status}</dt><dd>{project.status[lang]}</dd></div>
+        <div>
+          <dt>{strings.technologies}</dt>
+          <dd>{project.technologies.slice(0, 6).join(', ')}</dd>
+        </div>
+      </dl>
+      <div class="side-card__actions">
+        {
+          project.links.map((link) => (
+            <a href={link.url} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener noreferrer' : undefined}>
+              {link.label[lang]}
+              <Icon name={link.external ? 'arrow-up-right' : 'arrow-right'} size={13} />
+            </a>
+          ))
+        }
+      </div>
+    </aside>
+  </header>
+
+  <div class="project-sections">
+    {
+      project.sections.map((section) => (
+        <section>
+          <h2>{section.title[lang]}</h2>
+          {section.paragraphs[lang].map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+          {section.bullets && (
+            <ul class="tick-list">
+              {section.bullets[lang].map((bullet) => (
+                <li>
+                  <Icon name="check" size={15} /> <span>{bullet}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))
+    }
+  </div>
+
+  {
+    project.legacyRepository && (
+      <p class="legacy-note">
+        {lang === 'en'
+          ? 'The earlier version of this project lives in a separate repository: '
+          : 'La version précédente de ce projet vit dans un dépôt séparé : '}
+        <a href={project.legacyRepository} target="_blank" rel="noopener noreferrer">
+          ErwanLT/quarkus-demo <Icon name="arrow-up-right" size={12} />
+        </a>
+      </p>
+    )
+  }
+
+  {
+    related.length > 0 && (
+      <section class="related-section">
+        <h2>{strings.relatedWriting}</h2>
+        <ul class="related-list">
+          {related.map((article) => (
+            <li>
+              <a href={article.url} target="_blank" rel="noopener noreferrer">
+                <span class="related-list__meta">
+                  {article.categories.map((id) => categoryLabel(id)?.label[lang]).filter(Boolean)[0]}
+                  <span aria-hidden="true">·</span>
+                  {formatDate(article.publishedAt, lang)}
+                </span>
+                <span class="related-list__title">{article.title}</span>
+                <span class="related-list__platform">{article.platform}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <footer class="project-footer">
+    <a class="button button--ghost" href={backHref}>
+      <Icon name="arrow-right" size={15} class="breadcrumb__back" /> {strings.backToProjects}
+    </a>
+  </footer>
+</article>
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
