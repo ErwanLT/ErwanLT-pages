@@ -2,8 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import PDFDocument from 'pdfkit';
 import { SITE, absoluteUrl } from '../consts';
+import { sfeirArticleCount } from './articles';
 import { CAREER_START_YEAR, certifications, education, formatPeriod, roles } from './career';
-import { legacyArticleCount } from './legacy';
 import { stageAppearances } from './talks';
 import type { Lang } from './types';
 
@@ -179,7 +179,7 @@ export async function renderCv(lang: Lang): Promise<Buffer> {
   // Community ---------------------------------------------------------------
   section(t.community);
   bullet(t.goblin);
-  bullet(t.articles(legacyArticleCount()));
+  bullet(t.articles(sfeirArticleCount()));
   bullet(t.talks(stageAppearances.map((appearance) => appearance.event).join(', ')));
 
   // Skills, languages --------------------------------------------------------

@@ -11,7 +11,7 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 - **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and certifications, from `src/data/career.ts`, plus a downloadable CV in French and English (`/cv/erwan-le-tutour-cv-fr.pdf`, `/cv/erwan-le-tutour-cv-en.pdf`) drawn with pdfkit at build time from the same data (`src/data/cv.ts`), so updating `career.ts` updates both.
 - **Now** — a dated now page (nownownow.com convention) from `src/data/now.ts`, with the current mission, the latest Goblin release and the latest articles filled in at build time. The home page's “Now” card reads the same entries. Update `nowUpdatedAt` with each change; after 90 days the page warns that it may be stale.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
-- **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, client-side filters by category and platform, and an RSS feed per language.
+- **Writing** — the full catalogue of published articles (every sfeir.dev article plus the Medium versions) with canonical links, platform and language labels, client-side search, filters by category and platform, a “show more” button, and an RSS feed per language (latest 40 entries).
 - **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits.
 - **Contact** — LinkedIn and GitHub, without a form, newsletter, analytics or tracking.
 
@@ -35,6 +35,7 @@ npm run dev       # local dev server
 npm run build     # production build to dist/
 npm run preview   # preview the production build
 npm run check     # Astro + TypeScript diagnostics
+npm run sync:articles  # refresh the article list from the Obsidian vault (local only)
 ```
 
 Node 22 or newer is required.
@@ -74,7 +75,21 @@ The site root `/` redirects to `/en/`. The French navigation and metadata are lo
 
 All content is typed and lives in `src/data/`:
 
-- `articles.ts` — writing catalogue. Add an entry with a canonical URL, original title, language, platform, date, categories, tags and EN/FR summaries. Never rehost the article; keep linking to the publication.
+- `articles.ts` — writing catalogue, built from two sources:
+  - hand-written entries (`curatedArticles`): canonical URL, original title, language, platform, date, categories, tags and EN/FR summaries. Use them for Medium articles and for anything featured on the home page or linked from a project;
+  - `vault-articles.json`, generated from the Obsidian vault (see below). A hand-written entry wins over a vault entry with the same URL.
+
+  Never rehost an article; keep linking to the publication.
+
+### Syncing articles from the Obsidian vault
+
+Every sfeir.dev article lives as a note in the Obsidian vault. The vault is not in this repository nor in CI, so the sync runs locally and its output is committed:
+
+```bash
+npm run sync:articles
+```
+
+It reads `~/Documents/Obsidian Vault` (override with `VAULT_PATH=/path/to/vault`) and keeps only notes whose front matter has `status: Published` and a sfeir.dev URL (`source_url`, or `sfeir_slug`). Drafts are ignored. From each note it keeps the title, URL, `published_at`, `banner`, tags, a category guessed from the folder and tags, and an excerpt (`excerpt`, or the first paragraph cut to 220 characters); the article body is never copied. Run it after publishing, check the diff of `src/data/vault-articles.json`, then commit.
 - `projects.ts` — project pages, technologies, sections, links and related articles.
 - `talks.ts` — speaking topics. Only add `accepted` or `delivered` talks when an event, date and (ideally) slides or a recording are confirmed.
 - `profiles.ts` — public profile links.

@@ -1,0 +1,123 @@
+#!/usr/bin/env node
+/**
+ * Reads the Obsidian vault and writes src/data/vault-articles.json: every note
+ * whose front matter says `status: Published` and that points to sfeir.dev.
+ *
+ * The vault lives on the author's machine, not in CI, so this runs locally:
+ *   npm run sync:articles               # default vault path
+ *   VAULT_PATH=/path/to/vault npm run sync:articles
+ *
+ * Only metadata and a short excerpt are kept; article bodies are never copied.
+ */
+import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { homedir } from 'node:os';
+import { join, relative, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const VAULT = process.env.VAULT_PATH ?? join(homedir(), 'Documents', 'Obsidian Vault');
+const OUT = fileURLToPath(new URL('../src/data/vault-articles.json', import.meta.url));
+const EXCERPT_MAX = 220;
+
+async function* markdownFiles(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith('.')) continue;
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) yield* markdownFiles(path);
+    else if (entry.name.endsWith('.md')) yield path;
+  }
+}
+
+/** Minimal YAML front matter: `key: value` and `key:` followed by `  - item` lists. */
+function parseFrontMatter(text) {
+  const match = text.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!match) return null;
+  const data = {};
+  let listKey = null;
+  for (const line of match[1].split('\n')) {
+    const item = line.match(/^\s+-\s+(.*)$/);
+    if (item && listKey) {
+      data[listKey].push(unquote(item[1]));
+      continue;
+    }
+    const pair = line.match(/^([A-Za-z_]+):\s*(.*)$/);
+    if (!pair) continue;
+    const [, key, raw] = pair;
+    if (raw === '') {
+      data[key] = [];
+      listKey = key;
+    } else {
+      listKey = null;
+      data[key] = raw.startsWith('[') ? raw.slice(1, -1).split(',').map((v) => unquote(v.trim())).filter(Boolean) : unquote(raw);
+    }
+  }
+  return { data, body: match[2] };
+}
+
+const unquote = (value) => value.replace(/^["']|["']$/g, '').trim();
+
+/** First real paragraph of the body, as plain text. */
+function excerpt(body) {
+  for (const block of body.split(/\n\s*\n/)) {
+    const text = block.trim();
+    if (!text || /^(#|!|\[!\[|>|```|\||<|---|- |\* |\d+\. )/.test(text)) continue;
+    const plain = text
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/\[\[([^\]|]+)(\|([^\]]+))?\]\]/g, (_, target, __, label) => label ?? target)
+      .replace(/[*_`~]+/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (plain.length < 60) continue;
+    if (plain.length <= EXCERPT_MAX) return plain;
+    return `${plain.slice(0, EXCERPT_MAX).replace(/[\s,;:.]+\S*$/, '')}…`;
+  }
+  return '';
+}
+
+/** Vault folder and tags → site category ids (see src/data/articles.ts). */
+function categoriesFor(folder, tags) {
+  const lower = tags.map((tag) => tag.toLowerCase());
+  const has = (...names) => names.some((name) => lower.includes(name));
+  const set = new Set();
+  if (folder.startsWith('Back/Java/Quarkus') || has('quarkus')) set.add('quarkus-open-source');
+  if (folder.startsWith('Back/Java/Design Patterns') || has('design-pattern', 'architecture', 'rest', 'api')) set.add('architecture-design');
+  if (folder.startsWith('Back/Java/tests') || has('resilience', 'chaos', 'chaos-engineering', 'test', 'gatling')) set.add('resilience-testing');
+  if (folder.startsWith('IA') || folder.includes('/IA') || has('ia', 'llm')) set.add('ai-emerging');
+  if (/^(Histoires|Portrait|Bugs)/.test(folder) || has('il-etait-une-fois', 'story', 'success-story')) set.add('computing-history');
+  if (folder.startsWith('Product') || has('product')) set.add('product-practice');
+  if (folder.startsWith('Définition') || has('késaco', 'définition')) set.add('definitions');
+  if (folder.startsWith('Conférences') || has('conference')) set.add('events');
+  if (folder.startsWith('Back') || folder.startsWith('Cloud')) set.add('java-backend');
+  return [...set];
+}
+
+const articles = [];
+let skipped = 0;
+for await (const file of markdownFiles(VAULT)) {
+  const parsed = parseFrontMatter(await readFile(file, 'utf8'));
+  if (!parsed || !/^published$/i.test(parsed.data.status ?? '')) continue;
+  const { data, body } = parsed;
+  const url = data.source_url || (data.sfeir_slug ? `https://www.sfeir.dev/${data.sfeir_slug}/` : '');
+  // Title: front matter, else the note's first H1.
+  const title = data.title || body.match(/^#\s+(.+)$/m)?.[1]?.trim();
+  if (!url.includes('sfeir.dev') || !title || !data.published_at) {
+    skipped += 1;
+    continue;
+  }
+  const folder = relative(VAULT, file).split(sep).slice(0, -1).join('/');
+  const tags = Array.isArray(data.tags) ? data.tags : [];
+  articles.push({
+    slug: data.sfeir_slug || url.replace(/\/$/, '').split('/').pop(),
+    title,
+    url,
+    publishedAt: String(data.published_at).slice(0, 10),
+    coverImage: data.banner || undefined,
+    tags: tags.map((tag) => tag.replace(/-/g, ' ')),
+    categories: categoriesFor(folder, tags),
+    excerpt: data.excerpt || excerpt(body),
+  });
+}
+
+articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title));
+await writeFile(OUT, `${JSON.stringify(articles, null, 2)}\n`);
+console.log(`${articles.length} published articles written to ${relative(process.cwd(), OUT)} (${skipped} skipped: no sfeir.dev URL, title or date).`);

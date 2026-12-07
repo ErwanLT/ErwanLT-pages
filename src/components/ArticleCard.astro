@@ -9,9 +9,11 @@ interface Props {
   article: Article;
   lang: Lang;
   compact?: boolean;
+  /** Rendered but hidden (the writing page reveals cards in pages). */
+  hidden?: boolean;
 }
 
-const { article, lang, compact = false } = Astro.props;
+const { article, lang, compact = false, hidden = false } = Astro.props;
 const strings = ui[lang];
 const summary = article.summary[lang];
 const categories = article.categories
@@ -28,6 +30,7 @@ const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Ima
   data-article
   data-categories={article.categories.join(' ')}
   data-platform={article.platformKey}
+  hidden={hidden || undefined}
 >
   {article.coverImage && (
     <a class="article-card__cover" href={withRef(article.url)} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">

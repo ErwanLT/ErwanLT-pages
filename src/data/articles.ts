@@ -1,4 +1,5 @@
 import type { Article, Category } from './types';
+import vaultArticles from './vault-articles.json';
 
 export const categories: Category[] = [
   {
@@ -29,6 +30,14 @@ export const categories: Category[] = [
     id: 'product-practice',
     label: { en: 'Product & Engineering Practice', fr: 'Produit & Pratique d’ingénierie' },
   },
+  {
+    id: 'definitions',
+    label: { en: 'Definitions', fr: 'Définitions' },
+  },
+  {
+    id: 'events',
+    label: { en: 'Conferences & Events', fr: 'Conférences & événements' },
+  },
 ];
 
 const MEDIUM_GTA =
@@ -40,7 +49,8 @@ const MEDIUM_BENCHMARK =
 const MEDIUM_PANDEMIC =
   'https://letutour-e.medium.com/what-if-one-the-great-plague-of-the-century-happen-in-a-video-game-68efc672f5c1';
 
-export const articles: Article[] = [
+/** Hand-written entries: bilingual summaries, Medium versions, featured flags. */
+const curatedArticles: Article[] = [
   {
     id: 'spotify-ai-artists',
     coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/11/Re--verie-musicale-entre-ciel-et-taverne.png',
@@ -337,6 +347,39 @@ export const articles: Article[] = [
     },
   },
 ];
+
+const normalise = (url: string) => url.split('?')[0].replace(/\/$/, '').toLowerCase();
+
+/**
+ * Every published sfeir.dev article, from the Obsidian vault
+ * (`npm run sync:articles` → vault-articles.json). A curated entry with the
+ * same URL wins, so its summaries and Medium link are kept.
+ */
+const curatedUrls = new Set(curatedArticles.map((article) => normalise(article.url)));
+const fromVault: Article[] = vaultArticles
+  .filter((entry) => !curatedUrls.has(normalise(entry.url)))
+  .map((entry) => ({
+    id: `sfeir-${entry.slug}`,
+    title: entry.title,
+    url: entry.url,
+    platform: 'SFEIR.dev',
+    platformKey: 'sfeir' as const,
+    language: 'fr' as const,
+    publishedAt: entry.publishedAt,
+    categories: entry.categories,
+    tags: entry.tags,
+    summary: { en: entry.excerpt, fr: entry.excerpt },
+    coverImage: entry.coverImage,
+  }));
+
+export const articles: Article[] = [...curatedArticles, ...fromVault].sort((a, b) =>
+  b.publishedAt.localeCompare(a.publishedAt),
+);
+
+/** Number of published sfeir.dev articles, rounded down to the ten, for "more than N" copy. */
+export function sfeirArticleCount(): number {
+  return Math.floor(articles.filter((article) => article.platformKey === 'sfeir').length / 10) * 10;
+}
 
 export const featuredArticleIds = [
   'spotify-ai-artists',

@@ -12,7 +12,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "sync:articles": "node scripts/sync-vault-articles.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

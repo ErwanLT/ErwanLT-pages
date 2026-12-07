@@ -1,0 +1,3729 @@
+[
+  {
+    "slug": "spotify-artistes-ia-qui-nexistent-pas",
+    "title": "Spotify est-il en train de remplir vos playlists avec des artistes qui n'existent pas ?",
+    "url": "https://www.sfeir.dev/ia/spotify-artistes-ia-qui-nexistent-pas/",
+    "publishedAt": "2026-12-07",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/11/Re--verie-musicale-entre-ciel-et-taverne.png",
+    "tags": [],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Une playlist de tavernes médiévales, trois groupes inconnus, et une question que je n'arrive plus à chasser : qui chante vraiment ? Petite enquête d'un auditeur qui utilise lui-même l'IA pour faire de la musique."
+  },
+  {
+    "slug": "le-barde-fige-dans-la-pierre-quarkus-natif",
+    "title": "Le barde figé dans la pierre : compiler Quarkus en natif avec GraalVM",
+    "url": "https://www.sfeir.dev/le-barde-fige-dans-la-pierre-quarkus-natif/",
+    "publishedAt": "2026-12-02",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "graalvm",
+      "native"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "JVM ou binaire natif ? Compiler une application Quarkus avec GraalVM, comprendre l'hypothèse du monde fermé, déjouer ses trois pièges (réflexion, ressources, initialisation au build) et mesurer ce qu'on gagne vraiment."
+  },
+  {
+    "slug": "le-turc-mecanique-lia-qui-cachait-un-humain",
+    "title": "Le Turc mécanique : l'IA qui cachait un humain",
+    "url": "https://www.sfeir.dev/ia/le-turc-mecanique-lia-qui-cachait-un-humain/",
+    "publishedAt": "2026-11-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/10/Le-Turc-me--canique-_-l---humain-cache--.png",
+    "tags": [
+      "IA",
+      "LLM",
+      "Tendances",
+      "histoire",
+      "doctor who"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Le 30 septembre 2026, Amazon a fermé Mechanical Turk. Après vingt et un ans de service, la plateforme où des milliers de personnes accomplissaient à la chaîne de petites tâches que les ordinateurs ne savaient pas faire…"
+  },
+  {
+    "slug": "gta-vi-sera-t-il-le-dernier-jeu-video-cree-par-des-humains",
+    "title": "GTA VI sera-t-il le dernier jeu vidéo créé par des humains ?",
+    "url": "https://www.sfeir.dev/ia/gta-vi-le-pari-titanesque-de-rockstar-sera-t-il-le-dernier-jeu-video-cree-par-des-humains/",
+    "publishedAt": "2026-11-17",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/2026/11/Coucher-de-soleil-ne--on-a---Miami.png",
+    "tags": [
+      "IA",
+      "IA générative",
+      "Tendances",
+      "jeux vidéos",
+      "GTA"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Rockstar construit Vice City rue par rue pendant que l'IA générative promet des mondes entiers en une phrase. Et si le vrai luxe du jeu vidéo de demain, c'était le travail humain ?"
+  },
+  {
+    "slug": "limprimerie-de-la-taverne-tickets-et-factures-avec-jasperreports-et-quarkus",
+    "title": "L'imprimerie de la taverne : tickets et factures avec JasperReports et Quarkus",
+    "url": "https://www.sfeir.dev/back/limprimerie-de-la-taverne-tickets-et-factures-avec-jasperreports-et-quarkus/",
+    "publishedAt": "2026-11-06",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/10/Factures-au-Falling-Whale.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "JasperReports",
+      "Editique"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Il est 22h passées, à The Falling Whale. À la Table du Dragon, un nain repousse sa chope vide et plisse les yeux devant l'addition que Brunehilde vient de griffonner au charbon sur un bout d'écorce : \"Quarante-cinq…"
+  },
+  {
+    "slug": "le-filet-de-secours-de-la-voliere-retry-et-dead-letter-queue",
+    "title": "Le filet de secours de la volière : Retry et Dead Letter Queue",
+    "url": "https://www.sfeir.dev/back/le-filet-de-secours-de-la-voliere-retry-et-dead-letter-queue/",
+    "publishedAt": "2026-11-05",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/quarkusKakfka2.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Kafka"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La Taverne \"The Falling Whale\" a désormais sa volière en place."
+  },
+  {
+    "slug": "quarkus-goblin-le-chaos-arrive-dans-quarkus",
+    "title": "Quarkus Goblin : le chaos arrive dans Quarkus",
+    "url": "https://www.sfeir.dev/back/quarkus-goblin-le-chaos-arrive-dans-quarkus/",
+    "publishedAt": "2026-10-23",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/09/goblin-img.png",
+    "tags": [
+      "open source",
+      "Back",
+      "Java",
+      "quarkus",
+      "chaos",
+      "Chaos Engineering",
+      "Resilience"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Et puis il y a ceux qui finissent par s'imposer progressivement, article après article, talk après talk, expérimentation après expérimentation, jusqu'au jour où l'on réalise qu'ils étaient en réalité la conséquence…"
+  },
+  {
+    "slug": "la-taverne-en-flammes-un-manuel-de-resilience-operationnelle-pour-quarkus",
+    "title": "La taverne en flammes : un manuel de résilience opérationnelle pour Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-en-flammes-un-manuel-de-resilience-operationnelle-pour-quarkus/",
+    "publishedAt": "2026-10-22",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/taverneFlamme.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Resilience",
+      "DevOps"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Minuit passé, la cuisine de la taverne prend feu. Le tavernier ne peut pas fermer boutique sur le champ : il reste trois tournées en cours dans la salle commune, un corbeau qui vient de partir livrer une commande, une…"
+  },
+  {
+    "slug": [],
+    "title": "Darwin et l'IA : la sélection artificielle des machines",
+    "url": "https://www.sfeir.dev/ia/darwin-ia-selection-artificielle-des-machines/",
+    "publishedAt": "2026-10-14",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/10/Darwin-et-l---e--volution-de-l---IA.png",
+    "tags": [
+      "IA",
+      "Algorithmes",
+      "LLM",
+      "Tendances",
+      "Darwin",
+      "évolution",
+      "algorithmes génétiques"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Le mécanisme que Charles Darwin y décrit tient en quelques lignes. Les individus varient. Certaines variations aident à survivre et à se reproduire dans un milieu donné. Elles se transmettent. On répète l'opération sur…"
+  },
+  {
+    "slug": "ia-et-genealogie-comment-lia-ma-aide-a-remonter-le-fil-de-ma-genealogie",
+    "title": "IA et généalogie : comment l'IA m'a aidé à remonter le fil de ma généalogie",
+    "url": "https://www.sfeir.dev/ia/ia-et-genealogie-comment-lia-ma-aide-a-remonter-le-fil-de-ma-genealogie/",
+    "publishedAt": "2026-10-09",
+    "coverImage": "https://images.unsplash.com/photo-1595806038522-c4aeb0ab953e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGZhbWlseSUyMHRyZWV8ZW58MHx8fHwxNzkwMDU2ODAzfDA&ixlib=rb-4.1.0&q=80&w=2000",
+    "tags": [
+      "IA",
+      "Recherche",
+      "Tools",
+      "généalogie"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "La généalogie commence toujours de la même façon : quelques noms, quelques dates, des souvenirs transmis par la famille. On cherche un acte, puis un autre, on remonte une génération, puis deux, et un jour un nom…"
+  },
+  {
+    "slug": "quest-ce-que-le-pdlc",
+    "title": "PDLC : Product Delivery Life Cycle",
+    "url": "https://www.sfeir.dev/product/quest-ce-que-le-pdlc/",
+    "publishedAt": "2026-09-25",
+    "tags": [
+      "Késaco",
+      "Product",
+      "Définition",
+      "PDLC",
+      "SDLC"
+    ],
+    "categories": [
+      "product-practice",
+      "definitions"
+    ],
+    "excerpt": "Une idée peut sembler excellente sur le papier. Mais entre cette idée et son arrivée entre les mains d'un utilisateur, il y a tout un parcours."
+  },
+  {
+    "slug": "claude-quand-les-modeles-dia-parlent-le-langage-de-la-litterature",
+    "title": "Claude : quand les modèles d'IA parlent le langage de la littérature",
+    "url": "https://www.sfeir.dev/ia/claude-quand-les-modeles-dia-parlent-le-langage-de-la-litterature/",
+    "publishedAt": "2026-09-17",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/09/giverny.jpeg",
+    "tags": [
+      "IA",
+      "Claude",
+      "anthropic"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Au premier abord, ça ressemble à une nomenclature marketing comme une autre. Comme chez beaucoup de fournisseurs d'IA, on distingue plusieurs modèles, plusieurs générations, plusieurs niveaux de puissance. Rien de très…"
+  },
+  {
+    "slug": "la-voliere-aux-corbeaux-messagers-introduction-a-kafka-dans-quarkus",
+    "title": "La volière aux corbeaux messagers : introduction à Kafka dans Quarkus",
+    "url": "https://www.sfeir.dev/back/la-voliere-aux-corbeaux-messagers-introduction-a-kafka-dans-quarkus/",
+    "publishedAt": "2026-09-15",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Kafka"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La Taverne \"The Falling Whale\" a connu son lot d'aventures. Le serveur au comptoir répond aux requêtes des clients depuis un bon moment, et le commis de course sait désormais filer chercher un stock de houblon en…"
+  },
+  {
+    "slug": "le-dernier-developpeur",
+    "title": "Le dernier développeur",
+    "url": "https://www.sfeir.dev/back/le-dernier-developpeur/",
+    "publishedAt": "2026-09-07",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/07/dernier-dev.png",
+    "tags": [
+      "Et si",
+      "Dystopie"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Si vous lisez ce document, c'est que quelqu'un sait encore lire.</pre><p style=\"box-sizing: border-box; margin: 1.1em 0px; color: rgb(230, 227, 220); font-family: Spectral, Georgia, serif; font-size: 19px; font-style…"
+  },
+  {
+    "slug": "google-est-mort-vive-google",
+    "title": "Google est mort, vive Google",
+    "url": "https://www.sfeir.dev/ia/google-est-mort-vive-google/",
+    "publishedAt": "2026-09-03",
+    "tags": [
+      "IA",
+      "Google"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Il serait même assez risqué de parier sur sa disparition. Google reste l'un des principaux points d'entrée vers le Web et son moteur de recherche continue d'être utilisé quotidiennement par des milliards de personnes."
+  },
+  {
+    "slug": "quarkus-la-forge-aux-extensions",
+    "title": "Quarkus : la forge aux extensions",
+    "url": "https://www.sfeir.dev/back/quarkus-la-forge-aux-extensions/",
+    "publishedAt": "2026-08-27",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "The Falling Whale dort encore quand le tavernier soulève la trappe. Personne, en des années de service au comptoir, n'avait remarqué cette latte de bois plus sombre que les autres, ni le courant d'air froid qui en…"
+  },
+  {
+    "slug": "la-taverne-graphql-maitriser-les-arts-avances-du-comptoir",
+    "title": "La Taverne GraphQL : maitriser les arts avancés du comptoir.",
+    "url": "https://www.sfeir.dev/back/la-taverne-graphql-maitriser-les-arts-avances-du-comptoir/",
+    "publishedAt": "2026-08-20",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "GraphQL"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "L'antenne de la guilde parle désormais couramment GraphQL, avec ou sans interface typesafe."
+  },
+  {
+    "slug": "la-taverne-graphql-un-royaume-de-tavernes",
+    "title": "La Taverne GraphQL : Un royaume de tavernes",
+    "url": "https://www.sfeir.dev/back/la-taverne-graphql-un-royaume-de-tavernes/",
+    "publishedAt": "2026-08-20",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "GraphQL"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Aujourd'hui, deux guildes distinctes se partagent le travail. L'une tient le grand registre des aventuriers : qui ils sont, leur classe, leur niveau, l'état de leur bourse. L'autre tient le tableau des quêtes : qui a…"
+  },
+  {
+    "slug": "donnez-vie-a-vos-cli-avec-quarkus",
+    "title": "Le Commis de Course : donnez vie à vos CLI avec Quarkus",
+    "url": "https://www.sfeir.dev/back/donnez-vie-a-vos-cli-avec-quarkus/",
+    "publishedAt": "2026-08-19",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/07/quarkusCommis.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "CLI"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans l'épisode précédent, le commis rendait chacun de ses rapports en une fraction de seconde : lister des dettes, préparer une commande, purger un grimoire, tout ça tient dans quelques lignes exécutées instantanément…"
+  },
+  {
+    "slug": "lardoise-magique-au-dessus-du-comptoir-utilisation-du-cache-dans-quarkus",
+    "title": "L'ardoise magique au-dessus du comptoir : utilisation du cache dans Quarkus",
+    "url": "https://www.sfeir.dev/back/lardoise-magique-au-dessus-du-comptoir-utilisation-du-cache-dans-quarkus/",
+    "publishedAt": "2026-08-18",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/quarkusCache.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Cache"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Il est 19h, à The Falling Whale. La salle commence à se remplir, et comme chaque soir, la même scène se répète : un aventurier s'accoude au comptoir et demande \"C'est quoi le menu du jour ?\". Le tavernier soupire…"
+  },
+  {
+    "slug": "le-commis-de-course-creer-une-cli-interactive-avec-quarkus",
+    "title": "Le commis de course : créer une CLI interactive avec Quarkus",
+    "url": "https://www.sfeir.dev/back/le-commis-de-course-creer-une-cli-interactive-avec-quarkus/",
+    "publishedAt": "2026-08-13",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/07/quarkusCLI.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "CLI"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Apprendre à un baleineau de compagnie à faire ses courses sans quitter sa chambre."
+  },
+  {
+    "slug": "le-tableau-daffichage-de-la-salle-commune-sse-avec-quarkus",
+    "title": "Le tableau d'affichage de la salle commune : SSE avec Quarkus",
+    "url": "https://www.sfeir.dev/back/le-tableau-daffichage-de-la-salle-commune-sse-avec-quarkus/",
+    "publishedAt": "2026-08-12",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/07/quarkusSSE.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "SSE",
+      "Server Sent Events"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "C'est très exactement le problème que le polling résout mal et que le SSE (Server-Sent Events) résout bien."
+  },
+  {
+    "slug": "le-tavernier-aux-huit-bras-la-programmation-reactive-vue-depuis-le-comptoir",
+    "title": "Le tavernier aux huit bras : la programmation réactive vue depuis le comptoir",
+    "url": "https://www.sfeir.dev/back/le-tavernier-aux-huit-bras-la-programmation-reactive-vue-depuis-le-comptoir/",
+    "publishedAt": "2026-08-11",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/07/quarkusReactive.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Reactive"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "C'est exactement ce que fait un thread bloquant pendant un appel réseau, une requête base de données, ou n'importe quelle opération qui prend du temps sans consommer de CPU."
+  },
+  {
+    "slug": "spring-boot-quarkus-et-struts-2-benchmark-comparatif-de-trois-frameworks-backend-java",
+    "title": "Spring Boot, Quarkus et Struts 2 : benchmark comparatif de trois frameworks backend Java",
+    "url": "https://www.sfeir.dev/back/spring-boot-quarkus-et-struts-2-benchmark-comparatif-de-trois-frameworks-backend-java/",
+    "publishedAt": "2026-08-06",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/benchmark.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "quarkus",
+      "Struts",
+      "benchmark"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "L'écosystème Java backend a beaucoup évolué. Trois frameworks illustrent bien cette trajectoire, chacun avec son époque et sa philosophie :"
+  },
+  {
+    "slug": "devlille-retour-sur-ledition-2026",
+    "title": "DevLille 2026",
+    "url": "https://www.sfeir.dev/back/devlille-retour-sur-ledition-2026/",
+    "publishedAt": "2026-07-29",
+    "tags": [
+      "Conference",
+      "Speaker",
+      "Talk"
+    ],
+    "categories": [
+      "events"
+    ],
+    "excerpt": "Le DevLille, anciennement Devfest Lille, est un événement tech communautaire dédié à la communauté lilloise. Historiquement, l'événement était organisé dans un programme Google de grande envergure et présent un peu…"
+  },
+  {
+    "slug": "architectures-spring-boot-tour-dhorizon",
+    "title": "Architectures Spring Boot : tour d'horizon",
+    "url": "https://www.sfeir.dev/back/architectures-spring-boot-tour-dhorizon/",
+    "publishedAt": "2026-07-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/architecture.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Architecture"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Il existe d'autres façons d'organiser un code Spring Boot, chacune avec ses propres arbitrages. Cet article fait un tour d'horizon de cinq architectures :"
+  },
+  {
+    "slug": "la-taverne-graphql-aller-plus-loin-avec-le-client-quarkus",
+    "title": "La Taverne GraphQL : aller plus loin avec le client Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-graphql-aller-plus-loin-avec-le-client-quarkus/",
+    "publishedAt": "2026-07-16",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/quarkus-graphql-3.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "GraphQL"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "L'antenne de la guilde fonctionne désormais correctement. Elle interroge la taverne principale, récupère les aventuriers, envoie les nouveaux arrivants au registre, et le tout repose sur un client typesafe généré…"
+  },
+  {
+    "slug": "dans-les-coulisses-de-the-falling-whale-securite-push-et-javascript",
+    "title": "Dans les coulisses de The Falling Whale : sécurité, Push et JavaScript",
+    "url": "https://www.sfeir.dev/back/dans-les-coulisses-de-the-falling-whale-securite-push-et-javascript/",
+    "publishedAt": "2026-07-15",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/vaadin-quarkus.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Vaadin",
+      "JavaScript"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans une taverne bien tenue, il ne suffit pas d’avoir une belle salle et une carte lisible. Il faut aussi contrôler l’accès au comptoir, prévenir le personnel quand la salle s’agite, et savoir accrocher au mur une carte…"
+  },
+  {
+    "slug": "comprendre-les-annotations-dans-quarkus-guide-et-exemples",
+    "title": "Comprendre les annotations dans Quarkus : guide et exemples",
+    "url": "https://www.sfeir.dev/back/comprendre-les-annotations-dans-quarkus-guide-et-exemples/",
+    "publishedAt": "2026-07-09",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260407_1038_Image-Generation_simple_compose_01knkhfdfyf0m8b2grtvt2jk8e.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Quarkus met aussi les annotations au cœur de l'expérience développeur. Construit sur les standards Java (CDI, JAX-RS, MicroProfile), il permet de déclarer le comportement d'une application avec un minimum de…"
+  },
+  {
+    "slug": "les-skills-donner-un-vrai-metier-a-votre-agent-ia",
+    "title": "Les Skills : donner un vrai métier à votre agent IA",
+    "url": "https://www.sfeir.dev/ia/les-skills-donner-un-vrai-metier-a-votre-agent-ia/",
+    "publishedAt": "2026-07-08",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/skills.png",
+    "tags": [
+      "IA",
+      "skills",
+      "codex",
+      "Claude"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Il y a quelques temps, on a posé une distinction simple sur ce média : les tools, c'est la caisse à outils de l'agent IA, et les skills, c'est son savoir-faire. Le tournevis électrique d'un côté, la compétence \"réparer…"
+  },
+  {
+    "slug": "4-fonctionnalites-openapi-que-tu-ignores-et-qui-tallegeraient-serieusement-la-vie",
+    "title": "4 fonctionnalités OpenAPI que vous ignorez (et qui vous allégeraient sérieusement la vie)",
+    "url": "https://www.sfeir.dev/back/4-fonctionnalites-openapi-que-tu-ignores-et-qui-tallegeraient-serieusement-la-vie/",
+    "publishedAt": "2026-07-07",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/openAPI.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Spring Doc",
+      "swagger"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Partons d'un constat, une situations que beaucoup d'entre nous avons sans doute rencontré :"
+  },
+  {
+    "slug": "stop-au-code-redondant-clean-architecture-ddd-et-genericite-appliques-au-crud",
+    "title": "Stop au code redondant : clean Architecture, DDD et généricité appliqués au CRUD",
+    "url": "https://www.sfeir.dev/back/stop-au-code-redondant-clean-architecture-ddd-et-genericite-appliques-au-crud/",
+    "publishedAt": "2026-07-07",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/cleanArchDDD.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "clean architecture",
+      "DDD"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans beaucoup de projets Java Spring Boot, une impression revient rapidement : on écrit toujours la même chose. Un controller par entité, un service presque identique, des DTOs qui se répètent, une couche repository qui…"
+  },
+  {
+    "slug": "la-taverne-graphql-consommer-une-api-graphql-avec-quarkus",
+    "title": "La Taverne GraphQL : consommer une API GraphQL avec Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-graphql-consommer-une-api-graphql-avec-quarkus/",
+    "publishedAt": "2026-06-25",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/quarkus-graphql-2.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "GraphQL"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Notre taverne GraphQL fonctionne désormais parfaitement. Les aventuriers consultent les quêtes disponibles, les nouveaux arrivants s'inscrivent au registre, et le schéma GraphQL est généré automatiquement par Quarkus à…"
+  },
+  {
+    "slug": "notebooklm-donne-une-nouvelle-dimension-a-vos-notes-et-idees",
+    "title": "NotebookLM : donné une nouvelle dimension à vos notes et idées",
+    "url": "https://www.sfeir.dev/ia/notebooklm-donne-une-nouvelle-dimension-a-vos-notes-et-idees/",
+    "publishedAt": "2026-06-25",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/notebookLM.png",
+    "tags": [
+      "IA",
+      "Notebook",
+      "RAG",
+      "REX",
+      "Tools"
+    ],
+    "categories": [
+      "ai-emerging",
+      "product-practice"
+    ],
+    "excerpt": "Qu'il s'agisse d'un wiki d'entreprise, d'un dossier rempli de fichiers Markdown ou d'une collection de documents PDF, nous passons souvent beaucoup de temps à produire de la connaissance... pour finalement la consulter…"
+  },
+  {
+    "slug": "qute-le-scribe-du-donjon-pour-afficher-la-taverne-avec-quarkus",
+    "title": "Qute : le scribe du donjon pour afficher la taverne avec Quarkus",
+    "url": "https://www.sfeir.dev/back/qute-le-scribe-du-donjon-pour-afficher-la-taverne-avec-quarkus/",
+    "publishedAt": "2026-06-25",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260408_1303_Image-Generation_simple_compose_01knpc51g7e7f8ypydjw76vmc8.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans la salle commune, le feu crépite. Le tavernier déroule un parchemin : ce n’est pas la carte d’un donjon, mais la mise en page du menu. Chaque salle, chaque porte, chaque recoin doit s’afficher sans trembler… même…"
+  },
+  {
+    "slug": "decouvrir-les-tests-par-propriete-avec-java-et-jqwik",
+    "title": "Découvrir les tests par propriété avec Java et jqwik",
+    "url": "https://www.sfeir.dev/back/decouvrir-les-tests-par-propriete-avec-java-et-jqwik/",
+    "publishedAt": "2026-06-24",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/testProperties.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Test",
+      "Test unitaire",
+      "Testing"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Cependant, malgré leur puissance, les tests paramétrés possèdent la même limite que les tests unitaires classiques : les données utilisées sont toujours choisies par le développeur."
+  },
+  {
+    "slug": "la-taverne-graphql-decouvrir-graphql-avec-quarkus",
+    "title": "La Taverne GraphQL : découvrir GraphQL avec Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-graphql-decouvrir-graphql-avec-quarkus/",
+    "publishedAt": "2026-06-24",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/quarkus-graphql.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "GraphQL"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans les auberges du royaume, les aventuriers ont tous des besoins différents."
+  },
+  {
+    "slug": "tests-par-propriete-generateurs-custom-pour-des-donnees-realistes",
+    "title": "Tests par propriété : générateurs custom pour des données réalistes",
+    "url": "https://www.sfeir.dev/back/tests-par-propriete-generateurs-custom-pour-des-donnees-realistes/",
+    "publishedAt": "2026-06-24",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/propertieTest.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Test",
+      "Test unitaire",
+      "Testing"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Cette approche est déjà très puissante, mais dans une application réelle nous manipulons rarement des entiers ou des chaînes isolées. Nous travaillons plutôt avec des adresses email, des dates, des utilisateurs ou…"
+  },
+  {
+    "slug": "la-taverne-a-lepreuve-du-siege-tester-la-resilience-avec-gatling",
+    "title": "La taverne à l'épreuve du siège : tester la résilience avec Gatling",
+    "url": "https://www.sfeir.dev/back/la-taverne-a-lepreuve-du-siege-tester-la-resilience-avec-gatling/",
+    "publishedAt": "2026-06-23",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260420_1855_Image-Generation_simple_compose_01kpnx24fbee1rwdznrpjn1zmy.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Gatling",
+      "Testing"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Dans l'article précédent, la taverne que nous avons développé en quarkus avait été équipée de ses premiers garde-fous : un comptoir sous contrôle, un tavernier qui retente sa chance dans les escaliers, une cuisine…"
+  },
+  {
+    "slug": "la-taverne-aux-grimoires-versionner-une-api-rest-avec-quarkus",
+    "title": "La Taverne aux Grimoires - versionner une API REST avec Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-aux-grimoires-versionner-une-api-rest-avec-quarkus/",
+    "publishedAt": "2026-06-23",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/quarkus-versioning.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "API",
+      "versioning",
+      "REST"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "À la taverne The Falling Whale, le menu a longtemps tenu sur une ardoise."
+  },
+  {
+    "slug": "la-taverne-panache-persister-les-recettes-avec-quarkus",
+    "title": "La Taverne Panache : persister les recettes avec Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-panache-persister-les-recettes-avec-quarkus/",
+    "publishedAt": "2026-06-23",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/quarkus-panache.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Database"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans les caves de la taverne, tout finit toujours par se perdre si personne ne tient les registres."
+  },
+  {
+    "slug": "la-taverne-sous-controle-maitriser-les-flux-avec-quarkus",
+    "title": "La taverne sous contrôle : maîtriser les flux avec Quarkus",
+    "url": "https://www.sfeir.dev/back/la-taverne-sous-controle-maitriser-les-flux-avec-quarkus/",
+    "publishedAt": "2026-06-22",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260417_1441_Image-Generation_simple_compose_01kpdqbvn9f9bt2g4kdraek5rk.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Resilience"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Dans toute bonne taverne médiévale, il y a un moment où l’ordre vacille. Les aventuriers affluent, les chopes se tendent en rafale, la cave devient un lieu de chaos, et le pauvre tavernier tente de suivre la cadence…"
+  },
+  {
+    "slug": "quand-la-taverne-monte-en-charge-prometheus-grafana-et-alerting-avec-quarkus",
+    "title": "Quand la taverne monte en charge — Prometheus, Grafana et alerting avec Quarkus",
+    "url": "https://www.sfeir.dev/back/quand-la-taverne-monte-en-charge-prometheus-grafana-et-alerting-avec-quarkus/",
+    "publishedAt": "2026-06-22",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260416_1033_Image-Generation_simple_compose_01kpaprvp5fm5vfa89pm7cpkc7.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Grafana",
+      "Prometheus",
+      "Observability"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La taverne tourne. Les clients sont servis. Les traces racontent déjà l'histoire de chaque commande. Mais au fil de la soirée, une vérité s'impose :"
+  },
+  {
+    "slug": "observer-la-taverne-en-pleine-effervescence-observabilite-avec-quarkus",
+    "title": "Observer la taverne en pleine effervescence — observabilité avec Quarkus",
+    "url": "https://www.sfeir.dev/back/observer-la-taverne-en-pleine-effervescence-observabilite-avec-quarkus/",
+    "publishedAt": "2026-06-21",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260415_1313_Image-Generation_simple_compose_01kp8dh8kre6681f7jcg79cpmq.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Observability"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La taverne est pleine. Les commandes s'enchaînent. Les pièces tintent. Et pourtant, une question demeure :"
+  },
+  {
+    "slug": "cartographier-les-pieges-dun-donjon-industrialiser-la-gestion-des-erreurs-avec-quarkus",
+    "title": "Cartographier les pièges d'un donjon : industrialiser la gestion des erreurs avec Quarkus",
+    "url": "https://www.sfeir.dev/back/cartographier-les-pieges-dun-donjon-industrialiser-la-gestion-des-erreurs-avec-quarkus/",
+    "publishedAt": "2026-06-18",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260403_1327_Adventurers--Strategic-Gathering_simple_compose_01kn9hh4a9e7vb2tm1m08qjfp4.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Exceptions",
+      "erreurs"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La grande salle de la taverne est calme. Sur la table centrale, une carte du donjon est déployée."
+  },
+  {
+    "slug": "pourquoi-42-labsurde-reponse-a-la-grande-question-de-la-vie-de-lunivers-et-du-reste",
+    "title": "Pourquoi 42 ? L'absurde réponse à la grande question de la vie, de l'univers et du reste",
+    "url": "https://www.sfeir.dev/pourquoi-42-labsurde-reponse-a-la-grande-question-de-la-vie-de-lunivers-et-du-reste/",
+    "publishedAt": "2026-06-18",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/42.png",
+    "tags": [
+      "Culture Geek"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Douglas Adams n'est pas un auteur de science-fiction classique. Là où beaucoup de ses contemporains construisent des futurs crédibles, lui préfère démonter les mécanismes mêmes qui donnent du sens à ces récits."
+  },
+  {
+    "slug": "vulnerabilites-de-linfrastructure-dinternet-passe-present-et-futur",
+    "title": "Vulnérabilités de l'infrastructure d'Internet : passé, présent et futur",
+    "url": "https://www.sfeir.dev/securite/vulnerabilites-de-linfrastructure-dinternet-passe-present-et-futur/",
+    "publishedAt": "2026-06-08",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/photo-1597733336794-12d05021d510.jpeg",
+    "tags": [
+      "Sécurité",
+      "Resilience"
+    ],
+    "categories": [
+      "resilience-testing",
+      "computing-history"
+    ],
+    "excerpt": "Internet n’est pas une abstraction : derrière les flux immatériels se cachent des câbles, des routeurs, des protocoles. C’est cette infrastructure qui, depuis les débuts d’ARPANET jusqu’aux constellations satellitaires…"
+  },
+  {
+    "slug": "securiser-le-cellier-dune-taverne-avec-basic-auth-dans-quarkus",
+    "title": "Securiser le cellier d'une taverne avec Basic Auth dans Quarkus",
+    "url": "https://www.sfeir.dev/back/securiser-le-cellier-dune-taverne-avec-basic-auth-dans-quarkus/",
+    "publishedAt": "2026-06-04",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/03/20260331_2010_Image-Generation_simple_compose_01kn2hcsj8ecjtgzxkzw112rfx.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Sécurité",
+      "basic auth"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La nuit tombe sur la taverne. Les tables se vident, les bougies vacillent, et il ne reste plus qu'un dernier problème a régler : protéger le cellier. Les roublards, voleurs et nains trop voraces rôdent. S'ils mettent la…"
+  },
+  {
+    "slug": "skills-vs-tools-la-difference-fondamentale-dans-un-agent-ia",
+    "title": "Skills vs Tools : la différence fondamentale dans un agent IA",
+    "url": "https://www.sfeir.dev/ia/skills-vs-tools-la-difference-fondamentale-dans-un-agent-ia/",
+    "publishedAt": "2026-05-28",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/C-est-pas-sorcier-les-secrets-du-generique-de-l-emission-culte.jpg",
+    "tags": [
+      "Késaco",
+      "IA",
+      "softskills",
+      "Tools",
+      "skills"
+    ],
+    "categories": [
+      "ai-emerging",
+      "definitions"
+    ],
+    "excerpt": "Eh bien non Fred, justement ! Même si les deux termes sont souvent mélangés, ils ne désignent pas du tout la même chose."
+  },
+  {
+    "slug": "la-taverne-multilingue",
+    "title": "La taverne multilingue",
+    "url": "https://www.sfeir.dev/back/la-taverne-multilingue/",
+    "publishedAt": "2026-05-27",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "i18n",
+      "l10n"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Ils veulent tous la même chose: être compris. Pourtant, la taverne répond toujours en français, comme si le monde entier partageait le même dialecte."
+  },
+  {
+    "slug": "creer-votre-server-mcp-dans-spring-boot",
+    "title": "Créer votre server MCP dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/creer-votre-server-mcp-dans-spring-boot/",
+    "publishedAt": "2026-05-22",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "IA",
+      "MCP"
+    ],
+    "categories": [
+      "ai-emerging",
+      "java-backend"
+    ],
+    "excerpt": "Pour ceux qui lisent régulièrement notre super blog, vous êtes probablement déjà tombés sur la vignette d'un de mes très nombreux articles."
+  },
+  {
+    "slug": "mettre-en-place-la-documentation-openapi-dans-une-application-quarkus",
+    "title": "Mettre en place la documentation OpenAPI dans une application Quarkus",
+    "url": "https://www.sfeir.dev/back/mettre-en-place-la-documentation-openapi-dans-une-application-quarkus/",
+    "publishedAt": "2026-05-21",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Documentation"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Dans cette première étape de la série sur Quarkus (qui se veut un reflet de celle sur Spring Boot, on met en place une documentation d’API REST propre et exploitable avec SmallRye OpenAPI et Swagger UI. On s’appuie sur…"
+  },
+  {
+    "slug": "syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception",
+    "title": "Syndrome de l'imposteur vs effet Dunning-Kruger : le duel de la perception",
+    "url": "https://www.sfeir.dev/back/syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception/",
+    "publishedAt": "2026-05-11",
+    "tags": [
+      "Story",
+      "Tendances",
+      "RH",
+      "Dunning Kruger",
+      "Syndrome de l imposteur"
+    ],
+    "categories": [
+      "computing-history",
+      "definitions"
+    ],
+    "excerpt": "Dans les métiers intellectuels, techniques ou créatifs, la compétence ne suffit pas. Encore faut-il être capable de l’évaluer correctement. Or, cette capacité est loin d’être naturelle. Deux biais cognitifs majeurs…"
+  },
+  {
+    "slug": "la-taverne-nocturne-traiter-les-flux-avec-quarkus-batch",
+    "title": "La Taverne Nocturne : traiter les flux avec Quarkus Batch",
+    "url": "https://www.sfeir.dev/back/la-taverne-nocturne-traiter-les-flux-avec-quarkus-batch/",
+    "publishedAt": "2026-05-07",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Batch"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "La salle est pleine depuis midi. Les aventuriers ont bu, mangé, commandé des tournées entières de Dragon Stout et d'Elven IPA. Derrière le comptoir, le tavernier a encaissé les coups, servi ce qu'il pouvait, noté les…"
+  },
+  {
+    "slug": "meme-definition",
+    "title": "Mèmes : définition",
+    "url": "https://www.sfeir.dev/success-story/meme-definition/",
+    "publishedAt": "2026-04-24",
+    "coverImage": "https://images.unsplash.com/photo-1611605698335-8b1569810432?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "mème",
+      "Success Story",
+      "Story",
+      "culture",
+      "Définition",
+      "culture web"
+    ],
+    "categories": [
+      "computing-history",
+      "definitions"
+    ],
+    "excerpt": "Un mème (ou meme, en anglais) est un contenu culturel qui se propage rapidement sur Internet, souvent sous forme d'image, de vidéo, de phrase ou de format réutilisable. Le principe est simple : une idée reconnaissable…"
+  },
+  {
+    "slug": "integration-de-kafka-dans-une-application-spring-boot",
+    "title": "Intégration de Kafka dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/integration-de-kafka-dans-une-application-spring-boot/",
+    "publishedAt": "2026-04-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2025/08/20250821_1747_Pixel-Messaging-Magic_simple_compose_01k36mx8k8f58szedhng0ct0f0.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Kafka"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le monde des architectures distribuées et des applications orientées événements, Apache Kafka s’est imposé comme l’une des technologies de messagerie les plus fiables et performantes. Il est particulièrement adapté…"
+  },
+  {
+    "slug": "integration-de-kafka-dans-une-application-spring-boot-allons-plus-loins",
+    "title": "Intégration de Kafka dans une application Spring Boot - Allons plus loin",
+    "url": "https://www.sfeir.dev/back/integration-de-kafka-dans-une-application-spring-boot-allons-plus-loins/",
+    "publishedAt": "2026-04-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2025/08/20250821_1747_Pixel-Messaging-Magic_simple_compose_01k36mx8k9e3j86xqd2j0fed62.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Kafka"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans l'article précédent, nous avons vu comment intégré facilement Kafka dans une application spring boot."
+  },
+  {
+    "slug": "transactional-outbox-la-piece-manquante-entre-votre-base-et-kafka",
+    "title": "Transactional Outbox : la pièce manquante entre votre base et Kafka",
+    "url": "https://www.sfeir.dev/back/transactional-outbox-la-piece-manquante-entre-votre-base-et-kafka/",
+    "publishedAt": "2026-04-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/03/20260303_1812_Image-Generation_simple_compose_01kjtazjn9eeg8zr89x59h3rm8.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "Messaging"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans l'article précédent sur Kafka puis dans la version avancée, nous avons vu comment publier et consommer des messages de manière fiable."
+  },
+  {
+    "slug": "frontmatter-pourquoi-lutiliser",
+    "title": "Frontmatter : pourquoi l'utiliser ?",
+    "url": "https://www.sfeir.dev/frontmatter-pourquoi-lutiliser/",
+    "publishedAt": "2026-04-17",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/03/20260325_1837_Image-Generation_remix_01kmk14mqwf3srbaj8r2q274d1.png",
+    "tags": [
+      "Késaco",
+      "Définition",
+      "markdown",
+      "Frontmatter",
+      "késako"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Le frontmatter est un bloc de métadonnées placé en tête d’un fichier texte (souvent Markdown), généralement encadré par des délimiteurs ---. Il sert à décrire le document : titre, dates, tags, statut, image, etc…"
+  },
+  {
+    "slug": "ameliorer-son-cache-spring-boot-avec-caffeine-partie-2",
+    "title": "Améliorer son cache Spring Boot avec Caffeine - partie 2",
+    "url": "https://www.sfeir.dev/back/ameliorer-son-cache-spring-boot-avec-caffeine-partie-2/",
+    "publishedAt": "2026-04-16",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2025/09/20250919_1029_Pixelated-Cache-Adventure_simple_compose_01k5ghc4vzfwes6jxsv0aq91tx.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Cache"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un article précédent, nous avons vu comment mettre en place un cache en mémoire simple avec Spring Boot en utilisant uniquement le ConcurrentMapCacheManager. Cette approche est idéale pour comprendre le mécanisme…"
+  },
+  {
+    "slug": "mise-en-cache-avec-redis-dans-spring-boot-partie-3",
+    "title": "Mise en cache avec Redis dans Spring Boot - partie 3",
+    "url": "https://www.sfeir.dev/back/mise-en-cache-avec-redis-dans-spring-boot-partie-3/",
+    "publishedAt": "2026-04-16",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2025/09/IMG_4359.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Cache"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "La mise en cache est une pratique incontournable pour améliorer les performances d’une application en réduisant les accès coûteux à la base de données ou à une API externe. Dans un précédent article, nous avons exploré…"
+  },
+  {
+    "slug": "mise-en-place-du-cache-dans-une-application-spring-boot",
+    "title": "Mise en place du cache dans une application Spring Boot - partie 1",
+    "url": "https://www.sfeir.dev/back/mise-en-place-du-cache-dans-une-application-spring-boot/",
+    "publishedAt": "2026-04-16",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2025/08/20250821_1329_Retro-Spring-Boot-Adventure_simple_compose_01k3665010eqyvvjx8rphcfg2r.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Performance",
+      "Cache"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans toute application moderne, la performance et la réactivité sont des enjeux majeurs. Les utilisateurs s’attendent à obtenir des réponses rapides, même lorsque les traitements sous-jacents sont coûteux. Le cache…"
+  },
+  {
+    "slug": "agrandissons-lorchestre-avec-la-guitare",
+    "title": "Agrandissons l'orchestre avec la guitare",
+    "url": "https://www.sfeir.dev/back/agrandissons-lorchestre-avec-la-guitare/",
+    "publishedAt": "2026-04-15",
+    "tags": [
+      "Back",
+      "Java",
+      "musique"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans les précédents chapitres, nous avons exploré le monde du son numérique sous deux angles : d’abord l’écoute, en capturant les ondes à travers un microphone ; puis la création, en donnant forme à ces ondes grâce à un…"
+  },
+  {
+    "slug": "proteger-le-livre-de-comptes-et-le-coffre-fort-avec-jwt-dans-quarkus",
+    "title": "Proteger le livre de comptes et le coffre fort avec JWT dans Quarkus",
+    "url": "https://www.sfeir.dev/back/proteger-le-livre-de-comptes-et-le-coffre-fort-avec-jwt-dans-quarkus/",
+    "publishedAt": "2026-04-13",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "Sécurité",
+      "JWT"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Les torches crépitent dans la salle du trésor. Le cellier est déjà sous clé, mais le livre de comptes et le coffre fort exigent mieux qu'une simple serrure. Ici, une clé ne suffit plus. Ce qu’il faut, c’est une preuve."
+  },
+  {
+    "slug": "gestion-des-taches-asynchrones-avec-spring-boot-et-project-reactor",
+    "title": "Gestion des tâches asynchrones avec Spring Boot et Project Reactor",
+    "url": "https://www.sfeir.dev/back/gestion-des-taches-asynchrones-avec-spring-boot-et-project-reactor/",
+    "publishedAt": "2026-04-03",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250821_1658_Retro-Pixel-Data-Adventure_simple_compose_01k36j2y2dehk9rbhenh9g9rsq.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Project Reactor"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Cet article explore comment utiliser Spring Boot avec Project Reactor pour implémenter des traitements asynchrones et réactifs dans une application Java. Il montre comment configurer Reactor, utiliser les types Mono et…"
+  },
+  {
+    "slug": "threads-virtuels-et-gestion-de-fichiers",
+    "title": "Threads virtuels et gestion de fichiers",
+    "url": "https://www.sfeir.dev/back/threads-virtuels-et-gestion-de-fichiers/",
+    "publishedAt": "2026-04-03",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250918_1245_Retro-Virtual-Threads_simple_compose_01k5e6r4neeyna9w5gnd37wgst.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Loom"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Depuis toujours, la gestion de la concurrence en Java repose sur les threads traditionnels du système d’exploitation. Ces derniers, bien que puissants, sont relativement coûteux en mémoire et en ressources lorsqu’il…"
+  },
+  {
+    "slug": "http-418-histoire-dune-blague",
+    "title": "HTTP 418 - histoire d'une blague",
+    "url": "https://www.sfeir.dev/tendances/http-418-histoire-dune-blague/",
+    "publishedAt": "2026-04-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/04/IMG_5340.webp",
+    "tags": [
+      "histoire",
+      "418",
+      "Humour",
+      "Tendances",
+      "Story"
+    ],
+    "categories": [
+      "computing-history",
+      "product-practice"
+    ],
+    "excerpt": "Certains codes HTTP signalent des erreurs. D’autres redirigent, authentifient ou confirment. Le 418, lui… raconte une blague."
+  },
+  {
+    "slug": "ludotheque-augmentee-un-rag-local-avec-spring-ai-ollama-et-chroma",
+    "title": "Ludothèque augmentée : un RAG local avec Spring AI, Ollama et Chroma",
+    "url": "https://www.sfeir.dev/back/ludotheque-augmentee-un-rag-local-avec-spring-ai-ollama-et-chroma/",
+    "publishedAt": "2026-03-27",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260308_1508_Image-Generation_simple_compose_01kk6wdfwdfx58c3whevc4x26x.png",
+    "tags": [
+      "Back",
+      "IA",
+      "Java",
+      "Spring Boot",
+      "RAG",
+      "Gaming"
+    ],
+    "categories": [
+      "ai-emerging",
+      "java-backend"
+    ],
+    "excerpt": "J'adore les jeux de société, et la ludothèque commence à prendre une place très sérieuse à la maison."
+  },
+  {
+    "slug": "application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience",
+    "title": "Application à toute épreuve : transformez votre application en forteresse de résilience",
+    "url": "https://www.sfeir.dev/back/application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience/",
+    "publishedAt": "2026-03-26",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260320_0856_Image-Generation_simple_compose_01km53xe30epjv0s5p4krsxwvk.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "chaos",
+      "Resilience",
+      "Gatling"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Microservices, API tierces, bases partagées, réseaux capricieux, cloud qui scale… les pannes ne sont plus l’exception. L’objectif n’est plus d’“éviter” l’incident, mais de maintenir un service acceptable même quand tout…"
+  },
+  {
+    "slug": "de-la-question-naturelle-a-la-requete-jpa-tool-calling-avec-spring-ai",
+    "title": "De la question naturelle à la requête JPA : tool calling avec Spring AI",
+    "url": "https://www.sfeir.dev/back/de-la-question-naturelle-a-la-requete-jpa-tool-calling-avec-spring-ai/",
+    "publishedAt": "2026-03-26",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260305_1834_Neon-AI-Command-Center_simple_compose_01kjzh0ghgfj0r66273mwn93gd.png",
+    "tags": [
+      "Back",
+      "IA",
+      "Java",
+      "Spring Boot",
+      "LLM",
+      "Tools"
+    ],
+    "categories": [
+      "ai-emerging",
+      "java-backend"
+    ],
+    "excerpt": "Dans Et si on intégrait LangChain dans Spring Boot ? Partie 1, nous avons branché un LLM. Dans Et si on intégrait LangChain dans Spring Boot ? Partie 2 nous avons commencé à parler de tools."
+  },
+  {
+    "slug": "et-si-on-integrait-langchain-dans-spring-boot-partie-1",
+    "title": "Et si on intégrait LangChain dans  Spring Boot ? Partie 1",
+    "url": "https://www.sfeir.dev/back/et-si-on-integrait-langchain-dans-spring-boot-partie-1/",
+    "publishedAt": "2026-03-25",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/20251011_1643_Pixel-Art-LangChain-Adventure_simple_compose_01k79vh20vezrsx8epbc0qcshf.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "langchain",
+      "Mistral",
+      "IA",
+      "LLM"
+    ],
+    "categories": [
+      "ai-emerging",
+      "java-backend"
+    ],
+    "excerpt": "Depuis l’apparition des modèles de langage de grande taille (LLM), le monde du développement logiciel vit une transformation profonde. Ces modèles — capables de comprendre et de générer du texte de manière cohérente…"
+  },
+  {
+    "slug": "et-si-on-integrait-langchain-dans-spring-boot-partie-2",
+    "title": "Et si on intégrait LangChain dans  Spring Boot ? Partie 2",
+    "url": "https://www.sfeir.dev/back/et-si-on-integrait-langchain-dans-spring-boot-partie-2/",
+    "publishedAt": "2026-03-25",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/20251011_1643_Pixel-Art-LangChain-Adventure_simple_compose_01k79vh20tef693g3rvf3g6n88.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "IA",
+      "Mistral",
+      "langchain"
+    ],
+    "categories": [
+      "ai-emerging",
+      "java-backend"
+    ],
+    "excerpt": "Dans la première partie, nous avons découvert comment LangChain4j permet d’interagir avec les modèles de langage à travers une intégration manuelle et structurée dans une application Spring Boot. Aujourd’hui, nous…"
+  },
+  {
+    "slug": "hommage-a-chuck-norris-le-dernier-commit",
+    "title": "Hommage à Chuck Norris : le dernier commit",
+    "url": "https://www.sfeir.dev/tendances/hommage-a-chuck-norris-le-dernier-commit/",
+    "publishedAt": "2026-03-23",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/chuck.png",
+    "tags": [
+      "portrait",
+      "hommage",
+      "geek",
+      "Chuck Norris",
+      "Story",
+      "Success Story",
+      "Tendances"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Cette semaine, le monde de la tech ne vient pas de perdre un simple utilisateur… mais son admin root."
+  },
+  {
+    "slug": "gerer-des-requetes-dynamiques-avec-spring-boot-et-les-sealed-interfaces",
+    "title": "Gérer des requêtes dynamiques avec Spring Boot et les Sealed Interfaces",
+    "url": "https://www.sfeir.dev/back/gerer-des-requetes-dynamiques-avec-spring-boot-et-les-sealed-interfaces/",
+    "publishedAt": "2026-03-19",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260318_1259_Image-Generation_remix_01km0d0q0ee7k8trjxftt0fr74.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'API REST, il est courant de rencontrer des scénarios où un point d'entrée unique doit pouvoir accepter des charges utiles (payloads) JSON de structures différentes. Par exemple, un système de…"
+  },
+  {
+    "slug": "accelerer-son-application-spring-boot-grace-a-lasynchrone",
+    "title": "Accélérer son application Spring Boot grâce à l’asynchrone",
+    "url": "https://www.sfeir.dev/back/accelerer-son-application-spring-boot-grace-a-lasynchrone/",
+    "publishedAt": "2026-03-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250822_1631_Pixelated-Async-Juggler_simple_compose_01k392xdsfecr9eb49jbpt4snw.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Asynchrone"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans les applications modernes, la réactivité est devenue essentielle. Qu’il s’agisse de lancer des calculs intensifs ou d’interroger des API externes, il est préférable de ne pas bloquer le fil principal. Spring Boot…"
+  },
+  {
+    "slug": "integration-de-jms-dans-une-application-spring-boot",
+    "title": "Intégration de JMS dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/integration-de-jms-dans-une-application-spring-boot/",
+    "publishedAt": "2026-03-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260317_1331_Image-Generation_simple_compose_01kkxwdphtfwgvvy04e1eak1bh.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Messaging",
+      "JMS"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le monde de l’entreprise, la communication asynchrone entre applications est essentielle pour garantir la résilience, la scalabilité et le découplage des systèmes. Les files de messages jouent ici un rôle…"
+  },
+  {
+    "slug": "spring-data-rest-creer-des-api-sans-controllers",
+    "title": "Spring Data REST - créer des API sans controllers",
+    "url": "https://www.sfeir.dev/back/spring-data-rest-creer-des-api-sans-controllers/",
+    "publishedAt": "2026-03-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260311_1847_Magical-API-Garden_simple_compose_01kkf04zcafg7at2z8gsh8wh2v.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "API"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Créer une API REST en Spring Boot, c'est souvent une succession de contrôleurs, DTO, services, tests, documentation. C'est robuste, mais pas toujours nécessaire."
+  },
+  {
+    "slug": "touraine-tech-rencontre-avec-des-speakers",
+    "title": "Touraine Tech 2026 : rencontre avec des speakers",
+    "url": "https://www.sfeir.dev/touraine-tech-rencontre-avec-des-speakers/",
+    "publishedAt": "2026-03-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/logo--1-.svg",
+    "tags": [
+      "Speaker",
+      "Conference",
+      "Talk"
+    ],
+    "categories": [
+      "events"
+    ],
+    "excerpt": "Estelle Landry est actuellement Product Manager chez Tutteo, et travaille sur l'outil Flat.io une application collaborative d’édition de partitions musicales, comparable à un Google Docs dédié à la musique."
+  },
+  {
+    "slug": "un-mur-de-lampes-a-lave-pour-la-securite",
+    "title": "Un mur de lampes à lave pour la sécurité",
+    "url": "https://www.sfeir.dev/back/un-mur-de-lampes-a-lave-pour-la-securite/",
+    "publishedAt": "2026-03-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/task_01k8tr2f0nezfvtc38x4fmb9y6_1761834376_img_0.webp",
+    "tags": [
+      "Back",
+      "Java",
+      "Sécurité",
+      "chaos"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "À la fin des années 1990, l’entreprise Silicon Graphics (SGI) imagina une approche aussi poétique qu’originale pour produire de l’aléatoire véritable : Lavarand. Plutôt que de s’appuyer uniquement sur des algorithmes…"
+  },
+  {
+    "slug": "elasticsearch-spring-boot-premiers-pas-partie-2",
+    "title": "Elasticsearch & Spring Boot – Premiers pas (Partie 2)",
+    "url": "https://www.sfeir.dev/back/elasticsearch-spring-boot-premiers-pas-partie-2/",
+    "publishedAt": "2026-03-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260316_1749_Image-Generation_simple_compose_01kkvrse2tf0yaqymj7dacaak2.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "ELK",
+      "Kibana",
+      "Elasticsearch",
+      "Logstash"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le précédent article, nous avons découvert comment intégrer Elasticsearch avec Spring Boot pour profiter de ses capacités de recherche full-text. Mais dans les environnements professionnels, Elasticsearch prend…"
+  },
+  {
+    "slug": "elasticsearch-spring-boot-premiers-pas-partie-1",
+    "title": "Elasticsearch & Spring Boot – Premiers pas (Partie 1)",
+    "url": "https://www.sfeir.dev/back/elasticsearch-spring-boot-premiers-pas-partie-1/",
+    "publishedAt": "2026-03-13",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260316_1753_Image-Generation_simple_compose_01kkvs1fmbfsh8mrb7bmwh204k.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "ELK"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un monde où les utilisateurs exigent des recherches rapides et pertinentes, Elasticsearch se distingue comme une solution de choix pour la recherche full-text et l’analyse de données. Associé à Spring Boot, il…"
+  },
+  {
+    "slug": "la-responsabilite-societale-des-entreprises-rse-un-role-majeur-dans-les-entreprises-modernes",
+    "title": "La responsabilité sociétale des entreprises (RSE) : un levier majeur pour les organisations modernes",
+    "url": "https://www.sfeir.dev/la-responsabilite-societale-des-entreprises-rse-un-role-majeur-dans-les-entreprises-modernes/",
+    "publishedAt": "2026-03-13",
+    "coverImage": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fFJTRXxlbnwwfHx8fDE3NDQyOTY2MDN8MA&ixlib=rb-4.0.3&q=80&w=1304",
+    "tags": [
+      "RSE",
+      "Génération Z",
+      "GenZ",
+      "social"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Dans un monde où les enjeux environnementaux, sociaux et éthiques occupent une place croissante, la Responsabilité Sociétale des Entreprises (RSE) s’impose comme un pilier incontournable pour les entreprises modernes…"
+  },
+  {
+    "slug": "mise-en-place-de-querydsl-dans-une-application-spring-boot",
+    "title": "Mise en place de QueryDSL dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/mise-en-place-de-querydsl-dans-une-application-spring-boot/",
+    "publishedAt": "2026-03-07",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250914_0917_Pixelated-Query-Adventure_simple_compose_01k53h8y7qfv2axc8ze4wksah8.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Spring Data",
+      "QueryDSL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans une application d’entreprise, la gestion des données ne se limite pas à de simples opérations de création, lecture, mise à jour et suppression (CRUD). Les utilisateurs souhaitent souvent rechercher des informations…"
+  },
+  {
+    "slug": "integration-de-ldap-dans-une-application-spring-boot-avec-spring-security",
+    "title": "Intégration de LDAP dans une application Spring Boot avec Spring Security",
+    "url": "https://www.sfeir.dev/back/integration-de-ldap-dans-une-application-spring-boot-avec-spring-security/",
+    "publishedAt": "2026-03-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250829_1440_Pixel-LDAP-Adventure_simple_compose_01k3txbm7ff33r0q1yxht30yd3.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "LDAP"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "De nombreuses applications modernes doivent gérer l’authentification des utilisateurs et leurs autorisations. Plutôt que de recréer un système interne, les entreprises centralisent souvent cette gestion via un annuaire…"
+  },
+  {
+    "slug": "papa-dessine-moi-un-jeu-video",
+    "title": "Papa, dessine-moi un jeu vidéo",
+    "url": "https://www.sfeir.dev/back/papa-dessine-moi-un-jeu-video/",
+    "publishedAt": "2026-03-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/20260129_1530_Image-Generation_simple_compose_01kg52hgv6env9x448jvwzczxy.png",
+    "tags": [
+      "Back",
+      "Java",
+      "jeux vidéos",
+      "Retro",
+      "Gaming"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Quand on parle de créer un jeu vidéo avec un enfant, on imagine parfois tout de suite des mondes immenses, des graphismes complexes, des moteurs sophistiqués."
+  },
+  {
+    "slug": "et-si-vos-prochaines-migrations-etaient-simples",
+    "title": "Et si vos prochaines migrations étaient simples ?",
+    "url": "https://www.sfeir.dev/back/et-si-vos-prochaines-migrations-etaient-simples/",
+    "publishedAt": "2026-03-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/task_01kebnst2kedyt4sf0z1kw9n1j_1767771046_img_1.webp",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "junit",
+      "Migration",
+      "open source",
+      "OpenRewrite"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "La migration technique, c’est l’art de quitter le confort douillet de Java 11 pour partir à la chasse aux Virtual Threads de Java 21, en trébuchant sur chaque record de Java 17, tout en sachant pertinemment que Java 25…"
+  },
+  {
+    "slug": "implementation-dun-systeme-de-notifications-en-temps-reel-avec-spring-boot-et-server-sent-events",
+    "title": "Implémentation d’un système de notifications en temps réel avec Spring Boot et Server-Sent Events",
+    "url": "https://www.sfeir.dev/back/implementation-dun-systeme-de-notifications-en-temps-reel-avec-spring-boot-et-server-sent-events/",
+    "publishedAt": "2026-03-03",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250822_0916_8-Bit-Notification-Wonderland_simple_compose_01k38a31s7e8n85ezxbha5em2h.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "SSE",
+      "Notifications"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Les applications modernes, qu’il s’agisse de tableaux de bord en entreprise, de plateformes e-commerce ou de systèmes de suivi en temps réel, nécessitent de fournir aux utilisateurs des informations instantanées…"
+  },
+  {
+    "slug": "evolution-de-lintelligence-artificielle-un-reve-ancien-devenu-realite-technologique",
+    "title": "L’évolution de l’intelligence artificielle : un rêve ancien devenu réalité technologique",
+    "url": "https://www.sfeir.dev/ia/evolution-de-lintelligence-artificielle-un-reve-ancien-devenu-realite-technologique/",
+    "publishedAt": "2026-03-02",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/20260130_0851_Image-Generation_simple_compose_01kg6y3dv2ek3bf05rk9m7zcsn-1.png",
+    "tags": [
+      "IA",
+      "IA Générative",
+      "histoire"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "L’intelligence artificielle est souvent présentée comme une révolution récente, née avec l’ordinateur moderne ou les grands modèles de langage."
+  },
+  {
+    "slug": "developpement-dapplications-en-ligne-de-commande-avec-spring-shell-dans-spring-boot",
+    "title": "Développement d’applications en ligne de commande avec Spring Shell dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/developpement-dapplications-en-ligne-de-commande-avec-spring-shell-dans-spring-boot/",
+    "publishedAt": "2026-03-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260316_1158_Image-Generation_simple_compose_01kkv4qch2f8frbemqfbxqz77y.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "shell",
+      "CLI"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Les interfaces en ligne de commande (CLI) représentent depuis longtemps un outil privilégié pour piloter efficacement des applications. Dans le monde professionnel, elles servent aussi bien aux tâches d’administration…"
+  },
+  {
+    "slug": "les-profils-dans-spring-boot",
+    "title": "Les profils dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/les-profils-dans-spring-boot/",
+    "publishedAt": "2026-03-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/20260121_1752_Image-Generation_simple_compose_01kfgqgvjkfcctb1t88fxvk717.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans toute application Spring Boot un tant soit peu sérieuse, une question finit toujours par se poser :"
+  },
+  {
+    "slug": "creons-un-synthetiseur-en-java",
+    "title": "Créons un synthétiseur en Java",
+    "url": "https://www.sfeir.dev/back/creons-un-synthetiseur-en-java/",
+    "publishedAt": "2026-02-25",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/20251019_0930_Pixelated-Synth-Symphony_simple_compose_01k7xnvz5dfw6a9vvpc7cr9xwj.png",
+    "tags": [
+      "Back",
+      "Java",
+      "musique"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un précédent article, nous avions exploré la capture et l’analyse du son dans un programme Java. Nous avions vu comment récupérer un signal audio via un microphone et l’afficher sous forme d’onde, ouvrant ainsi la…"
+  },
+  {
+    "slug": "cloud-souverainete-et-droit-extraterritorial",
+    "title": "Cloud, souveraineté et droit extraterritorial",
+    "url": "https://www.sfeir.dev/cloud/cloud-souverainete-et-droit-extraterritorial/",
+    "publishedAt": "2026-02-24",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_0913_Image-Generation_simple_compose_01kh0qbjjqep3s5za4x0wrpacy.png",
+    "tags": [
+      "Cloud",
+      "souveraineté",
+      "Souveraineté numérique"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "⚠️ Avertissement Cet article a pour objectif d’éclairer les enjeux juridiques et techniques liés au cloud computing et au droit extraterritorial, notamment le CLOUD Act américain. Il ne constitue ni un avis juridique…"
+  },
+  {
+    "slug": "integration-de-thymeleaf-dans-une-application-spring-boot",
+    "title": "Intégration de Thymeleaf dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/integration-de-thymeleaf-dans-une-application-spring-boot/",
+    "publishedAt": "2026-02-24",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250825_1648_Pixelated-Thymeleaf-Magic_simple_compose_01k3gv4yevegxtf34dwcyy8rs8.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Thymeleaf"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Depuis les débuts du développement web avec Java, les développeurs se sont appuyés sur le modèle MVC (Model-View-Controller) pour structurer leurs applications. De JSP (Java Server Pages) à JSF (Java Server Faces), en…"
+  },
+  {
+    "slug": "qui-est-responsable-quand-lia-contribue-le-cas-matplotlib-qui-bouscule-lopen-source",
+    "title": "Qui est responsable quand l’IA contribue ? Le cas Matplotlib qui bouscule l’open source",
+    "url": "https://www.sfeir.dev/ia/qui-est-responsable-quand-lia-contribue-le-cas-matplotlib-qui-bouscule-lopen-source/",
+    "publishedAt": "2026-02-19",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/Capture-d---e--cran-2026-02-19-a---09.54.03-1.png",
+    "tags": [
+      "IA",
+      "opensource",
+      "Tendances",
+      "juridique",
+      "responsabilité",
+      "Loi"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Derrière cet épisode apparemment anecdotique se cache en réalité une question beaucoup plus large : comment l’open source doit-il s’adapter à l’arrivée d’agents capables de produire, défendre et diffuser du code sans…"
+  },
+  {
+    "slug": "gerer-les-erreurs-dans-spring-boot-ce-quil-faut-dire-et-ce-quil-faut-taire",
+    "title": "Gérer les erreurs dans Spring Boot : ce qu’il faut dire… et ce qu’il faut taire",
+    "url": "https://www.sfeir.dev/back/gerer-les-erreurs-dans-spring-boot-ce-quil-faut-dire-et-ce-quil-faut-taire/",
+    "publishedAt": "2026-02-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260204_1812_Image-Generation_simple_compose_01kgmt7pwkek0rg35mg3gvtzx3.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Exceptions"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans les articles précédents, nous avons appris à ne plus mentir avec les codes HTTP, puis à structurer nos erreurs à l’aide d’un format standard grâce à la RFC 9457 et ProblemDetail."
+  },
+  {
+    "slug": "java-26-quoi-de-neuf",
+    "title": "Java 26 : quoi de neuf ?",
+    "url": "https://www.sfeir.dev/back/java-26-quoi-de-neuf/",
+    "publishedAt": "2026-02-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260202_1308_Sans-TM_remix_01kgf40kq5e0gtm1x6apzf6aq0.png",
+    "tags": [
+      "Back",
+      "Java"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Java 26, dont la publication est attendue en mars 2026, continue la progression réfléchie et conservatrice du langage vers davantage de sécurité, de robustesse et de simplicité pour les développeurs."
+  },
+  {
+    "slug": "internationalisation-i18n-et-localisation-l10n-avec-spring-boot-comment-rendre-vos-applications-multilingues",
+    "title": "Internationalisation (i18n) et localisation (l10n) avec Spring Boot : comment rendre vos applications multilingues",
+    "url": "https://www.sfeir.dev/back/internationalisation-i18n-et-localisation-l10n-avec-spring-boot-comment-rendre-vos-applications-multilingues/",
+    "publishedAt": "2026-02-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260319_1106_Image-Generation_simple_compose_01km2rz2j5ejvtb0sv3mgw9nad.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "i18n",
+      "internationalisation",
+      "l10n"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "La gestion du multilingue (ou internationalisation) est un aspect essentiel des applications modernes. Qu’il s’agisse d’une application web, d’un service backend ou d’un produit distribué à l’international, il est…"
+  },
+  {
+    "slug": "mise-en-place-de-r2dbc-dans-une-application-spring-boot",
+    "title": "Mise en place de R2DBC dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/mise-en-place-de-r2dbc-dans-une-application-spring-boot/",
+    "publishedAt": "2026-02-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250916_1308_Spring-Boot-Data-Storm_remix_01k5939jnjf9k8f36x67mz48rp.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "R2DBC"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Les applications réactives gagnent du terrain : elles permettent de mieux utiliser les ressources, d’avoir un comportement plus prévisible sous forte charge et d’aligner la pile bout-à-bout (API / traitement / IO) sur…"
+  },
+  {
+    "slug": "resilience-applicative-avec-resilience4j-et-spring-boot",
+    "title": "Résilience applicative avec Resilience4j et Spring Boot",
+    "url": "https://www.sfeir.dev/back/resilience-applicative-avec-resilience4j-et-spring-boot/",
+    "publishedAt": "2026-02-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260317_0733_Image-Generation_simple_compose_01kkx7ydr6f1nsya7aqv2wfhph.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Resilience"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Dans un monde où les applications sont de plus en plus distribuées et dépendantes de services externes, la résilience devient une qualité essentielle. Une API lente, un microservice indisponible ou une surcharge…"
+  },
+  {
+    "slug": "validation-spring-boot-du-standard-au-sur-mesure",
+    "title": "Validation Spring Boot : du standard au sur-mesure",
+    "url": "https://www.sfeir.dev/back/validation-spring-boot-du-standard-au-sur-mesure/",
+    "publishedAt": "2026-02-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260317_0931_Image-Generation_simple_compose_01kkxepysjefms44wp8z41m0b1.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Validation"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans l’univers Java — et plus particulièrement avec Spring Boot — la validation déclarative par annotations est une pratique ancrée dans les traditions des projets robustes et maintenables. Elle permet d’exprimer…"
+  },
+  {
+    "slug": "vers-un-standard-des-erreurs-http",
+    "title": "Vers un standard des erreurs HTTP",
+    "url": "https://www.sfeir.dev/back/vers-un-standard-des-erreurs-http/",
+    "publishedAt": "2026-01-30",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/20260125_0653_Image-Generation_simple_compose_01kfsvczxzezyr7x3jp5wg0j08.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Exceptions",
+      "erreurs"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un article précédent, nous avons vu comment éviter l’erreur la plus courante et la plus dangereuse : renvoyer un 200 OK accompagné d’un message d’erreur. Nous avons également mis en place une gestion d’erreurs…"
+  },
+  {
+    "slug": "grokipedia-une-simple-encyclopedie",
+    "title": "Grokipedia : une simple encyclopédie ?",
+    "url": "https://www.sfeir.dev/ia/grokipedia-une-simple-encyclopedie/",
+    "publishedAt": "2026-01-23",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/01/20260115_0823_Image-Generation_simple_compose_01kf08ht03f2j960fhxrncfe7k.png",
+    "tags": [
+      "IA",
+      "Grok",
+      "Elon Musk",
+      "Encyclopedie"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "En octobre 2025 apparaît une nouvelle encyclopédie en ligne se présentant comme une alternative à Wikipedia : Grokipedia."
+  },
+  {
+    "slug": "planifier-des-taches-avec-spring-boot-et-quartz-scheduler",
+    "title": "Planifier des taches avec Spring Boot et Quartz Scheduler",
+    "url": "https://www.sfeir.dev/back/planifier-des-taches-avec-spring-boot-et-quartz-scheduler/",
+    "publishedAt": "2026-01-21",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250821_1344_Pixelated-Taskmaster-Sprint_simple_compose_01k3670q83fyfbdg7ke55nvvy8.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Quartz Scheduler"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans les applications modernes, la gestion de tâches planifiées est une nécessité : génération de rapports quotidiens, suppression de données obsolètes, envoi de notifications régulières, etc. Spring Boot fournit une…"
+  },
+  {
+    "slug": "architecture-hexagonale-en-java-relier-ddd-design-patterns-et-code-concret",
+    "title": "Architecture hexagonale en Java - relier DDD, Design Patterns et code concret",
+    "url": "https://www.sfeir.dev/back/architecture-hexagonale-en-java-relier-ddd-design-patterns-et-code-concret/",
+    "publishedAt": "2026-01-14",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260304_1312_Image-Generation_simple_compose_01kjwc6vz0en5rnpvez4f89daq.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern",
+      "Architecture"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Quand on parle de conception logicielle, on croise souvent deux mondes qui se regardent de loin :"
+  },
+  {
+    "slug": "creation-dun-systeme-de-gestion-daudit-avec-spring-boot-et-spring-data-envers",
+    "title": "Création d’un système de gestion d’audit avec Spring Boot et Spring Data Envers",
+    "url": "https://www.sfeir.dev/back/creation-dun-systeme-de-gestion-daudit-avec-spring-boot-et-spring-data-envers/",
+    "publishedAt": "2026-01-14",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260319_1100_Image-Generation_simple_compose_01km2rkrf4f71rmvr1j70ak0xf.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Audit"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un précédent article, nous avons exploré la gestion de l’évolution du schéma de base de données à l’aide d’outils tels que Flyway et Liquibase. Ce travail garantissait la cohérence et la reproductibilité des…"
+  },
+  {
+    "slug": "decouverte-des-actuators-dans-spring-boot",
+    "title": "Découverte des Actuators dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/decouverte-des-actuators-dans-spring-boot/",
+    "publishedAt": "2026-01-13",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260319_1053_Pixelated-Observability-Tower_simple_compose_01km2r4jdyf58szzbjyfxsjkzb.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un contexte où les applications logicielles ne cessent de croître en complexité, la surveillance et la maintenance deviennent des enjeux majeurs. Déployer une application ne suffit pas : il faut pouvoir en vérifier…"
+  },
+  {
+    "slug": "advent-of-code-2025",
+    "title": "Advent of code 2025",
+    "url": "https://www.sfeir.dev/ia/advent-of-code-2025/",
+    "publishedAt": "2026-01-09",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/12/day2.png",
+    "tags": [
+      "AdventOfCode",
+      "IA"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Je ne vais pas revenir ici sur l'histoire de l'advent of code, un super article sur le sujet peut être trouvé juste ici :"
+  },
+  {
+    "slug": "spring-modulith-du-monolith-aux-modules",
+    "title": "Spring Modulith : du monolith aux modules",
+    "url": "https://www.sfeir.dev/back/spring-modulith-du-monolith-aux-modules/",
+    "publishedAt": "2026-01-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260316_1246_Image-Generation_simple_compose_01kkv7fywbfkna9f8ggswystha.png",
+    "tags": [
+      "Spring Modulith",
+      "Java",
+      "Back"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement Java, de nombreuses applications commencent comme des monolithes simples, mais deviennent rapidement difficiles à maintenir à mesure qu’elles grandissent. La modularisation est alors une étape clé…"
+  },
+  {
+    "slug": "spring-boot-creer-votre-propre-starter",
+    "title": "Spring Boot - créer votre propre starter",
+    "url": "https://www.sfeir.dev/back/spring-boot-creer-votre-propre-starter/",
+    "publishedAt": "2026-01-05",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2025/09/20250925_0840_Pixelated-Java-Starter-Race_simple_compose_01k5zsgq2wewy9rdnycb37z1sv.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Starter"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Depuis son apparition en 2014, Spring Boot a changé la manière de développer des applications Java. Là où Spring Framework exigeait souvent de longues configurations XML ou Java, Spring Boot a proposé une approche «…"
+  },
+  {
+    "slug": "spring-boot-multi-datasource",
+    "title": "Spring Boot et le défi du multi datasource",
+    "url": "https://www.sfeir.dev/back/spring-boot-multi-datasource/",
+    "publishedAt": "2026-01-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/03/20260319_1143_Image-Generation_simple_compose_01km2v257ae7nacps0pynp7xmn.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Spring Data"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Ah, Spring Boot et son autoconfiguration si pratique ! Quelques lignes dans un application.properties, une dépendance spring-boot-starter-data-jpa, et vous voilà connecté à une base de données, prêt à manipuler vos…"
+  },
+  {
+    "slug": "et-si-la-premiere-pandemie-moderne-avait-eu-lieu-dans-un-jeu-video",
+    "title": "Et si la première pandémie moderne avait eu lieu dans un jeu vidéo ?",
+    "url": "https://www.sfeir.dev/et-si-la-premiere-pandemie-moderne-avait-eu-lieu-dans-un-jeu-video/",
+    "publishedAt": "2025-12-30",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_1416_Image-Generation_simple_compose_01kh18p8qff9v8ksq714xe3dcn.png",
+    "tags": [
+      "bug",
+      "Virus",
+      "jeux vidéos"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "En 2005, un événement insoupçonné traversa les frontières du jeu vidéo pour entrer dans la littérature scientifique. Ce phénomène, connu sous le nom de Corrupted Blood Incident, mit à genoux l’un des mondes virtuels les…"
+  },
+  {
+    "slug": "le-product-owner-dont-vous-etes-le-heros-epopee-en-terre-corporate",
+    "title": "Le Product Owner dont vous êtes le héros : épopée en terre corporate",
+    "url": "https://www.sfeir.dev/product/le-product-owner-dont-vous-etes-le-heros-epopee-en-terre-corporate/",
+    "publishedAt": "2025-12-19",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/12/Capture-d---e--cran-2025-12-12-a---16.45.12-1.png",
+    "tags": [
+      "calendrier de l avent",
+      "Tendances",
+      "Product",
+      "product owner"
+    ],
+    "categories": [
+      "computing-history",
+      "product-practice"
+    ],
+    "excerpt": "Contexte : Tu es Product Owner chez MythicCorp, entreprise qui développe le produit phare FocusFish™ — une application qui permet de lancer un poisson virtuel en 3D dans l’écran de ses collègues pour attirer leur…"
+  },
+  {
+    "slug": "le-dev-dont-vous-etes-le-heros-devoxx-or-die",
+    "title": "Le développement dont vous êtes le héros : Devoxx or Die",
+    "url": "https://www.sfeir.dev/tendances/le-dev-dont-vous-etes-le-heros-devoxx-or-die/",
+    "publishedAt": "2025-12-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/12/Capture-d---e--cran-2025-12-12-a---12.34.43-1.png",
+    "tags": [
+      "calendrier de l avent",
+      "Tendances"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Tu viens de poser ton sac dans le hall d’entrée du Palais des Congrès. Il est 8 h 12. Ton talk est demain à 14 h 10 en salle Rhône (1 200 places). Tu as 28 heures 58 minutes avant le jugement dernier."
+  },
+  {
+    "slug": "boostez-votre-application-spring-boot-grace-aux-design-patterns",
+    "title": "Boostez votre application Spring Boot grâce aux design patterns",
+    "url": "https://www.sfeir.dev/back/boostez-votre-application-spring-boot-grace-aux-design-patterns/",
+    "publishedAt": "2025-12-11",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/20251009_1141_Pixelated-Spring-Boot-Magic_simple_compose_01k745e0pyfevbg6pe31y1f0q4.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Depuis ses débuts, Spring Boot s’est imposé comme une référence dans le monde Java pour sa capacité à simplifier la création d’applications robustes, maintenables et prêtes à l’emploi. Cependant, derrière cette…"
+  },
+  {
+    "slug": "deboguer-lintuition-chronique-technique-dun-futur-ou-le-code-secrit-tout-seul",
+    "title": "Déboguer l’intuition : chronique technique d’un futur où le code s’écrit tout seul",
+    "url": "https://www.sfeir.dev/tendances/deboguer-lintuition-chronique-technique-dun-futur-ou-le-code-secrit-tout-seul/",
+    "publishedAt": "2025-12-09",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/12/Screenshot-2025-12-04-at-12.00.19-1.png",
+    "tags": [
+      "calendrier de l avent",
+      "Tendances"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "En 2030, le développement logiciel s’est transformé en profondeur. La majorité du code applicatif est désormais générée automatiquement par des modèles spécialisés, capables de produire en quelques secondes ce qui…"
+  },
+  {
+    "slug": "le-developpement-dont-vous-etes-le-heros-chroniques-dune-journee-en-terre-agile",
+    "title": "Le développement dont vous êtes le héros : chroniques d’une journée en terre agile",
+    "url": "https://www.sfeir.dev/tendances/le-developpement-dont-vous-etes-le-heros-chroniques-dune-journee-en-terre-agile/",
+    "publishedAt": "2025-12-05",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/12/Screenshot-2025-12-04-at-15.52.29.png",
+    "tags": [
+      "calendrier de l avent",
+      "Agile",
+      "Tendances"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Le réveil vibre doucement, comme un vieux gadget qui a déjà trop servi. Tu tends la main vers ton mug encore chaud : première gorgée, première étincelle."
+  },
+  {
+    "slug": "versioning-des-api-dans-spring-boot-guide-complet",
+    "title": "Versioning des API dans Spring Boot : Guide Complet",
+    "url": "https://www.sfeir.dev/back/versioning-des-api-dans-spring-boot-guide-complet/",
+    "publishedAt": "2025-11-26",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250909_1239_Pixelated-API-Time-Travel_simple_compose_01k4q0tn62fdh8nkmxs443wwa2.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "versioning",
+      "API"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Le versioning des API est devenu un enjeu majeur dans l’évolution d’applications modernes. Les APIs REST assurent la communication entre services, applications front-end, mobiles ou tierces. Avec le temps, les besoins…"
+  },
+  {
+    "slug": "junit-6-le-successeur-de-junit-5-est-la",
+    "title": "JUnit 6 : le successeur de JUnit 5 est là !",
+    "url": "https://www.sfeir.dev/back/junit-6-le-successeur-de-junit-5-est-la/",
+    "publishedAt": "2025-11-21",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/junit6-temporary-logo.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Test"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Après plus de sept ans de bons et loyaux services, JUnit 5 cède sa place à son successeur : JUnit 6, sorti officiellement le 30 septembre 2025. Une nouvelle ère s’ouvre pour le framework de test le plus utilisé dans…"
+  },
+  {
+    "slug": "tutoriel-java-sound-transformer-le-son-du-microphone-en-images-temps-reel",
+    "title": "Tutoriel Java Sound : transformer le son du microphone en images temps réel",
+    "url": "https://www.sfeir.dev/back/tutoriel-java-sound-transformer-le-son-du-microphone-en-images-temps-reel/",
+    "publishedAt": "2025-11-18",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/10/20251016_1306_Pixelated-Java-DJ-Vibes_simple_compose_01k7pb204rfx99sqpf1npky019.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Music"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Le son dans une application n'est pas toujours qu'une simple lecture d'un fichier MP3. Et si on pouvait voir la musique ? Ou analyser les bruits ambiants captés par notre micro ? La bonne nouvelle, c'est que Java, via…"
+  },
+  {
+    "slug": "les-propheties-cybernetiques-de-mary-shelley",
+    "title": "De Frankenstein à l’IA générative : la leçon de Mary Shelley",
+    "url": "https://www.sfeir.dev/ia/les-propheties-cybernetiques-de-mary-shelley/",
+    "publishedAt": "2025-10-31",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_1359_Image-Generation_simple_compose_01kh17n9xrf429tk11eansqdzn.png",
+    "tags": [
+      "halloween",
+      "Frankenstein",
+      "Tendances",
+      "IA",
+      "Algorithmes",
+      "moralité",
+      "éthique",
+      "créateur",
+      "conscience artificielle",
+      "ingénierie responsable"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "En 1818, Mary Shelley, âgée de vingt ans à peine, publie Frankenstein ou le Prométhée moderne, roman qui allait marquer durablement l’imaginaire occidental. Derrière le mythe du savant fou et de son monstre se cache une…"
+  },
+  {
+    "slug": "oubliez-le-vibe-coding-passez-au-sdd",
+    "title": "Oubliez le vibe coding, passez au SDD !",
+    "url": "https://www.sfeir.dev/ia/oubliez-le-vibe-coding-passez-au-sdd/",
+    "publishedAt": "2025-10-29",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_1401_Image-Generation_simple_compose_01kh17v4dgf6mvp112pkrp7jg8.png",
+    "tags": [
+      "IA",
+      "IA First",
+      "agents",
+      "vibe coding",
+      "SDD"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Dans le monde de James Bond, M définit la mission, Q fournit les gadgets, et Bond agit avec précision. Rien n’est laissé au hasard. En développement logiciel, le Specification Driven Development (SDD) suit la même…"
+  },
+  {
+    "slug": "java-25-quelles-sont-les-nouveautes",
+    "title": "Java 25 : quelles sont les nouveautés ?",
+    "url": "https://www.sfeir.dev/back/java-25-quelles-sont-les-nouveautes/",
+    "publishedAt": "2025-09-26",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/Capture-d---e--cran-2025-09-26-a---11.09.27-1.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Java25"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Java 25, récemment publié le 16 septembre 2025, marque une étape significative dans l’évolution du langage Java. En tant que version LTS (Long-Term Support), elle offre une stabilité et une pérennité accrues pour les…"
+  },
+  {
+    "slug": "spring-aop-comprendre-la-programmation-orientee-aspect-dans-spring",
+    "title": "Spring AOP : comprendre la programmation orientée aspect dans Spring",
+    "url": "https://www.sfeir.dev/back/spring-aop-comprendre-la-programmation-orientee-aspect-dans-spring/",
+    "publishedAt": "2025-09-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250821_1727_Pixelated-Spring-Boot-Magic_simple_compose_01k36kqadqf1xav38vw32my06a.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "AOP",
+      "Java"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Spring AOP (Aspect-Oriented Programming) est un module du framework Spring qui permet de modulariser des préoccupations transversales, telles que la gestion des transactions, la journalisation ou la sécurité, sans…"
+  },
+  {
+    "slug": "jug-summer-camp-2025-le-recap-complet-de-ledition-de-la-rochelle",
+    "title": "JUG Summer Camp 2025 : le récap complet de l’édition de La Rochelle",
+    "url": "https://www.sfeir.dev/back/jug-summer-camp-2025-le-recap-complet-de-ledition-de-la-rochelle/",
+    "publishedAt": "2025-09-08",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/jsc-opengraph-1-1.png",
+    "tags": [
+      "Conference",
+      "Java",
+      "Architecture Decision Records",
+      "Back",
+      "quantique",
+      "IA",
+      "JUG Summer Camp 2025",
+      "ADR"
+    ],
+    "categories": [
+      "ai-emerging",
+      "events"
+    ],
+    "excerpt": "Chaque rentrée de septembre, la communauté Java se donne rendez-vous pour un moment unique : le JUG Summer Camp. L’édition 2025, qui s’est tenue ce vendredi à La Rochelle, a une fois de plus tenu ses promesses, alliant…"
+  },
+  {
+    "slug": "jodorowsky-prophete-de-lere-dataiste-la-vision-des-technoperes",
+    "title": "Alejandro Jodorowsky et les Technopères : une vision prophétique de l’intelligence artificielle et du dataïsme",
+    "url": "https://www.sfeir.dev/data/jodorowsky-prophete-de-lere-dataiste-la-vision-des-technoperes/",
+    "publishedAt": "2025-09-07",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_1355_Image-Generation_simple_compose_01kh17g130e2ztyg1gkac2jwtk.png",
+    "tags": [
+      "Success Story",
+      "Story",
+      "Data",
+      "Art",
+      "dataïsme",
+      "Jodorowsky"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Le XXIᵉ siècle s’est trouvé une nouvelle religion — sans miracle, sans morale, mais avec des algorithmes : le dataïsme. Dans cette vision du monde, Laurent Darmon, directeur de l’innovation au Crédit Agricole décrit…"
+  },
+  {
+    "slug": "il-etait-une-fois-spring-boot",
+    "title": "Il était une fois... Spring Boot",
+    "url": "https://www.sfeir.dev/back/il-etait-une-fois-spring-boot/",
+    "publishedAt": "2025-09-05",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/Capture-d---e--cran-2025-08-13-a---12.54.18.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "Il etait une fois"
+    ],
+    "categories": [
+      "computing-history",
+      "java-backend"
+    ],
+    "excerpt": "Avant l’arrivée de Spring Boot, il y avait Spring, le framework incontournable qui a révolutionné le développement d’applications Java. Créé au début des années 2000, Spring avait une mission claire : rendre le code…"
+  },
+  {
+    "slug": "integration-deasy-rules-dans-une-application-spring-boot",
+    "title": "Intégration d'Easy Rules dans une application Spring Boot",
+    "url": "https://www.sfeir.dev/back/integration-deasy-rules-dans-une-application-spring-boot/",
+    "publishedAt": "2025-08-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250923_1034_Pixelated-Rule-Magic_simple_compose_01k5tv78fpfsztjf3xb811a4m2.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "BRMS"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier est une tâche cruciale, surtout dans des domaines comme la finance où des conditions complexes doivent être validées dynamiquement. Les moteurs…"
+  },
+  {
+    "slug": "demystifier-les-regex",
+    "title": "Démystifier les regex",
+    "url": "https://www.sfeir.dev/back/demystifier-les-regex/",
+    "publishedAt": "2025-08-05",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/02/20260209_1406_Neon-Ring-Code_simple_compose_01kh1832rve95t9s5sxvga8q77.png",
+    "tags": [
+      "Back",
+      "regex",
+      "Tutoriel",
+      "Productivité",
+      "tutouriel"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Les expressions régulières, ou regex, sont souvent perçues comme des formules cryptiques réservées aux programmeurs chevronnés. Pourtant, ces outils puissants permettent de rechercher, valider et manipuler du texte de…"
+  },
+  {
+    "slug": "limiter-les-appels-a-son-api-rest-avec-bucket4j",
+    "title": "Limiter les appels à son API REST avec Bucket4j",
+    "url": "https://www.sfeir.dev/back/limiter-les-appels-a-son-api-rest-avec-bucket4j/",
+    "publishedAt": "2025-07-21",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250828_1012_Pixelated-Rate-Limiting-Scene_simple_compose_01k3qvnc3gex7sh3p0rgx2s6fb.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "REST",
+      "API",
+      "Bucket"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Une API REST bien conçue est comme une porte d’entrée : elle doit être accessible, mais pas grande ouverte. Trop d’appels, trop fréquents, peuvent nuire à la stabilité du service, qu’ils soient le fait d’un usage abusif…"
+  },
+  {
+    "slug": "snake-un-classique-intemporel-a-redecouvrir-par-le-code",
+    "title": "Snake : un classique intemporel à redécouvrir par le code",
+    "url": "https://www.sfeir.dev/back/snake-un-classique-intemporel-a-redecouvrir-par-le-code/",
+    "publishedAt": "2025-07-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/06/20250619_1257_Texte-Retire--_remix_01jy3x9jyhfz89q32ct4wwk7n1-1.png",
+    "tags": [
+      "Back",
+      "Python",
+      "jeux vidéos",
+      "Snake"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans notre série estivale où l'on démonte les jeux de notre enfance pour les reconstruire pièce par pièce en explorant les frameworks modernes, on retrouve SNAKE !"
+  },
+  {
+    "slug": "tetris-un-classique-intemporel-a-redecouvrir-par-le-code",
+    "title": "Tetris : un classique intemporel à redécouvrir par le code",
+    "url": "https://www.sfeir.dev/back/tetris-un-classique-intemporel-a-redecouvrir-par-le-code/",
+    "publishedAt": "2025-07-10",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/06/tetris-1.png",
+    "tags": [
+      "Back",
+      "Java",
+      "jeux vidéos",
+      "Tetris"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans notre série estivale où l'on démonte les jeux de notre enfance pour les reconstruire pièce par pièce en explorant les frameworks modernes, on retrouve TETRIS !"
+  },
+  {
+    "slug": "il-etait-une-fois-amazon",
+    "title": "Il était une fois... Amazon",
+    "url": "https://www.sfeir.dev/success-story/il-etait-une-fois-amazon/",
+    "publishedAt": "2025-07-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/06/amazon.png",
+    "tags": [
+      "Il etait une fois",
+      "Amazon",
+      "Success Story",
+      "Story"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Salut, jeune explorateur du monde numérique ! Aujourd’hui, c’est moi, Amazon, qui viens te conter mon histoire…"
+  },
+  {
+    "slug": "gerer-et-superviser-ses-applications-avec-spring-boot-admin",
+    "title": "Gérer et superviser ses applications avec Spring Boot Admin",
+    "url": "https://www.sfeir.dev/back/gerer-et-superviser-ses-applications-avec-spring-boot-admin/",
+    "publishedAt": "2025-06-20",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_1301_Pixelated-Spring-Boot-Admin_simple_compose_01k3njwycafj1s227vaaxe37a9.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Monitoring"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans un écosystème d'applications distribuées, la supervision et la gestion des services deviennent des enjeux critiques pour assurer leur performance et leur disponibilité. Spring Boot Admin est une solution…"
+  },
+  {
+    "slug": "maitrisez-les-tests-de-charge-avec-gatling-pour-spring-boot",
+    "title": "Maîtrisez les Tests de Charge avec Gatling pour Spring Boot",
+    "url": "https://www.sfeir.dev/back/maitrisez-les-tests-de-charge-avec-gatling-pour-spring-boot/",
+    "publishedAt": "2025-06-18",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_1252_Pixelated-Performance-Race_simple_compose_01k3nje393ekyscaxm2dyvxcdp.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Test",
+      "Performance",
+      "Gatling"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d’applications web, la performance est un facteur clé pour garantir une expérience utilisateur optimale. Les applications développées avec Spring Boot, framework populaire pour sa simplicité et sa…"
+  },
+  {
+    "slug": "blocage-des-sites-pour-adultes-en-france-loi-bras-de-fer-et-explosion-des-vpn",
+    "title": "Blocage des sites pour adultes en France : loi, bras de fer et explosion des VPN !",
+    "url": "https://www.sfeir.dev/tendances/blocage-des-sites-pour-adultes-en-france-loi-bras-de-fer-et-explosion-des-vpn/",
+    "publishedAt": "2025-06-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/06/Capture-d---e--cran-2025-06-06-a---17.18.59-1.png",
+    "tags": [
+      "Tendances",
+      "Story",
+      "VPN",
+      "piratage",
+      "protection des mineurs"
+    ],
+    "categories": [
+      "computing-history",
+      "product-practice"
+    ],
+    "excerpt": "Depuis le 4 juin 2025, la France connaît une situation inédite : trois des sites pour adultes les plus consultés du pays sont désormais inaccessibles aux internautes français."
+  },
+  {
+    "slug": "revolutionner-la-gestion-des-regles-metier-integrer-rulebook-dans-spring-boot",
+    "title": "Révolutionner la gestion des règles métier : intégrer RuleBook dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/revolutionner-la-gestion-des-regles-metier-integrer-rulebook-dans-spring-boot/",
+    "publishedAt": "2025-06-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250923_1030_Retro-RuleBook-Pixel-Art_simple_compose_01k5tv0jzce31a5y1cepvs1yky.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "rulebook",
+      "BRMS"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier est une problématique clé pour garantir la robustesse et la flexibilité des systèmes. Les règles métier, telles que la validation des…"
+  },
+  {
+    "slug": "vous-revez-de-donner-un-talk-mais-nosez-pas-voici-mon-retour-dexperience",
+    "title": "Vous rêvez de donner un talk mais n’osez pas ? Voici mon retour d’expérience.",
+    "url": "https://www.sfeir.dev/vous-revez-de-donner-un-talk-mais-nosez-pas-voici-mon-retour-dexperience/",
+    "publishedAt": "2025-06-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/05/Bureau233_025933_010.jpg",
+    "tags": [
+      "Retour d expérience",
+      "Talk",
+      "Story"
+    ],
+    "categories": [
+      "computing-history",
+      "product-practice"
+    ],
+    "excerpt": "Il y a quelque temps, j'avais écrit un article sur pourquoi j'écris :"
+  },
+  {
+    "slug": "maitrisez-vos-regles-metier-integrez-drools-dans-spring-boot",
+    "title": "Maîtrisez vos règles métier : Intégrez Drools dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/maitrisez-vos-regles-metier-integrez-drools-dans-spring-boot/",
+    "publishedAt": "2025-05-21",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250923_1023_Pixelated-Rule-Mastery_simple_compose_01k5ttmeecfj8rbpswjj4v8w71.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "drools",
+      "BRMS"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier complexes peut devenir un défi, surtout lorsqu'elles doivent être fréquemment mises à jour sans modifier le code source. Drools, un moteur de…"
+  },
+  {
+    "slug": "mise-en-place-de-hateoas-dans-spring-boot-un-guide-pratique",
+    "title": "Mise en place de HATEOAS dans Spring Boot : un guide pratique",
+    "url": "https://www.sfeir.dev/back/mise-en-place-de-hateoas-dans-spring-boot-un-guide-pratique/",
+    "publishedAt": "2025-05-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_1248_Retro-Hypermedia-Adventure_simple_compose_01k3nj6hcafddtesrvcd3y8c9n.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "API",
+      "HATEOAS"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "HATEOAS, acronyme de Hypermedia As The Engine Of Application State, est un principe clé des architectures RESTful."
+  },
+  {
+    "slug": "maitrisez-votre-architecture-spring-boot-avec-archunit",
+    "title": "Maîtrisez votre architecture Spring Boot avec ArchUnit",
+    "url": "https://www.sfeir.dev/back/maitrisez-votre-architecture-spring-boot-avec-archunit/",
+    "publishedAt": "2025-05-06",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250828_0902_Pixelated-Architectural-Magic_simple_compose_01k3qqp9n2ebrbn1qhxqca04j4.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Test",
+      "Architecture",
+      "ArchUnit"
+    ],
+    "categories": [
+      "architecture-design",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'applications modernes, maintenir une architecture logicielle claire et cohérente est un défi constant. Les applications Spring Boot, avec leur flexibilité et leur richesse fonctionnelle, peuvent…"
+  },
+  {
+    "slug": "generer-vos-client-dapi-a-partir-de-leur-specification-openapi",
+    "title": "Générer vos clients d'API à partir de leur spécification OpenAPI",
+    "url": "https://www.sfeir.dev/back/generer-vos-client-dapi-a-partir-de-leur-specification-openapi/",
+    "publishedAt": "2025-04-23",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250828_0911_Pixelated-Codegen-Magic_simple_compose_01k3qr5dh0fq1aztzzcwfe23zf.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "openAPI",
+      "swagger",
+      "codegen",
+      "Maven"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Il y a de cela fort longtemps, j'avais écrit un article sur comment réussir sa migration de swagger 2 vers OpenAPI 3 :"
+  },
+  {
+    "slug": "mapstruct-dites-adieu-au-code-repetitif",
+    "title": "MapStruct : Dites adieu au code répétitif et boostez vos mappages Java !",
+    "url": "https://www.sfeir.dev/back/mapstruct-dites-adieu-au-code-repetitif/",
+    "publishedAt": "2025-04-22",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_1244_8-Bit-Mapping-Magic_simple_compose_01k3nhzjnyeh6a6jy6369tpd9t.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Maven",
+      "codegen"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'applications Java, la conversion d'objets d'un type à un autre est une tâche courante mais souvent fastidieuse. Que ce soit pour transformer des entités persistantes en objets de transfert de…"
+  },
+  {
+    "slug": "comment-personnaliser-la-banniere-dun-projet-quarkus",
+    "title": "Comment personnaliser la bannière d'un projet Quarkus",
+    "url": "https://www.sfeir.dev/back/comment-personnaliser-la-banniere-dun-projet-quarkus/",
+    "publishedAt": "2025-04-07",
+    "coverImage": "https://www.sfeir.dev/content/images/2026/04/20260402_1243_Image-Generation_remix_01kn6wk16nemhadt2bftt8bb38.png",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "java-backend"
+    ],
+    "excerpt": "Il y a de cela quelque temps, nous avions pu voir comment personnaliser la bannière d'un projet Spring Boot. Ici, nous verrons comment arriver au même résultat, mais dans un projet Quarkus."
+  },
+  {
+    "slug": "votre-api-rest-est-elle-vraiment-restful",
+    "title": "Votre API REST est-elle vraiment RESTful ?",
+    "url": "https://www.sfeir.dev/back/votre-api-rest-est-elle-vraiment-restful/",
+    "publishedAt": "2025-04-02",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/01/photo-1596665857902-b972a1edd3c0.jpeg",
+    "tags": [
+      "Back",
+      "API",
+      "REST"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Si je vous disais que la très grande majorité des API REST ne sont pas RESTful, seriez-vous surpris ?"
+  },
+  {
+    "slug": "quarkus-definition",
+    "title": "Quarkus : définition",
+    "url": "https://www.sfeir.dev/quarkus-definition/",
+    "publishedAt": "2025-03-03",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/02/quarkus.png",
+    "tags": [
+      "Késaco",
+      "définition",
+      "Java",
+      "quarkus"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "definitions"
+    ],
+    "excerpt": "Quarkus est un framework open-source conçu pour exécuter des applications Java avec des performances optimales dans des environnements cloud et serverless. Développé par Red Hat en 2019, il se distingue par sa rapidité…"
+  },
+  {
+    "slug": "introduisez-du-chaos-dans-votre-application-spring-boot",
+    "title": "Introduisez du chaos dans votre application Spring Boot",
+    "url": "https://www.sfeir.dev/back/introduisez-du-chaos-dans-votre-application-spring-boot/",
+    "publishedAt": "2025-02-24",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_0919_Colorful-Spring-Boot-Chaos_remix_01k3n66r94fe6s85jnzskv1c7w.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "chaos",
+      "Chaos Engineering"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Mais pourquoi vouloir introduire du chaos volontairement dans mon application ? C'est sans doute la question qui vous a traversé l'esprit en lisant le titre de cet article. Et c'est ce que nous allons voir dans cet…"
+  },
+  {
+    "slug": "armee-des-singes-du-chaos-definition",
+    "title": "L'armée des singes du chaos : définition",
+    "url": "https://www.sfeir.dev/armee-des-singes-du-chaos-definition/",
+    "publishedAt": "2025-02-24",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/02/simainArmy.png",
+    "tags": [
+      "Késaco",
+      "open source",
+      "Netflix",
+      "DevOps",
+      "chaos",
+      "Chaos Engineering"
+    ],
+    "categories": [
+      "resilience-testing",
+      "definitions"
+    ],
+    "excerpt": "Dans un monde où les systèmes informatiques sont de plus en plus distribués et complexes, garantir leur résilience est devenu un enjeu majeur. Une panne peut entraîner des pertes financières colossales, une dégradation…"
+  },
+  {
+    "slug": "securisez-vos-api-avec-spring-security-acces-par-role",
+    "title": "Sécurisez vos API avec Spring Security : accès par rôle",
+    "url": "https://www.sfeir.dev/back/securisez-vos-api-avec-spring-security-acces-par-role/",
+    "publishedAt": "2025-02-21",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_0904_Pixelated-JWT-Adventure_simple_compose_01k3n5ceg7e7bbymqjprdm3tn3.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "Sécurité"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+  },
+  {
+    "slug": "migration-versioning-de-base-de-donnees-dans-une-application-spring-boot",
+    "title": "Migration et versioning de base de données dans une application Spring Boot : Flyway vs Liquibase",
+    "url": "https://www.sfeir.dev/back/migration-versioning-de-base-de-donnees-dans-une-application-spring-boot/",
+    "publishedAt": "2025-02-13",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250828_0919_Pixelated-Migration-Magic_simple_compose_01k3qrkk75f3zre4bn67r4x8q8.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "Database",
+      "flyway",
+      "liquibase"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Qui n'est jamais arrivé en cours de route sur un projet et a découvert une base de données avec une quinzaine de tables, chacune avec un certain nombre de colonnes. Mais comment cette base de données en est-elle arrivée…"
+  },
+  {
+    "slug": "ddd-definition",
+    "title": "DDD : Définition",
+    "url": "https://www.sfeir.dev/ddd-definition/",
+    "publishedAt": "2025-02-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/01/B9723937725Z.1_20200706154017_000-GJKG9MMEQ.1-0.png.jpg",
+    "tags": [
+      "Késaco",
+      "design",
+      "bonnes pratiques",
+      "Définition",
+      "DDD"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Dans le monde du développement, on entend souvent parler de DDD, mais cela peut prêter à confusion, car ce terme peut désigner deux concepts distincts :"
+  },
+  {
+    "slug": "securisez-vos-api-avec-spring-security-jwt",
+    "title": "Sécurisez vos API avec Spring Security : JWT",
+    "url": "https://www.sfeir.dev/back/securisez-vos-api-avec-spring-security-jwt/",
+    "publishedAt": "2025-02-03",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_0901_Pixelated-JWT-Magic_simple_compose_01k3n565byfy6adt0079zxj0dd.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "Sécurité",
+      "Spring Security",
+      "Java"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+  },
+  {
+    "slug": "securisez-vos-api-avec-spring-security-basic-auth",
+    "title": "Sécurisez vos API avec Spring Security : Basic Auth",
+    "url": "https://www.sfeir.dev/back/securisez-vos-api-avec-spring-security-basic-auth/",
+    "publishedAt": "2025-01-28",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250827_0857_8-Bit-Auth-Adventure_simple_compose_01k3n4zd4hf75bjvpfaq8v8enr.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "Spring Security",
+      "Sécurité",
+      "Java"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+  },
+  {
+    "slug": "il-etait-une-fois-microsoft",
+    "title": "Il était une fois... Microsoft",
+    "url": "https://www.sfeir.dev/tendances/il-etait-une-fois-microsoft/",
+    "publishedAt": "2025-01-22",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/12/microsoft.png",
+    "tags": [
+      "Microsoft",
+      "Il etait une fois",
+      "Tendances",
+      "Story",
+      "Success Story"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Salut, jeune passionné d’innovation et d’algorithmes ! Aujourd’hui, c’est moi, Microsoft, qui prend le clavier. Firme légendaire, pionnière des révolutions informatiques et alchimiste des outils du quotidien, je suis là…"
+  },
+  {
+    "slug": "elk-definition",
+    "title": "ELK : définition",
+    "url": "https://www.sfeir.dev/elk-definition/",
+    "publishedAt": "2025-01-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/12/elk.png",
+    "tags": [
+      "Késaco",
+      "Monitoring",
+      "open source"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Dans le monde de l’informatique moderne, les entreprises produisent des volumes gigantesques de données log. Ces journaux, essentiels pour le suivi des systèmes, la résolution des problèmes et l’optimisation des…"
+  },
+  {
+    "slug": "spring-boot-graphql",
+    "title": "À l'abordage de GraphQL avec Spring Boot",
+    "url": "https://www.sfeir.dev/back/spring-boot-graphql/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1343_Pixel-Data-Adventure_simple_compose_01k5gwezj5ffdvg4qhy2dchjkr.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "GraphQL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Apprenez à initialiser GraphQL dans une application Spring Boot. En quelques étapes, configurez votre projet avec les dépendances nécessaires et préparez-vous à explorer les avantages de GraphQL pour une gestion de…"
+  },
+  {
+    "slug": "partie-1-mise-en-place",
+    "title": "Partie 1 : Mise en place",
+    "url": "https://www.sfeir.dev/partie-1-mise-en-place/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1340_GraphQL-Pirate-Adventure_simple_compose_01k5gw7fswfy3bzd744dq9g4gx.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Journal de bord du capitaine, jour 1 dans la mer des technologies modernes :"
+  },
+  {
+    "slug": "partie-2-le-schema",
+    "title": "Partie 2 : le schéma dans GraphQL",
+    "url": "https://www.sfeir.dev/partie-2-le-schema/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1334_Retro-Pixel-Data-Voyage_simple_compose_01k5gvxp9vfbnb3y4201gp1hv5.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Aujourd'hui, nous abordons une pierre angulaire de notre expédition : le schéma GraphQL. Cet artefact précieux établit les règles du jeu entre le client et le serveur, agissant tel un contrat qui fixe :"
+  },
+  {
+    "slug": "partie-3-controllers",
+    "title": "Partie 3 : Controllers",
+    "url": "https://www.sfeir.dev/partie-3-controllers/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1336_Pixelated-GraphQL-Adventure_simple_compose_01k5gw2ypme8pac2mk6378vcxk.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "L’heure est venue de bâtir les fondations de notre API GraphQL avec Spring Boot. Ce jour, nous allons forger nos entités Java, qui se dresseront fièrement en miroir des types définis dans notre schéma. Nous érigerons…"
+  },
+  {
+    "slug": "partie-4-tests-unitaires",
+    "title": "Partie 4 : Tests unitaires",
+    "url": "https://www.sfeir.dev/partie-4-tests-unitaires/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1349_8-Bit-Pirate-Adventure_simple_compose_01k5gwtzt0f8y9qykjffy55pcq.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL",
+      "Test unitaire"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Jour 4 : La mer commence à s'agiter à l'approche du Cap des bons Tests"
+  },
+  {
+    "slug": "partie-5-documentation",
+    "title": "Partie 5 : Documentation",
+    "url": "https://www.sfeir.dev/partie-5-documentation/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1352_8-Bit-GraphQL-Adventure_simple_compose_01k5gwz6cafd4rqyt1mt50jrpj.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL",
+      "Documentation"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "our 5 : le vent souffle dans les voiles et nous arrivons en vue de l'île de la Documentation et de sa jumelle l'île de GraphiQL."
+  },
+  {
+    "slug": "partie-6-gestion-des-erreurs",
+    "title": "Partie 6 : Gestion des erreurs",
+    "url": "https://www.sfeir.dev/partie-6-gestion-des-erreurs/",
+    "publishedAt": "2025-01-16",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1352_8-Bit-GraphQL-Adventure_simple_compose_01k5gwz6cbfzq9e22q5n59htk4.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "GraphQL"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Jour 6 : bien que nous ayons tenté de le distancer, le cyclone Gestion des erreurs, est sur nous, espérons pouvoir en sortir indemne."
+  },
+  {
+    "slug": "il-etait-une-fois-java",
+    "title": "Il était une fois... Java",
+    "url": "https://www.sfeir.dev/back/il-etait-une-fois-java/",
+    "publishedAt": "2025-01-08",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/12/java.png",
+    "tags": [
+      "Java",
+      "Back",
+      "Il etait une fois"
+    ],
+    "categories": [
+      "computing-history",
+      "java-backend"
+    ],
+    "excerpt": "Bonjour, moi c’est Java : le langage, et non la danse, qui traverse les âges ! Eh oui, jeune développeur intrépide, aujourd’hui je prends la parole. Moi, Java, le vénérable mais toujours fringant langage de…"
+  },
+  {
+    "slug": "vidocq-un-hacker-entre-realite-et-mythe",
+    "title": "Vidocq : un hacker entre réalité et mythe",
+    "url": "https://www.sfeir.dev/success-story/vidocq-un-hacker-entre-realite-et-mythe/",
+    "publishedAt": "2024-12-17",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/12/vidocq.png",
+    "tags": [
+      "Avent",
+      "hacker",
+      "Success Story",
+      "Vidocq"
+    ],
+    "categories": [
+      "computing-history"
+    ],
+    "excerpt": "Dans le monde moderne, le terme « hacker » évoque des individus qui exploitent les systèmes informatiques pour en découvrir les failles. Mais qu’en est-il si l’on remonte dans le temps, avant même l’invention des…"
+  },
+  {
+    "slug": "papa-je-veux-un-pokedex-partie-3",
+    "title": "Papa, je veux un Pokédex - partie 3",
+    "url": "https://www.sfeir.dev/back/papa-je-veux-un-pokedex-partie-3/",
+    "publishedAt": "2024-11-22",
+    "coverImage": "https://images.unsplash.com/photo-1698921973797-01021d536345?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDE0fHxwb2tlYmFsbHxlbnwwfHx8fDE3MjcyNDg2ODl8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Vaadin",
+      "pokédex"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Précédemment, nous avons vu comment créer un projet Springboot + Vaadin, et avoir notre première vue après démarrage de l'application, il est temps de voir ce que nous pouvons faire d'autre."
+  },
+  {
+    "slug": "mais-pourquoi-ecris-tu",
+    "title": "Mais pourquoi écris-tu ?",
+    "url": "https://www.sfeir.dev/mais-pourquoi-ecris-tu/",
+    "publishedAt": "2024-11-15",
+    "coverImage": "https://images.unsplash.com/photo-1643114615916-25550273d255?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDE5fHxmZWF0aGVyJTIwaW5rfGVufDB8fHx8MTcyOTg0NTk1Mnww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Tips",
+      "Story",
+      "écriture"
+    ],
+    "categories": [
+      "computing-history",
+      "product-practice"
+    ],
+    "excerpt": "Le \"tu\", c'est moi, LE TUTOUR Erwan, surnommé le \"tutouriel\" par certains au vu du type d'article que j'écris. Avec maintenant une dizaine d'années d'expérience professionnelle derrière moi, la question de pourquoi je…"
+  },
+  {
+    "slug": "papa-je-veux-un-pokedex-partie-2",
+    "title": "Papa, je veux un Pokédex - partie 2",
+    "url": "https://www.sfeir.dev/back/papa-je-veux-un-pokedex-partie-2/",
+    "publishedAt": "2024-11-15",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/08/pexels-caleboquendo-7772561.jpg",
+    "tags": [
+      "Back",
+      "Java",
+      "Vaadin",
+      "pokédex"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Après avoir tester différentes approches, qui se sont toutes retrouvées infructueuses, on continue de chercher comment réaliser le Pokédex parfait avec un autre solution."
+  },
+  {
+    "slug": "comprendre-les-annotations-dans-spring-boot",
+    "title": "Comprendre les annotations dans Spring Boot : guide et exemples",
+    "url": "https://www.sfeir.dev/back/comprendre-les-annotations-dans-spring-boot/",
+    "publishedAt": "2024-11-14",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/11/Capture-d-e-cran-2024-11-06-a--15.10.58.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Spring Boot, en tant que framework basé sur Spring, repose lourdement sur les annotations pour réduire la complexité de la configuration et simplifier le développement d'applications Java. Les annotations permettent de…"
+  },
+  {
+    "slug": "papa-je-veux-un-pokedex-partie-1",
+    "title": "Papa, je veux un Pokédex - Partie 1",
+    "url": "https://www.sfeir.dev/back/papa-je-veux-un-pokedex-partie-1/",
+    "publishedAt": "2024-11-08",
+    "coverImage": "https://images.unsplash.com/photo-1638613067237-b1127ef06c00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDh8fHBva2ViYWxsfGVufDB8fHx8MTcyNzI0ODY4OXww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "postman",
+      "html",
+      "CSS",
+      "JavaScript",
+      "pokédex"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Ah, nos chères petites têtes blondes ! Dès que le petit a compris que papa n'était pas créateur de bugs, mais bel et bien un créateur d'applications magiques, il a tout de suite cherché comment cela pouvait servir ses…"
+  },
+  {
+    "slug": "soap-definition",
+    "title": "SOAP : définition",
+    "url": "https://www.sfeir.dev/soap-definition/",
+    "publishedAt": "2024-11-08",
+    "coverImage": "https://images.unsplash.com/photo-1584305574219-59849682fdc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDYxfHxzb2FwfGVufDB8fHx8MTczMDgyODI3N3ww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "Web"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Imaginez un service de messagerie sécurisé, où chaque message doit respecter une structure stricte pour garantir qu'il est bien compris par le destinataire, peu importe où il se trouve. C'est en partie l'idée derrière…"
+  },
+  {
+    "slug": "ia-degenerative-quand-lalgorithme-est-malade-2",
+    "title": "IA dégénérative : quand l'algorithme est malade",
+    "url": "https://www.sfeir.dev/ia/ia-degenerative-quand-lalgorithme-est-malade-2/",
+    "publishedAt": "2024-11-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/10/_d8cafd57-b486-4349-8ab5-3f7aa7772025.jpeg",
+    "tags": [
+      "IA",
+      "Algorithmes",
+      "LLM"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Imaginez un jeu de téléphone arabe, où chaque personne répète ce qu'elle a entendu de la précédente. À mesure que le message est transmis, il devient de plus en plus déformé, jusqu'à n'avoir plus aucun sens. C'est un…"
+  },
+  {
+    "slug": "rest-definition",
+    "title": "REST : définition",
+    "url": "https://www.sfeir.dev/rest-definition/",
+    "publishedAt": "2024-11-04",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/10/photo-1586084531072-e03cbf17afa6.jpeg",
+    "tags": [
+      "Késaco",
+      "définition",
+      "REST"
+    ],
+    "categories": [
+      "architecture-design",
+      "definitions"
+    ],
+    "excerpt": "Imaginez que vous essayez de donner des directions à quelqu'un dans une ville. Pour chaque lieu, vous renseignez l'adresse, et à chaque étape, vous indiquez précisément comment s’y rendre. Avec l'architecture REST…"
+  },
+  {
+    "slug": "histoire-des-bugs-informatiques-les-plus-celebres",
+    "title": "L'histoire des bugs informatiques les plus célèbres",
+    "url": "https://www.sfeir.dev/product/histoire-des-bugs-informatiques-les-plus-celebres/",
+    "publishedAt": "2024-10-31",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/10/DALL-E-2024-10-17-10.17.53---A-computer-screen-on-a-desk-showing-a-bug-or-glitch-on-the-display.-The-desk-is-surrounded-by-lit-candles--creating-an-eerie-atmosphere.-There-are-cob.webp",
+    "tags": [
+      "Product",
+      "bug",
+      "halloween",
+      "erreurs"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Que celui qui n'a jamais rencontré de bug me jette la première pierre. Les bugs informatiques, bien que souvent source de frustration et de remise en question de notre code, sont une partie intégrante de l'histoire de…"
+  },
+  {
+    "slug": "planifier-des-taches-avec-spring-batch",
+    "title": "Planifier des tâches avec Spring Batch",
+    "url": "https://www.sfeir.dev/back/planifier-des-taches-avec-spring-batch/",
+    "publishedAt": "2024-10-30",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250912_1511_Pixelated-Spring-Data-Flow_simple_compose_01k4z0p6feeggtd8ja3c649ax7.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Spring Batch est une brique essentielle du framework Spring qui facilite la gestion des traitements par lots. Il permet de définir des processus en plusieurs étapes pour le traitement de grandes quantités de données…"
+  },
+  {
+    "slug": "graphql-definition",
+    "title": "GraphQL : définition",
+    "url": "https://www.sfeir.dev/graphql-definition/",
+    "publishedAt": "2024-10-28",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/10/Capture-d-e-cran-2024-10-28-a--12.22.41.png",
+    "tags": [
+      "Késaco",
+      "définition",
+      "GraphQL",
+      "open source"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Imaginez-vous dans une bibliothèque. Vous avez une liste précise d’informations que vous souhaitez obtenir, mais vous ne voulez pas parcourir tous les livres ni lire les chapitres entiers. C’est là qu’intervient…"
+  },
+  {
+    "slug": "superviser-votre-application-spring-boot",
+    "title": "Superviser votre application Spring Boot grâce à Prometheus et Grafana",
+    "url": "https://www.sfeir.dev/back/superviser-votre-application-spring-boot/",
+    "publishedAt": "2024-10-28",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250912_1740_8-Bit-Java-Supervision_simple_compose_01k4z958hne6ttswdt09wvxfg8.png",
+    "tags": [
+      "Back",
+      "Spring Boot",
+      "Docker",
+      "Monitoring"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Dans le développement d'une application, il ne suffit pas de la construire et de la sécuriser, il est également crucial de surveiller son état de santé en continu. La surveillance permet de réagir rapidement face à des…"
+  },
+  {
+    "slug": "les-avantages-de-la-methode-agile",
+    "title": "Les avantages de la méthode agile",
+    "url": "https://www.sfeir.dev/product/les-avantages-de-la-methode-agile/",
+    "publishedAt": "2024-10-22",
+    "coverImage": "https://images.unsplash.com/photo-1590103514966-5e2a11c13e21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fHNjcnVtfGVufDB8fHx8MTcxODc5NjQyNHww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Product",
+      "Agile",
+      "scrum",
+      "kanban",
+      "SAFe"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "La méthode agile est un ensemble de principes et de pratiques destinées à la gestion de projets, particulièrement efficace dans le développement logiciel. Elle privilégie une approche itérative et incrémentale qui met…"
+  },
+  {
+    "slug": "easter-eggs-definition",
+    "title": "Easter eggs : définition",
+    "url": "https://www.sfeir.dev/easter-eggs-definition/",
+    "publishedAt": "2024-10-16",
+    "coverImage": "https://images.unsplash.com/photo-1591619424794-df34f8005661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fGVhc3RlciUyMGVnZ3xlbnwwfHx8fDE3MjczMjc3MTV8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "Définition",
+      "easter egg"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Les Easter eggs (ou « œufs de Pâques ») sont des surprises cachées intentionnellement par les développeurs dans des logiciels, systèmes d’exploitation ou jeux vidéo, souvent sous la forme de fonctionnalités cachées…"
+  },
+  {
+    "slug": "hacktoberfest-et-toi-quest-ce-que-tu-code",
+    "title": "Hacktoberfest : entre dans l'arène du code !",
+    "url": "https://www.sfeir.dev/hacktoberfest-et-toi-quest-ce-que-tu-code/",
+    "publishedAt": "2024-10-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/09/943r77-1.jpg",
+    "tags": [
+      "open source",
+      "hacktoberfest"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "L'hacktoberfest revient encore cette année, une nouvelle opportunité de participer à ce festival de l'open source !"
+  },
+  {
+    "slug": "vaadin-definition",
+    "title": "Vaadin : définition",
+    "url": "https://www.sfeir.dev/back/vaadin-definition/",
+    "publishedAt": "2024-10-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/09/Vaadin-Logo.wine.svg",
+    "tags": [
+      "Késaco",
+      "Back",
+      "Vaadin",
+      "Java"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Vaadin est un framework open-source de développement d'applications web en Java, conçu pour simplifier la création d'interfaces utilisateur modernes et réactives. Contrairement à de nombreux autres frameworks basés sur…"
+  },
+  {
+    "slug": "markdown-definition",
+    "title": "Markdown :  définition",
+    "url": "https://www.sfeir.dev/markdown-definition/",
+    "publishedAt": "2024-09-09",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/08/Markdown-mark.svg",
+    "tags": [
+      "Késaco",
+      "markdown"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "Écrire en Markdown, c'est un peu comme créer une recette de cuisine que tout le monde peut suivre facilement : on dispose les ingrédients et les étapes de manière claire et concise. Ainsi, ceux qui liront la recette…"
+  },
+  {
+    "slug": "avoir-un-profil-github-qui-claque",
+    "title": "Avoir un profil GitHub qui claque",
+    "url": "https://www.sfeir.dev/product/avoir-un-profil-github-qui-claque/",
+    "publishedAt": "2024-08-26",
+    "coverImage": "https://images.unsplash.com/photo-1647166545674-ce28ce93bdca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDExfHxnaXRodWJ8ZW58MHx8fHwxNzIzNTUxOTYwfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Product",
+      "Github",
+      "markdown",
+      "bonnes pratiques",
+      "developpeur"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Au commencement, il n'y avait rien... et ce n'est pas rien de le dire ! Quand vous démarrez sur GitHub, ou même si ça fait déjà un moment que vous êtes dessus, si vous n'avez jamais créé de \"README de profil\", il y a de…"
+  },
+  {
+    "slug": "comment-bien-gerer-ses-erreur-dans-springboot",
+    "title": "Comment bien gérer ses exceptions dans Spring Boot",
+    "url": "https://www.sfeir.dev/back/comment-bien-gerer-ses-erreur-dans-springboot/",
+    "publishedAt": "2024-07-25",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250912_1746_Pixelated-Error-Handling_simple_compose_01k4z9k97tevw8ad3r9rj2t20c.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot",
+      "Exceptions"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Commençons simplement par une question : qui a déjà rencontré ce genre de cas de figure ?"
+  },
+  {
+    "slug": "methode-agile-definition",
+    "title": "Méthode Agile : définition",
+    "url": "https://www.sfeir.dev/methode-agile-definition/",
+    "publishedAt": "2024-07-18",
+    "coverImage": "https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fGFnaWxlfGVufDB8fHx8MTcxODI3NzQzOHww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "Définition",
+      "Méthodologie",
+      "Agile"
+    ],
+    "categories": [
+      "definitions"
+    ],
+    "excerpt": "La méthode agile est un ensemble de principes et de pratiques destinées à la gestion de projets, particulièrement efficace dans le développement logiciel. Elle privilégie une approche itérative et incrémentale qui met…"
+  },
+  {
+    "slug": "les-design-patterns-structurels-proxy",
+    "title": "Les design patterns structurels - Proxy",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurels-proxy/",
+    "publishedAt": "2024-07-09",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/06/photo-1556742517-fde6c2abbe11.jpeg",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "les-design-patterns-structurels-pont",
+    "title": "Les design patterns structurels - Pont",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurels-pont/",
+    "publishedAt": "2024-07-05",
+    "coverImage": "https://images.unsplash.com/photo-1429041966141-44d228a42775?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fGJyaWRnZXxlbnwwfHx8fDE3MTc2NzYyNjh8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "les-design-patterns-structurels-facade",
+    "title": "Les Design Patterns structurels - Façade",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurels-facade/",
+    "publishedAt": "2024-07-03",
+    "coverImage": "https://images.unsplash.com/photo-1472508249545-917598a8c985?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGZhY2FkZXxlbnwwfHx8fDE3MTY0NDI1MDl8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "les-design-patterns-structurels-decorateur",
+    "title": "Les design patterns structurels - Décorateur",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurels-decorateur/",
+    "publishedAt": "2024-06-14",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/05/photo-1498804103079-a6351b050096.jpeg",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "les-design-patterns-structurels-composite",
+    "title": "Les design patterns structurels - Composite",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurels-composite/",
+    "publishedAt": "2024-06-11",
+    "coverImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fHRyZWV8ZW58MHx8fHwxNzE2NDQyNTYxfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "les-design-patterns-structurel-adaptateur",
+    "title": "Les Design Patterns structurels - Adaptateur",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-structurel-adaptateur/",
+    "publishedAt": "2024-06-03",
+    "coverImage": "https://images.unsplash.com/photo-1564517945244-d371c925640b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFkYXB0ZXJ8ZW58MHx8fHwxNzEzODg3MzY2fDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+  },
+  {
+    "slug": "un-test-pour-les-gouverner-tous",
+    "title": "Test paramétrés - un test pour les gouverner tous",
+    "url": "https://www.sfeir.dev/back/un-test-pour-les-gouverner-tous/",
+    "publishedAt": "2024-04-26",
+    "coverImage": "https://images.unsplash.com/photo-1665077713402-ad959854d778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fHNhdXJvbiUyMHJpbmd8ZW58MHx8fHwxNzEyOTI1MzgyfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "junit",
+      "Test"
+    ],
+    "categories": [
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Les tests paramétrés sont une fonctionnalité puissante de JUnit 5 qui permet d'exécuter un même test avec différentes valeurs d'entrée. Cela permet d'améliorer la couverture des tests en testant divers scénarios sans…"
+  },
+  {
+    "slug": "les-design-patterns-comportementaux-interpreteur",
+    "title": "Les Design Patterns Comportementaux - Interpréteur",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-comportementaux-interpreteur/",
+    "publishedAt": "2024-04-19",
+    "coverImage": "https://www.sfeir.dev/content/images/2024/04/L01E24.webp",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "les-design-patterns-comportementaux-visiteur",
+    "title": "Les Design Patterns Comportementaux - Visiteur",
+    "url": "https://www.sfeir.dev/back/les-design-patterns-comportementaux-visiteur/",
+    "publishedAt": "2024-04-12",
+    "coverImage": "https://images.unsplash.com/photo-1614447413359-5f87a652a269?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDE1fHx2aXNpdG9yfGVufDB8fHx8MTcxMTYwNTk5Nnww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "papa-dessine-moi-un-programme",
+    "title": "Papa, dessine-moi un programme",
+    "url": "https://www.sfeir.dev/product/papa-dessine-moi-un-programme/",
+    "publishedAt": "2024-04-09",
+    "coverImage": "https://www.sfeir.dev/content/images/2023/11/photo-1643439766762-b3731e689f83.jpeg",
+    "tags": [
+      "Product"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Dans un monde où la curiosité des enfants est aussi infinie que les possibilités offertes par la technologie, il est crucial d'explorer des moyens innovants pour stimuler leur apprentissage. Mais comment pouvons-nous…"
+  },
+  {
+    "slug": "draft-les-commande-git",
+    "title": "Les commandes git essentielles démystifiées",
+    "url": "https://www.sfeir.dev/product/draft-les-commande-git/",
+    "publishedAt": "2024-04-05",
+    "coverImage": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGdpdHxlbnwwfHx8fDE3MDk1MzM4NDB8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Product",
+      "git",
+      "Tips"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Et bien Fred, Git c'est comme un gros bouton \"annuler\" pour ton projet. Imagine que tu dessines un beau dessin et que tu veux essayer quelque chose de nouveau, mais que tu as peur de gâcher ce que tu as déjà fait. Avec…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-etat",
+    "title": "Les Design Patterns Comportementaux - Etat",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-etat/",
+    "publishedAt": "2024-03-22",
+    "coverImage": "https://images.unsplash.com/photo-1581110993053-76f2c092a192?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fG1pY3Jvc29mdCUyMHdvcmR8ZW58MHx8fHwxNzEwNDM3NTg5fDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-chaine-responsabilite",
+    "title": "Les Design Patterns Comportementaux - Chaîne de responsabilité",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-chaine-responsabilite/",
+    "publishedAt": "2024-03-15",
+    "coverImage": "https://images.unsplash.com/photo-1605701250441-2bfa95839417?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDh8fGNoYWlufGVufDB8fHx8MTcwODA2ODQzNHww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-observateur",
+    "title": "Les Design Patterns Comportementaux - Observateur",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-observateur/",
+    "publishedAt": "2024-03-08",
+    "coverImage": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fG5vdGlmaWNhdGlvbnxlbnwwfHx8fDE3MDc5Nzk1ODB8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "kesaco-designs-pattern",
+    "title": "Késaco : Les Design Patterns",
+    "url": "https://www.sfeir.dev/back/kesaco-designs-pattern/",
+    "publishedAt": "2024-03-05",
+    "coverImage": "https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fGRlZmluaXRpb258ZW58MHx8fHwxNzA4NDExODkzfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "Design pattern",
+      "Back"
+    ],
+    "categories": [
+      "architecture-design",
+      "definitions"
+    ],
+    "excerpt": "Les Design Patterns en programmation, représentent des bonnes pratiques de conception de code qui offrent des solutions réutilisables pour résoudre des problèmes communs. Ils permettent de structurer le code de manière…"
+  },
+  {
+    "slug": "pourquoi-utiliser-design-pattern",
+    "title": "Pourquoi utiliser les Design Patterns ?",
+    "url": "https://www.sfeir.dev/pourquoi-utiliser-design-pattern/",
+    "publishedAt": "2024-03-05",
+    "coverImage": "https://images.unsplash.com/photo-1620802421041-cfb402036374?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDh8fHdoeXxlbnwwfHx8fDE3MDg2OTA2NDh8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Késaco",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "definitions",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns en programmation, représentent des bonnes pratiques de conception de code qui offrent des solutions réutilisables pour résoudre des problèmes communs. Si vous souhaitez en savoir plus sur ce que…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-mediateur",
+    "title": "Les Design Patterns Comportementaux - Médiateur",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-mediateur/",
+    "publishedAt": "2024-03-01",
+    "coverImage": "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGNoYXR8ZW58MHx8fHwxNzA3MjA1NjQwfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-memento",
+    "title": "Les Design Patterns Comportementaux - Mémento",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-memento/",
+    "publishedAt": "2024-02-23",
+    "coverImage": "https://images.unsplash.com/photo-1531492898132-a3dfbc4dbac1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZsb3BweXxlbnwwfHx8fDE3MDY3OTQ2MzV8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "design-patterns-comportementaux-commande",
+    "title": "Les Design Patterns Comportementaux - Commande",
+    "url": "https://www.sfeir.dev/back/design-patterns-comportementaux-commande/",
+    "publishedAt": "2024-02-01",
+    "coverImage": "https://images.unsplash.com/photo-1524741978410-350ba91a70d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGNvbW1hbmR8ZW58MHx8fHwxNzA1MDQ1ODMwfDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "les-designs-pattern-comportementaux",
+    "title": "Les design patterns comportementaux - Stratégie",
+    "url": "https://www.sfeir.dev/back/les-designs-pattern-comportementaux/",
+    "publishedAt": "2024-01-11",
+    "coverImage": "https://images.unsplash.com/photo-1523875194681-bedd468c58bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHN0cmF0ZWd5fGVufDB8fHx8MTcwNDQ1NjI1NHww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+  },
+  {
+    "slug": "migrer-de-swagger-2-a-openapi-3",
+    "title": "Réussir sa migration de Swagger 2 à OpenApi 3",
+    "url": "https://www.sfeir.dev/back/migrer-de-swagger-2-a-openapi-3/",
+    "publishedAt": "2023-12-11",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/09/20250919_1539_Pixelated-OpenAPI-Migration_simple_compose_01k5h32dc5fxcbsek16mh6r0gb.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "Un grand nombre d’API sont documentées en utilisant Swagger et c’est une bonne chose qu'elles le soient, pour nous autres développeurs, afin de comprendre comment elles fonctionnent et comment les appeler. Mais beaucoup…"
+  },
+  {
+    "slug": "ia-generative-vs-advent-of-code",
+    "title": "IA generative vs Advent of code",
+    "url": "https://www.sfeir.dev/ia/ia-generative-vs-advent-of-code/",
+    "publishedAt": "2023-12-01",
+    "coverImage": "https://images.unsplash.com/photo-1606482512676-255bf02be7cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fGFkdmVudHxlbnwwfHx8fDE2OTg0MDI4NDR8MA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "IA Générative",
+      "Algorithmes",
+      "AdventOfCode"
+    ],
+    "categories": [
+      "ai-emerging"
+    ],
+    "excerpt": "Le 1er décembre au matin, petits et grands ouvrent leurs calendriers de l'Avent. Si la plupart contiennent des friandises chocolatées, certains proposent un défi bien différent : se creuser la cervelle avec des…"
+  },
+  {
+    "slug": "hacktoberfest",
+    "title": "Ouverture des inscriptions à l'Hacktoberfest !",
+    "url": "https://www.sfeir.dev/front/hacktoberfest/",
+    "publishedAt": "2023-09-27",
+    "coverImage": "https://www.sfeir.dev/content/images/2023/09/hf10_banner_1032x600.png",
+    "tags": [
+      "Tendances",
+      "Front",
+      "Back",
+      "Product",
+      "hacktoberfest"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Hacktoberfest ? Mais ce n'est pas plutôt l'Oktoberfest, la célèbre fête de la bière que l'on célèbre en octobre ? Si, mais à la place de la bière, nous préférons célébrer l'open source !"
+  },
+  {
+    "slug": "presentation-postman-flows",
+    "title": "Présentation de Postman Flows",
+    "url": "https://www.sfeir.dev/product/presentation-postman-flows/",
+    "publishedAt": "2023-09-01",
+    "coverImage": "https://www.sfeir.dev/content/images/2023/06/Capture-d-e-cran-2023-06-30-a--13.52.52.png",
+    "tags": [
+      "Product"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "Postman est un outil grandement utilisé par la plupart des développeurs pour faciliter le développement et les tests des API."
+  },
+  {
+    "slug": "pourquoi-tester-son-code",
+    "title": "Pourquoi tester son code ?",
+    "url": "https://www.sfeir.dev/product/pourquoi-tester-son-code/",
+    "publishedAt": "2023-06-16",
+    "coverImage": "https://images.unsplash.com/photo-1453733190371-0a9bedd82893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fHRlc3R8ZW58MHx8fHwxNjg2NDA5NDE4fDA&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Product"
+    ],
+    "categories": [
+      "product-practice"
+    ],
+    "excerpt": "En développement logiciel il est important de tester pour garantir la fiabilité et la qualité de ce que nous produisons. Il est important de toujours nous remettre en question, car nous sommes humains et l'erreur est…"
+  },
+  {
+    "slug": "design-pattern-singleton",
+    "title": "Les designs patterns de création - Singleton",
+    "url": "https://www.sfeir.dev/back/design-pattern-singleton/",
+    "publishedAt": "2023-06-09",
+    "coverImage": "https://images.unsplash.com/photo-1658457459792-f4dfe37407ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDExfHxwbGFuZXRzJTIwc3VufGVufDB8fHx8MTY4NjIyOTUwNnww&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+  },
+  {
+    "slug": "les-designs-patterns-de-creation-prototype",
+    "title": "Les designs patterns de création - Prototype",
+    "url": "https://www.sfeir.dev/back/les-designs-patterns-de-creation-prototype/",
+    "publishedAt": "2023-05-24",
+    "coverImage": "https://images.unsplash.com/photo-1624066969616-69b0b0301d4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTc3M3wwfDF8c2VhcmNofDE0fHxwcm90b3R5cGV8ZW58MHx8fHwxNjgzMTk4ODkx&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+  },
+  {
+    "slug": "comment-avoir-une-banniere-spring-personnalisee",
+    "title": "Comment personnaliser la bannière d'un projet Spring Boot",
+    "url": "https://www.sfeir.dev/back/comment-avoir-une-banniere-spring-personnalisee/",
+    "publishedAt": "2023-05-12",
+    "coverImage": "https://www.sfeir.dev/content/images/2025/08/20250828_1019_Pixelated-Java-Design-Magic_simple_compose_01k3qw240ye1xrj2cze80sebfx.png",
+    "tags": [
+      "Back",
+      "Java",
+      "Spring Boot"
+    ],
+    "categories": [
+      "java-backend"
+    ],
+    "excerpt": "La bannière Spring Boot est un élément distinctif de Spring Boot, un framework Java populaire utilisé pour créer des applications web. La bannière est affichée au démarrage de chaque application Spring Boot et contient…"
+  },
+  {
+    "slug": "les-designs-patterns-de-creation-builder",
+    "title": "Les designs patterns de création - Builder",
+    "url": "https://www.sfeir.dev/back/les-designs-patterns-de-creation-builder/",
+    "publishedAt": "2023-05-03",
+    "coverImage": "https://images.unsplash.com/photo-1560961911-ba7ef651a56c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGxlZ28lMjBicmlja3xlbnwwfHx8fDE3NTUwNzY2Njd8MA&ixlib=rb-4.1.0&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+  },
+  {
+    "slug": "design-pattern-factory",
+    "title": "Les designs patterns de création - Factory",
+    "url": "https://www.sfeir.dev/back/design-pattern-factory/",
+    "publishedAt": "2023-05-03",
+    "coverImage": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTc3M3wwfDF8c2VhcmNofDF8fGZhY3Rvcnl8ZW58MHx8fHwxNjgyMTg5Nzg4&ixlib=rb-4.0.3&q=80&w=2000",
+    "tags": [
+      "Back",
+      "Java",
+      "Design pattern"
+    ],
+    "categories": [
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+  }
+]

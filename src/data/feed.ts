@@ -4,10 +4,13 @@ import { articles, categoryLabel } from './articles';
 import { route } from './i18n';
 import type { Lang } from './types';
 
-/** RSS feed of the writing catalogue. Items link to the original publication. */
+const FEED_SIZE = 40;
+
+/** RSS feed of the writing catalogue (latest entries). Items link to the original publication. */
 export function writingFeed(lang: Lang) {
   const items = [...articles]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .slice(0, FEED_SIZE)
     .map((article) => ({
       title: article.title,
       link: article.url,

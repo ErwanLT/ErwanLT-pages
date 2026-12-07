@@ -3011,3 +3011,35 @@ main {
     max-width: 560px;
   }
 }
+
+/* Writing catalogue: search and "show more" -------------------------------- */
+
+.filters__group--search {
+  flex: 1 1 220px;
+}
+
+.filters input[type='search'] {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.filters input[type='search']:hover,
+.filters input[type='search']:focus {
+  border-color: var(--line-strong);
+}
+
+.filters__more {
+  display: flex;
+  margin: 1.8rem auto 0;
+}
+
+.filters__more[hidden],
+.article-card[hidden] {
+  display: none;
+}

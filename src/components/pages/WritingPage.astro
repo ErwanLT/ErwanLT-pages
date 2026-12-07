@@ -1,5 +1,5 @@
 ---
-import { articles, categories } from '../../data/articles';
+import { articles, categories, sfeirArticleCount } from '../../data/articles';
 import { ui } from '../../data/i18n';
 import { feedPath } from '../../data/feed';
 import { withBase } from '../../consts';
@@ -14,34 +14,44 @@ interface Props {
 const { lang } = Astro.props;
 const strings = ui[lang];
 const sorted = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+const sfeirCount = sfeirArticleCount();
+const PAGE_SIZE = 24;
+// Only list categories that have at least one article.
+const usedCategories = categories.filter((category) => articles.some((article) => article.categories.includes(category.id)));
 
 const copy = {
   en: {
     eyebrow: 'Writing',
     title: 'A catalogue, not a mirror.',
     lede:
-      'Selected articles published elsewhere. Each entry links to the canonical publication, keeps its original title and language, and adds a short summary in both languages. Counts and dates are those of the publications.',
+      `Every article I have published on sfeir.dev — ${sfeirCount}+ so far — plus the English versions on Medium. Each entry links to the original publication and keeps its title, language and date.`,
     about: 'About this catalogue',
     aboutBody:
-      'Most articles are written in French for sfeir.dev; some are also available in English on Medium. The catalogue is curated, not exhaustive: it gathers work around backend engineering, resilience, open source and computing culture. Articles are not rehosted here.',
+      'Most articles are written in French for sfeir.dev; some are also available in English on Medium. Hand-picked entries carry a summary in both languages; the others show the opening lines of the article, in French. Articles are not rehosted here.',
     filterLabel: strings.filterByCategory,
     platformLabel: strings.filterByPlatform,
     resultLabel: 'results',
     reset: 'Reset',
+    search: 'Search',
+    searchPlaceholder: 'Title, topic, tag…',
+    more: 'Show more',
     feed: 'Follow via RSS',
   },
   fr: {
     eyebrow: 'Articles',
     title: 'Un catalogue, pas un miroir.',
     lede:
-      'Une sélection d’articles publiés ailleurs. Chaque entrée pointe vers la publication d’origine, conserve son titre et sa langue, et ajoute un court résumé dans les deux langues. Les dates sont celles des publications.',
+      `Tous les articles que j’ai publiés sur sfeir.dev — plus de ${sfeirCount} à ce jour — et leurs versions anglaises sur Medium. Chaque entrée pointe vers la publication d’origine et conserve son titre, sa langue et sa date.`,
     about: 'À propos du catalogue',
     aboutBody:
-      'La plupart des articles sont écrits en français pour sfeir.dev ; certains sont aussi disponibles en anglais sur Medium. Le catalogue est curatorial, pas exhaustif : il rassemble un travail autour de l’ingénierie backend, de la résilience, de l’open source et de la culture informatique. Les articles ne sont pas réhébergés ici.',
+      'La plupart des articles sont écrits en français pour sfeir.dev ; certains existent aussi en anglais sur Medium. Les articles mis en avant ont un résumé dans les deux langues ; les autres affichent leurs premières lignes. Les articles ne sont pas réhébergés ici.',
     filterLabel: strings.filterByCategory,
     platformLabel: strings.filterByPlatform,
     resultLabel: 'résultats',
     reset: 'Réinitialiser',
+    search: 'Rechercher',
+    searchPlaceholder: 'Titre, sujet, tag…',
+    more: 'Afficher plus',
     feed: 'Suivre par RSS',
   },
 };
@@ -67,12 +77,17 @@ const platforms = [
 
   <div class="writing-catalogue">
     <div class="filters" data-filters>
+      <div class="filters__group filters__group--search">
+        <label for="filter-search">{t.search}</label>
+        <input id="filter-search" type="search" placeholder={t.searchPlaceholder} autocomplete="off" data-filter-search />
+      </div>
+
       <div class="filters__group">
         <label for="filter-category">{t.filterLabel}</label>
         <div class="filters__select">
           <select id="filter-category" data-filter-category>
             <option value="all">{strings.all}</option>
-            {categories.map((category) => (
+            {usedCategories.map((category) => (
               <option value={category.id}>{category.label[lang]}</option>
             ))}
           </select>
@@ -102,48 +117,73 @@ const platforms = [
 
     <p class="filters__empty" data-empty hidden>{strings.noResults}</p>
 
-    <div class="article-list" data-articles>
-      {sorted.map((article) => <ArticleCard article={article} lang={lang} />)}
+    <div class="article-list" data-articles data-page-size={PAGE_SIZE}>
+      {sorted.map((article, index) => <ArticleCard article={article} lang={lang} hidden={index >= PAGE_SIZE} />)}
     </div>
+
+    <button class="button button--ghost filters__more" type="button" data-more hidden={sorted.length <= PAGE_SIZE}>
+      {t.more}
+    </button>
   </div>
 </section>
 
 <script>
+  const list = document.querySelector<HTMLElement>('[data-articles]');
+  const searchInput = document.querySelector<HTMLInputElement>('[data-filter-search]');
   const categorySelect = document.querySelector<HTMLSelectElement>('[data-filter-category]');
   const platformSelect = document.querySelector<HTMLSelectElement>('[data-filter-platform]');
   const count = document.querySelector<HTMLElement>('[data-count]');
   const empty = document.querySelector<HTMLElement>('[data-empty]');
   const reset = document.querySelector<HTMLButtonElement>('[data-reset]');
+  const more = document.querySelector<HTMLButtonElement>('[data-more]');
   const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-article]'));
+  const pageSize = Number(list?.dataset.pageSize ?? 24);
   const countTemplate = count?.textContent ?? '';
   const [countPrefix, countSuffix = ''] = countTemplate.split(/\d+/);
+  let limit = pageSize;
+
+  // Lowercase, accent-free text so "resilience" finds "résilience".
+  const fold = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const haystacks = new Map(cards.map((card) => [card, fold(card.textContent ?? '')]));
 
   function applyFilters() {
-    if (!categorySelect || !platformSelect) return;
-    const category = categorySelect.value;
-    const platform = platformSelect.value;
-    let visible = 0;
+    const query = fold(searchInput?.value.trim() ?? '');
+    const category = categorySelect?.value ?? 'all';
+    const platform = platformSelect?.value ?? 'all';
+    let matches = 0;
 
     for (const card of cards) {
       const cardCategories = (card.dataset.categories ?? '').split(' ');
-      const cardPlatform = card.dataset.platform ?? '';
-      const matchCategory = category === 'all' || cardCategories.includes(category);
-      const matchPlatform = platform === 'all' || cardPlatform === platform;
-      const show = matchCategory && matchPlatform;
-      card.hidden = !show;
-      if (show) visible += 1;
+      const match =
+        (category === 'all' || cardCategories.includes(category)) &&
+        (platform === 'all' || card.dataset.platform === platform) &&
+        (!query || query.split(/\s+/).every((word) => haystacks.get(card)?.includes(word)));
+      if (match) matches += 1;
+      card.hidden = !match || matches > limit;
     }
 
-    if (count) count.textContent = `${countPrefix}${visible}${countSuffix}`;
-    if (empty) empty.hidden = visible !== 0;
-    if (reset) reset.hidden = category === 'all' && platform === 'all';
+    if (count) count.textContent = `${countPrefix}${matches}${countSuffix}`;
+    if (empty) empty.hidden = matches !== 0;
+    if (more) more.hidden = matches <= limit;
+    if (reset) reset.hidden = !query && category === 'all' && platform === 'all';
   }
 
-  categorySelect?.addEventListener('change', applyFilters);
-  platformSelect?.addEventListener('change', applyFilters);
+  const restart = () => {
+    limit = pageSize;
+    applyFilters();
+  };
+
+  searchInput?.addEventListener('input', restart);
+  categorySelect?.addEventListener('change', restart);
+  platformSelect?.addEventListener('change', restart);
+  more?.addEventListener('click', () => {
+    limit += pageSize;
+    applyFilters();
+  });
   reset?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
     if (categorySelect) categorySelect.value = 'all';
     if (platformSelect) platformSelect.value = 'all';
-    applyFilters();
+    restart();
   });
 </script>
