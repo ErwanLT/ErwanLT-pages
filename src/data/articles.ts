@@ -348,16 +348,20 @@ const curatedArticles: Article[] = [
   },
 ];
 
-const normalise = (url: string) => url.split('?')[0].replace(/\/$/, '').toLowerCase();
+/**
+ * Last path segment of an article URL. Ghost serves the same post at
+ * `/<slug>/` and `/<primary-tag>/<slug>/`, so the slug is the reliable key.
+ */
+const slugOf = (url: string) => url.split('?')[0].replace(/\/$/, '').split('/').pop()?.toLowerCase() ?? url;
 
 /**
  * Every published sfeir.dev article, from the Obsidian vault
  * (`npm run sync:articles` → vault-articles.json). A curated entry with the
- * same URL wins, so its summaries and Medium link are kept.
+ * same slug wins, so its summaries and Medium link are kept.
  */
-const curatedUrls = new Set(curatedArticles.map((article) => normalise(article.url)));
+const curatedSlugs = new Set(curatedArticles.filter((article) => article.platformKey === 'sfeir').map((article) => slugOf(article.url)));
 const fromVault: Article[] = vaultArticles
-  .filter((entry) => !curatedUrls.has(normalise(entry.url)))
+  .filter((entry) => !curatedSlugs.has(slugOf(entry.url)))
   .map((entry) => ({
     id: `sfeir-${entry.slug}`,
     title: entry.title,

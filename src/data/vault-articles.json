@@ -14,8 +14,9 @@
   {
     "slug": "le-barde-fige-dans-la-pierre-quarkus-natif",
     "title": "Le barde figé dans la pierre : compiler Quarkus en natif avec GraalVM",
-    "url": "https://www.sfeir.dev/le-barde-fige-dans-la-pierre-quarkus-natif/",
+    "url": "https://www.sfeir.dev/back/le-barde-fige-dans-la-pierre-quarkus-natif/",
     "publishedAt": "2026-12-02",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/11/Barde-et-golem-musical-a---l---auberge-enchante--e.png",
     "tags": [
       "Back",
       "Java",
@@ -186,6 +187,7 @@
     "title": "PDLC : Product Delivery Life Cycle",
     "url": "https://www.sfeir.dev/product/quest-ce-que-le-pdlc/",
     "publishedAt": "2026-09-25",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/09/PDLC.png",
     "tags": [
       "Késaco",
       "Product",
@@ -220,6 +222,7 @@
     "title": "La volière aux corbeaux messagers : introduction à Kafka dans Quarkus",
     "url": "https://www.sfeir.dev/back/la-voliere-aux-corbeaux-messagers-introduction-a-kafka-dans-quarkus/",
     "publishedAt": "2026-09-15",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/quarkusKafka.png",
     "tags": [
       "Back",
       "Java",
@@ -252,6 +255,7 @@
     "title": "Google est mort, vive Google",
     "url": "https://www.sfeir.dev/ia/google-est-mort-vive-google/",
     "publishedAt": "2026-09-03",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/googleMort.png",
     "tags": [
       "IA",
       "Google"
@@ -266,6 +270,7 @@
     "title": "Quarkus : la forge aux extensions",
     "url": "https://www.sfeir.dev/back/quarkus-la-forge-aux-extensions/",
     "publishedAt": "2026-08-27",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/forgeQuarkus.png",
     "tags": [
       "Back",
       "Java",
@@ -282,6 +287,7 @@
     "title": "La Taverne GraphQL : maitriser les arts avancés du comptoir.",
     "url": "https://www.sfeir.dev/back/la-taverne-graphql-maitriser-les-arts-avances-du-comptoir/",
     "publishedAt": "2026-08-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/graphQLQuarkus.png",
     "tags": [
       "Back",
       "Java",
@@ -299,6 +305,7 @@
     "title": "La Taverne GraphQL : Un royaume de tavernes",
     "url": "https://www.sfeir.dev/back/la-taverne-graphql-un-royaume-de-tavernes/",
     "publishedAt": "2026-08-20",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/08/federation.png",
     "tags": [
       "Back",
       "Java",
@@ -427,6 +434,7 @@
     "title": "DevLille 2026",
     "url": "https://www.sfeir.dev/back/devlille-retour-sur-ledition-2026/",
     "publishedAt": "2026-07-29",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/06/logodl.svg",
     "tags": [
       "Conference",
       "Speaker",
@@ -880,6 +888,7 @@
     "title": "La taverne multilingue",
     "url": "https://www.sfeir.dev/back/la-taverne-multilingue/",
     "publishedAt": "2026-05-27",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/IMG_5388.png",
     "tags": [
       "Back",
       "Java",
@@ -898,6 +907,7 @@
     "title": "Créer votre server MCP dans Spring Boot",
     "url": "https://www.sfeir.dev/back/creer-votre-server-mcp-dans-spring-boot/",
     "publishedAt": "2026-05-22",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/Sans-titre.png",
     "tags": [
       "Back",
       "Java",
@@ -916,6 +926,7 @@
     "title": "Mettre en place la documentation OpenAPI dans une application Quarkus",
     "url": "https://www.sfeir.dev/back/mettre-en-place-la-documentation-openapi-dans-une-application-quarkus/",
     "publishedAt": "2026-05-21",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/IMG_5339.png",
     "tags": [
       "Back",
       "Java",
@@ -933,6 +944,7 @@
     "title": "Syndrome de l'imposteur vs effet Dunning-Kruger : le duel de la perception",
     "url": "https://www.sfeir.dev/back/syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception/",
     "publishedAt": "2026-05-11",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/05/Gemini_Generated_Image_gwk2ggwk2ggwk2gg.png",
     "tags": [
       "Story",
       "Tendances",
@@ -951,6 +963,7 @@
     "title": "La Taverne Nocturne : traiter les flux avec Quarkus Batch",
     "url": "https://www.sfeir.dev/back/la-taverne-nocturne-traiter-les-flux-avec-quarkus-batch/",
     "publishedAt": "2026-05-07",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/a4953f48-6479-4d98-8d75-0a2ee726b9a3.png",
     "tags": [
       "Back",
       "Java",
@@ -968,7 +981,7 @@
     "title": "Mèmes : définition",
     "url": "https://www.sfeir.dev/success-story/meme-definition/",
     "publishedAt": "2026-04-24",
-    "coverImage": "https://images.unsplash.com/photo-1611605698335-8b1569810432?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/nyan-cat-gif-1.gif",
     "tags": [
       "Késaco",
       "mème",
@@ -1111,6 +1124,7 @@
     "title": "Agrandissons l'orchestre avec la guitare",
     "url": "https://www.sfeir.dev/back/agrandissons-lorchestre-avec-la-guitare/",
     "publishedAt": "2026-04-15",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2025/10/20251022_0639_Pixelated-Guitar-Symphony_simple_compose_01k853agr9est86xz99qyxj2wq.png",
     "tags": [
       "Back",
       "Java",
@@ -1126,6 +1140,7 @@
     "title": "Proteger le livre de comptes et le coffre fort avec JWT dans Quarkus",
     "url": "https://www.sfeir.dev/back/proteger-le-livre-de-comptes-et-le-coffre-fort-avec-jwt-dans-quarkus/",
     "publishedAt": "2026-04-13",
+    "coverImage": "https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1304/2026/04/20260402_1246_Image-Generation_simple_compose_01kn6ws8mmf0qa6hvr06c29cxj.png",
     "tags": [
       "Back",
       "Java",
