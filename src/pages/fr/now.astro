@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NowPage from '../../components/pages/NowPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'fr';
+const path = route('now', lang);
+const title = 'Maintenant — Erwan Le Tutour';
+const description =
+  'Ce qui occupe Erwan Le Tutour en ce moment : Quarkus Goblin, la série de la taverne The Falling Whale, l’écriture et les conférences.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('now', 'en')}>
+  <NowPage lang={lang} />
+</BaseLayout>

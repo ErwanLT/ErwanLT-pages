@@ -1,0 +1,139 @@
+---
+import { withBase, withRef } from '../../consts';
+import { articles } from '../../data/articles';
+import { roles } from '../../data/career';
+import { repoStats } from '../../data/github';
+import { formatDate, projectPath, route } from '../../data/i18n';
+import { NOW_STALE_AFTER_DAYS, nowEntries, nowUpdatedAt } from '../../data/now';
+import { projects } from '../../data/projects';
+import type { Lang } from '../../data/types';
+import Icon from '../Icon.astro';
+import PageHeader from '../PageHeader.astro';
+import SectionHeading from '../SectionHeading.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+const ageDays = Math.floor((Date.now() - new Date(`${nowUpdatedAt}T12:00:00Z`).getTime()) / 86_400_000);
+const stale = ageDays > NOW_STALE_AFTER_DAYS;
+const currentRole = roles.find((role) => role.end === null);
+const goblin = projects.find((project) => project.slug === 'quarkus-goblin');
+const goblinStats = goblin ? await repoStats(goblin.repository) : null;
+const latest = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
+
+const copy = {
+  en: {
+    eyebrow: 'Now',
+    title: 'What I am focused on at the moment.',
+    lede: 'A now page, in the spirit of nownownow.com: not a biography, just what currently takes my time and attention.',
+    updated: 'Updated',
+    stale: `This page has not been updated for over ${Math.round(NOW_STALE_AFTER_DAYS / 30)} months: some of it may no longer be true.`,
+    snapshot: 'Snapshot',
+    day: 'Day job',
+    release: 'Latest Goblin release',
+    latestTitle: 'Latest articles',
+    latestEyebrow: 'Fresh off the press',
+    allWriting: 'All writing',
+    career: 'Full career',
+    about: 'This page follows the',
+    aboutLink: 'now page convention',
+  },
+  fr: {
+    eyebrow: 'Maintenant',
+    title: 'Ce qui m’occupe en ce moment.',
+    lede: 'Une page « now », dans l’esprit de nownownow.com : pas une biographie, simplement ce qui prend mon temps et mon attention en ce moment.',
+    updated: 'Mis à jour le',
+    stale: `Cette page n’a pas été mise à jour depuis plus de ${Math.round(NOW_STALE_AFTER_DAYS / 30)} mois : une partie n’est peut-être plus vraie.`,
+    snapshot: 'En un coup d’œil',
+    day: 'Au quotidien',
+    release: 'Dernière version de Goblin',
+    latestTitle: 'Derniers articles',
+    latestEyebrow: 'Tout juste publiés',
+    allWriting: 'Tous les articles',
+    career: 'Tout le parcours',
+    about: 'Cette page suit la',
+    aboutLink: 'convention des pages now',
+  },
+};
+
+const t = copy[lang];
+const linkFor = (entry: (typeof nowEntries)[number]) =>
+  entry.link?.project ? withBase(projectPath(lang, entry.link.project)) : entry.link?.route ? withBase(route(entry.link.route, lang)) : null;
+---
+
+<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang}>
+  <p class="now-updated">
+    <span class="status-dot" aria-hidden="true"></span>
+    {t.updated} <time datetime={nowUpdatedAt}>{formatDate(nowUpdatedAt, lang)}</time>
+  </p>
+  {stale && <p class="now-stale" role="note">{t.stale}</p>}
+</PageHeader>
+
+<section class="wrap now-layout">
+  <ol class="now-list">
+    {
+      nowEntries.map((entry, index) => {
+        const href = linkFor(entry);
+        return (
+          <li class="now-entry">
+            <span class="now-entry__index mono-label">{String(index + 1).padStart(2, '0')}</span>
+            <div>
+              <h2>{entry.title[lang]}</h2>
+              <p>{entry.body[lang]}</p>
+              {href && entry.link && (
+                <a class="text-link" href={href}>
+                  {entry.link.label[lang]} <Icon name="arrow-right" size={14} />
+                </a>
+              )}
+            </div>
+          </li>
+        );
+      })
+    }
+  </ol>
+
+  <aside class="side-card now-aside" aria-label={t.snapshot}>
+    <p class="mono-label">{t.snapshot}</p>
+    <dl>
+      {currentRole && (
+        <div>
+          <dt>{t.day}</dt>
+          <dd>{currentRole.title[lang]} · {currentRole.employer}{currentRole.client ? `, ${currentRole.client}` : ''}</dd>
+        </div>
+      )}
+      {goblinStats?.latestRelease && (
+        <div>
+          <dt>{t.release}</dt>
+          <dd>
+            v{goblinStats.latestRelease.replace(/^v/, '')}
+            {goblinStats.releasedAt && <> · {formatDate(goblinStats.releasedAt, lang)}</>}
+          </dd>
+        </div>
+      )}
+    </dl>
+    <div class="side-card__actions">
+      <a href={withBase(route('career', lang))}>{t.career} <Icon name="arrow-right" size={14} /></a>
+    </div>
+  </aside>
+</section>
+
+<section class="section wrap">
+  <SectionHeading eyebrow={t.latestEyebrow} title={t.latestTitle} href={withBase(route('writing', lang))} linkLabel={t.allWriting} lang={lang} />
+  <ul class="now-articles">
+    {latest.map((article) => (
+      <li>
+        <a href={withRef(article.url)} target="_blank" rel="noopener">
+          <span class="mono-label">{article.platform} · {formatDate(article.publishedAt, lang)}</span>
+          <span class="now-articles__title">{article.title}</span>
+          <Icon name="arrow-up-right" size={16} />
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="now-about">
+    {t.about} <a href="https://nownownow.com/about" target="_blank" rel="noopener">{t.aboutLink}</a>.
+  </p>
+</section>

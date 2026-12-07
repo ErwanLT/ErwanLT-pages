@@ -20,6 +20,10 @@ const sectionCards: Record<Exclude<Parameters<typeof route>[0], 'home'>, Record<
     en: { eyebrow: 'Career', title: 'Shipping Java to production since 2013.', subtitle: 'Infotel, then SFEIR: backend work for PSA, ADP, ACPM, Thales, Enedis and Groupe Agrica.' },
     fr: { eyebrow: 'Parcours', title: 'Du Java en production depuis 2013.', subtitle: 'Infotel, puis SFEIR : du backend pour PSA, ADP, l’ACPM, Thales, Enedis et le Groupe Agrica.' },
   },
+  now: {
+    en: { eyebrow: 'Now', title: 'What I am focused on at the moment.', subtitle: 'Quarkus Goblin, the Falling Whale tavern series, writing and talks.' },
+    fr: { eyebrow: 'Maintenant', title: 'Ce qui m’occupe en ce moment.', subtitle: 'Quarkus Goblin, la série de la taverne The Falling Whale, l’écriture et les conférences.' },
+  },
   projects: {
     en: { eyebrow: 'Projects', title: 'Tools, experiments and a tavern.' },
     fr: { eyebrow: 'Projets', title: 'Des outils, des expérimentations et une taverne.' },

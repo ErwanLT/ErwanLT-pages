@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NowPage from '../../components/pages/NowPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'en';
+const path = route('now', lang);
+const title = 'Now — Erwan Le Tutour';
+const description =
+  'What Erwan Le Tutour is focused on at the moment: Quarkus Goblin, the Falling Whale tavern series, writing and talks.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('now', 'fr')}>
+  <NowPage lang={lang} />
+</BaseLayout>

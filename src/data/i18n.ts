@@ -4,6 +4,7 @@ export const routes = {
   home: { en: '/en/', fr: '/fr/' },
   about: { en: '/en/about/', fr: '/fr/a-propos/' },
   career: { en: '/en/career/', fr: '/fr/parcours/' },
+  now: { en: '/en/now/', fr: '/fr/now/' },
   projects: { en: '/en/projects/', fr: '/fr/projets/' },
   writing: { en: '/en/writing/', fr: '/fr/articles/' },
   speaking: { en: '/en/speaking/', fr: '/fr/conferences/' },

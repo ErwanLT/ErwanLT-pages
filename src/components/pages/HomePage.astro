@@ -5,6 +5,7 @@ import { formatDate, projectPath, route, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
 import { repoStats, STAR_DISPLAY_THRESHOLD } from '../../data/github';
 import { talks } from '../../data/talks';
+import { nowEntries } from '../../data/now';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import ProjectCard from '../ProjectCard.astro';
@@ -32,11 +33,6 @@ const copy = {
     explore: 'Explore the work',
     read: 'Read the writing',
     now: 'Now',
-    nowItems: [
-      'Quarkus Goblin 1.0.2 and its Dev MCP playbook',
-      'The Falling Whale, a Quarkus tavern',
-      'Writing for sfeir.dev and Medium',
-    ],
     based: 'Based in France',
     featuredEyebrow: '01 — Featured project',
     featuredTitle: 'Chaos, on purpose.',
@@ -81,11 +77,6 @@ const copy = {
     explore: 'Explorer les projets',
     read: 'Lire les articles',
     now: 'En ce moment',
-    nowItems: [
-      'Quarkus Goblin 1.0.2 et son playbook Dev MCP',
-      'The Falling Whale, une taverne Quarkus',
-      'Des articles pour sfeir.dev et Medium',
-    ],
     based: 'Basé en France',
     featuredEyebrow: '01 — Projet à la une',
     featuredTitle: 'Le chaos, exprès.',
@@ -156,11 +147,11 @@ const t = copy[lang];
     <div class="now-card">
       <p class="mono-label">{t.now}</p>
       <ul>
-        {t.nowItems.map((item) => <li>{item}</li>)}
+        {nowEntries.slice(0, 3).map((entry) => <li>{entry.short[lang]}</li>)}
       </ul>
       <p class="now-card__meta">
         <span>{t.based}</span>
-        <span>EN / FR</span>
+        <a href={withBase(route('now', lang))}>{lang === 'en' ? 'More on /now' : 'Tout voir sur /now'} <Icon name="arrow-right" size={12} /></a>
       </p>
     </div>
   </aside>
