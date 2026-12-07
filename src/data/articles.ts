@@ -42,18 +42,18 @@ const MEDIUM_PANDEMIC =
 
 export const articles: Article[] = [
   {
-    id: 'advent-mechanical-turk',
-    title: "Calendrier de l'avent - 🎄 Énigme de Noël - Case 4",
-    url: 'https://www.sfeir.dev/tendances/calendrier-de-lavent-enigme-de-noel-case-4/',
+    id: 'spotify-ai-artists',
+    title: "Spotify est-il en train de remplir vos playlists avec des artistes qui n'existent pas ?",
+    url: 'https://www.sfeir.dev/ia/spotify-artistes-ia-qui-nexistent-pas/',
     platform: 'SFEIR.dev',
     platformKey: 'sfeir',
     language: 'fr',
-    publishedAt: '2026-12-04',
-    categories: ['computing-history'],
-    tags: ['Computing history', 'AI', 'Automata'],
+    publishedAt: '2026-12-07',
+    categories: ['ai-emerging'],
+    tags: ['AI', 'Music', 'Spotify', 'Suno'],
     summary: {
-      en: "A Christmas riddle from sfeir.dev's advent calendar: in 1770 Vienna, which famous chess-playing “machine” was beating everyone while hiding a human inside its cabinet?",
-      fr: 'Une énigme de Noël du calendrier de l’avent sfeir.dev : en 1770 à Vienne, quelle célèbre « machine » jouait aux échecs en cachant un humain dans son meuble ?',
+      en: 'After making a song with Suno, a closer look at three medieval tavern “artists” on Spotify shows how AI-made music can hide in plain sight, with uneven disclosure across platforms.',
+      fr: "Après avoir généré une chanson avec Suno, enquête sur trois « artistes » de taverne médiévale sur Spotify : comment la musique faite avec l'IA se glisse dans nos playlists, avec une transparence inégale selon les plateformes.",
     },
   },
   {
