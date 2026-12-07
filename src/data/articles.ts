@@ -43,6 +43,7 @@ const MEDIUM_PANDEMIC =
 export const articles: Article[] = [
   {
     id: 'spotify-ai-artists',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/11/Re--verie-musicale-entre-ciel-et-taverne.png',
     title: "Spotify est-il en train de remplir vos playlists avec des artistes qui n'existent pas ?",
     url: 'https://www.sfeir.dev/ia/spotify-artistes-ia-qui-nexistent-pas/',
     platform: 'SFEIR.dev',
@@ -58,6 +59,7 @@ export const articles: Article[] = [
   },
   {
     id: 'tavern-rest-client',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/11/L---Auberge-de-la-Baleine-Vagabonde.png',
     title: 'Le coursier de la taverne : consommer une API REST avec le REST Client de Quarkus',
     url: 'https://www.sfeir.dev/back/le-coursier-de-la-taverne-consommer-une-api-rest-avec-le-rest-client-de-quarkus/',
     platform: 'SFEIR.dev',
@@ -73,6 +75,7 @@ export const articles: Article[] = [
   },
   {
     id: 'tavern-native-graalvm',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/11/Barde-et-golem-musical-a---l---auberge-enchante--e.png',
     title: 'Le barde figé dans la pierre : compiler Quarkus en natif avec GraalVM',
     url: 'https://www.sfeir.dev/back/le-barde-fige-dans-la-pierre-quarkus-natif/',
     platform: 'SFEIR.dev',
@@ -88,6 +91,7 @@ export const articles: Article[] = [
   },
   {
     id: 'thinking-artificially',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/10/je-pense-donc-je-suis.png',
     title: 'Je pense, donc je suis… artificiellement ?',
     url: 'https://www.sfeir.dev/ia/je-pense-donc-je-suis-artificiellement/',
     platform: 'SFEIR.dev',
@@ -103,6 +107,7 @@ export const articles: Article[] = [
   },
   {
     id: 'mechanical-turk',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/10/Le-Turc-me--canique-_-l---humain-cache--.png',
     title: "Le Turc mécanique : l'IA qui cachait un humain",
     url: 'https://www.sfeir.dev/ia/le-turc-mecanique-lia-qui-cachait-un-humain/',
     platform: 'SFEIR.dev',
@@ -119,6 +124,7 @@ export const articles: Article[] = [
   },
   {
     id: 'gta-vi-humans',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/11/Coucher-de-soleil-ne--on-a---Miami.png',
     title:
       'GTA VI : le pari titanesque de Rockstar sera-t-il le dernier jeu vidéo créé par des humains ?',
     url: 'https://www.sfeir.dev/ia/gta-vi-le-pari-titanesque-de-rockstar-sera-t-il-le-dernier-jeu-video-cree-par-des-humains/',
@@ -136,6 +142,7 @@ export const articles: Article[] = [
   },
   {
     id: 'goblin-horde',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/10/Raid-gobelin-a---l---Auberge-de-la-Baleine-Chute--e.png',
     title: 'La horde : des gobelins pilotés par une entité supérieure',
     url: 'https://www.sfeir.dev/back/la-horde-attendre-le-goblin-dans-la-taverne-des-gobelins-pilotes-par-une-entite-superieure/',
     platform: 'SFEIR.dev',
@@ -152,6 +159,7 @@ export const articles: Article[] = [
   },
   {
     id: 'goblin-tavern',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/09/goblin-taverne.png',
     title: 'Le gobelin dans la taverne : éprouver la résilience de Quarkus avec Goblin',
     url: 'https://www.sfeir.dev/back/le-gobelin-dans-la-taverne-eprouver-la-resilience-de-quarkus-avec-goblin/',
     platform: 'SFEIR.dev',
@@ -167,6 +175,7 @@ export const articles: Article[] = [
   },
   {
     id: 'tavern-jasperreports',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/10/Factures-au-Falling-Whale.png',
     title: "L'imprimerie de la taverne : tickets et factures avec JasperReports et Quarkus",
     url: 'https://www.sfeir.dev/back/limprimerie-de-la-taverne-tickets-et-factures-avec-jasperreports-et-quarkus/',
     platform: 'SFEIR.dev',
@@ -182,6 +191,7 @@ export const articles: Article[] = [
   },
   {
     id: 'tavern-retry-dlq',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/08/quarkusKakfka2.png',
     title: 'Le filet de secours de la volière : Retry et Dead Letter Queue',
     url: 'https://www.sfeir.dev/back/le-filet-de-secours-de-la-voliere-retry-et-dead-letter-queue/',
     platform: 'SFEIR.dev',
@@ -197,6 +207,7 @@ export const articles: Article[] = [
   },
   {
     id: 'goblin-chaos',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/09/goblin-img.png',
     title: 'Quarkus Goblin : le chaos arrive dans quarkus',
     url: 'https://www.sfeir.dev/back/quarkus-goblin-le-chaos-arrive-dans-quarkus/',
     platform: 'SFEIR.dev',
@@ -214,6 +225,7 @@ export const articles: Article[] = [
   },
   {
     id: 'tavern-incident-manual',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/08/taverneFlamme.png',
     title: 'La taverne en flammes : un manuel de résilience opérationnelle pour Quarkus',
     url: 'https://www.sfeir.dev/back/la-taverne-en-flammes-un-manuel-de-resilience-operationnelle-pour-quarkus/',
     platform: 'SFEIR.dev',
@@ -229,6 +241,7 @@ export const articles: Article[] = [
   },
   {
     id: 'darwin-ai',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/10/Darwin-et-l---e--volution-de-l---IA.png',
     title: "Darwin et l'IA : la sélection artificielle des machines",
     url: 'https://www.sfeir.dev/ia/darwin-ia-selection-artificielle-des-machines/',
     platform: 'SFEIR.dev',
@@ -244,6 +257,7 @@ export const articles: Article[] = [
   },
   {
     id: 'ai-genealogy',
+    coverImage: 'https://images.unsplash.com/photo-1595806038522-c4aeb0ab953e?auto=format&fit=crop&w=1200&q=80',
     title: "IA et généalogie : comment l'IA m'a aidé à remonter le fil de ma généalogie",
     url: 'https://www.sfeir.dev/ia/ia-et-genealogie-comment-lia-ma-aide-a-remonter-le-fil-de-ma-genealogie/',
     platform: 'SFEIR.dev',
@@ -259,6 +273,7 @@ export const articles: Article[] = [
   },
   {
     id: 'pdlc',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/09/PDLC.png',
     title: "Qu'est ce que le PDLC ?",
     url: 'https://www.sfeir.dev/product/quest-ce-que-le-pdlc/',
     platform: 'SFEIR.dev',
@@ -274,6 +289,7 @@ export const articles: Article[] = [
   },
   {
     id: 'claude-literature',
+    coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/09/giverny.jpeg',
     title: "Claude : quand les modèles d'IA parlent le langage de la littérature",
     url: 'https://www.sfeir.dev/ia/claude-quand-les-modeles-dia-parlent-le-langage-de-la-litterature/',
     platform: 'SFEIR.dev',
@@ -289,6 +305,7 @@ export const articles: Article[] = [
   },
   {
     id: 'java-benchmark',
+    coverImage: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*ipudkoOsBOvuCMFs_o20eQ.png',
     title: 'Spring Boot vs Quarkus vs Struts 2: A Practical Java Backend Benchmark',
     url: MEDIUM_BENCHMARK,
     platform: 'Medium · Javarevisited',
@@ -305,6 +322,7 @@ export const articles: Article[] = [
   },
   {
     id: 'wow-pandemic',
+    coverImage: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/0*M6lKtlrdY4iaRkYe',
     title: 'What if one the great plague of the century happen in a video game',
     url: MEDIUM_PANDEMIC,
     platform: 'Medium',

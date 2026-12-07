@@ -20,6 +20,7 @@ export interface Article {
   summary: Localized;
   englishUrl?: string | null;
   featured?: boolean;
+  coverImage?: string;
 }
 
 export interface ProjectSection {

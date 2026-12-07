@@ -19,58 +19,67 @@ const categories = article.categories
 const date = formatDate(article.publishedAt, lang);
 const languageLabel = article.language === 'fr' ? 'FR' : 'EN';
 const platformLabel = article.platform.split(' · ')[0];
+const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Image de couverture de « ${article.title} »`;
 ---
 
 <article
-  class:list={['article-card', { 'article-card--compact': compact }]}
+  class:list={['article-card', { 'article-card--compact': compact, 'article-card--has-cover': Boolean(article.coverImage) }]}
   data-article
   data-categories={article.categories.join(' ')}
   data-platform={article.platformKey}
 >
-  <div class="article-card__meta">
-    <span class="article-card__platform">{article.platform}</span>
-    <span aria-hidden="true">·</span>
-    <time datetime={article.publishedAt}>{date}</time>
-    <span class="badge badge--lang" lang={article.language}>{languageLabel}</span>
-  </div>
+  {article.coverImage && (
+    <a class="article-card__cover" href={article.url} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+      <img src={article.coverImage} alt={coverAlt} loading="lazy" decoding="async" />
+    </a>
+  )}
 
-  <h3 class="article-card__title">
-    <a href={article.url} target="_blank" rel="noopener noreferrer">{article.title}</a>
-  </h3>
-
-  <p class="article-card__summary">{summary}</p>
-
-  <div class="article-card__footer">
-    <ul class="tag-list" aria-label={lang === 'en' ? 'Categories' : 'Catégories'}>
-      {categories.map((label) => <li class="tag">{label}</li>)}
-    </ul>
-
-    <div class="article-card__links">
-      <a href={article.url} target="_blank" rel="noopener noreferrer">
-        {strings.readOn} {platformLabel}
-        <span class="sr-only">({strings.externalLink})</span>
-        <Icon name="external" size={13} />
-      </a>
-      {
-        article.englishUrl && (
-          <a href={article.englishUrl} target="_blank" rel="noopener noreferrer">
-            {strings.englishVersion}
-            <span class="sr-only">({strings.externalLink})</span>
-            <Icon name="arrow-up-right" size={13} />
-          </a>
-        )
-      }
-      {
-        !article.englishUrl && article.language === 'fr' && (
-          <span class="article-card__translation-note">
-            {lang === 'en' ? 'French only' : 'Français uniquement'}
-          </span>
-        )
-      }
+  <div class="article-card__content">
+    <div class="article-card__meta">
+      <span class="article-card__platform">{article.platform}</span>
+      <span aria-hidden="true">·</span>
+      <time datetime={article.publishedAt}>{date}</time>
+      <span class="badge badge--lang" lang={article.language}>{languageLabel}</span>
     </div>
-  </div>
 
-  <ul class="article-card__tags" aria-label={lang === 'en' ? 'Tags' : 'Étiquettes'}>
-    {article.tags.slice(0, 4).map((tag) => <li>{tag}</li>)}
-  </ul>
+    <h3 class="article-card__title">
+      <a href={article.url} target="_blank" rel="noopener noreferrer">{article.title}</a>
+    </h3>
+
+    <p class="article-card__summary">{summary}</p>
+
+    <div class="article-card__footer">
+      <ul class="tag-list" aria-label={lang === 'en' ? 'Categories' : 'Catégories'}>
+        {categories.map((label) => <li class="tag">{label}</li>)}
+      </ul>
+
+      <div class="article-card__links">
+        <a href={article.url} target="_blank" rel="noopener noreferrer">
+          {strings.readOn} {platformLabel}
+          <span class="sr-only">({strings.externalLink})</span>
+          <Icon name="external" size={13} />
+        </a>
+        {
+          article.englishUrl && (
+            <a href={article.englishUrl} target="_blank" rel="noopener noreferrer">
+              {strings.englishVersion}
+              <span class="sr-only">({strings.externalLink})</span>
+              <Icon name="arrow-up-right" size={13} />
+            </a>
+          )
+        }
+        {
+          !article.englishUrl && article.language === 'fr' && (
+            <span class="article-card__translation-note">
+              {lang === 'en' ? 'French only' : 'Français uniquement'}
+            </span>
+          )
+        }
+      </div>
+    </div>
+
+    <ul class="article-card__tags" aria-label={lang === 'en' ? 'Tags' : 'Étiquettes'}>
+      {article.tags.slice(0, 4).map((tag) => <li>{tag}</li>)}
+    </ul>
+  </div>
 </article>

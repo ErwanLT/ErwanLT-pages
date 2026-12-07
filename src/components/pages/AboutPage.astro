@@ -4,7 +4,6 @@ import { route } from '../../data/i18n';
 import { profiles } from '../../data/profiles';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
-import PageHeader from '../PageHeader.astro';
 import SectionHeading from '../SectionHeading.astro';
 
 interface Props {
@@ -175,7 +174,24 @@ const copy = {
 const t = copy[lang];
 ---
 
-<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+<header class="page-header wrap">
+  <div class="about-header">
+    <img
+      class="about-header__avatar"
+      src={withBase('/avatar.jpeg')}
+      alt={lang === 'en' ? 'Portrait of Erwan Le Tutour' : 'Portrait d’Erwan Le Tutour'}
+      width="320"
+      height="320"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="about-header__content">
+      <p class="eyebrow">{t.eyebrow}</p>
+      <h1>{t.title}</h1>
+      <p class="page-header__lede">{t.lede}</p>
+    </div>
+  </div>
+</header>
 
 <section class="wrap about-layout">
   <div class="prose">

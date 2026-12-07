@@ -239,9 +239,15 @@ const t = copy[lang];
       const category = article.categories
         .map((id) => categoryLabel(id)?.label[lang])
         .filter(Boolean)[0];
+      const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Image de couverture de « ${article.title} »`;
       return (
-        <a class="writing-row" href={article.url} target="_blank" rel="noopener noreferrer">
+        <a class:list={['writing-row', { 'writing-row--has-cover': Boolean(article.coverImage) }]} href={article.url} target="_blank" rel="noopener noreferrer">
           <span class="writing-row__index">{String(index + 1).padStart(2, '0')}</span>
+          {article.coverImage && (
+            <span class="writing-row__cover" aria-hidden="true">
+              <img src={article.coverImage} alt="" loading="lazy" decoding="async" />
+            </span>
+          )}
           <span class="writing-row__body">
             <span class="writing-row__meta">
               {category} <span aria-hidden="true">·</span> {article.platform} <span aria-hidden="true">·</span> {formatDate(article.publishedAt, lang)}
