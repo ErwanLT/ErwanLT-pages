@@ -1,5 +1,5 @@
 ---
-import { withBase } from '../../consts';
+import { withBase, withRef } from '../../consts';
 import { route, ui } from '../../data/i18n';
 import { talks } from '../../data/talks';
 import type { Lang } from '../../data/types';
@@ -140,7 +140,7 @@ const statusLabel = (status: string) =>
               <p class="mono-label">{t.linksLabel}</p>
               <div class="talk-card__links">
                 {talk.links.map((link) => (
-                  <a class="talk-link" href={link.url} target="_blank" rel="noopener noreferrer">
+                  <a class="talk-link" href={withRef(link.url)} target="_blank" rel="noopener">
                     {link.label[lang]} <Icon name="arrow-up-right" size={13} />
                   </a>
                 ))}
@@ -155,7 +155,7 @@ const statusLabel = (status: string) =>
                 {talk.references.map((ref) => (
                   <li>
                     {ref.url ? (
-                      <a href={ref.url} target="_blank" rel="noopener noreferrer">
+                      <a href={withRef(ref.url)} target="_blank" rel="noopener">
                         {ref.label} <Icon name="arrow-up-right" size={12} />
                       </a>
                     ) : (

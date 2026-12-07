@@ -36,3 +36,23 @@ export function absoluteUrl(path: string): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
   return `${SITE.url}${BASE_PATH}${clean}`;
 }
+
+/** Hosts of the author's own publications, whose analytics read `?ref=`. */
+const REF_HOSTS = [/(^|\.)sfeir\.dev$/, /(^|\.)medium\.com$/];
+
+/**
+ * Tag an outbound link to sfeir.dev or Medium with `?ref=<this site>`, so the
+ * platforms' analytics can attribute the visit even when the browser strips the
+ * Referer header. Other URLs are returned unchanged.
+ */
+export function withRef(url: string): string {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return url;
+  }
+  if (!REF_HOSTS.some((host) => host.test(parsed.hostname)) || parsed.searchParams.has('ref')) return url;
+  parsed.searchParams.set('ref', new URL(SITE.url).hostname);
+  return parsed.toString();
+}

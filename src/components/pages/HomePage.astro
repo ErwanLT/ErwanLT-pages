@@ -1,5 +1,5 @@
 ---
-import { withBase } from '../../consts';
+import { withBase, withRef } from '../../consts';
 import { featuredArticleIds, articleById, categoryLabel } from '../../data/articles';
 import { formatDate, projectPath, route, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
@@ -202,11 +202,11 @@ const t = copy[lang];
         ))}
       </ul>
       <div class="link-row">
-        <a href={featuredProject.repository} target="_blank" rel="noopener noreferrer">
+        <a href={featuredProject.repository} target="_blank" rel="noopener">
           {strings.repository} <Icon name="arrow-up-right" size={14} />
         </a>
         {featuredProject.documentation && (
-          <a href={featuredProject.documentation} target="_blank" rel="noopener noreferrer">
+          <a href={featuredProject.documentation} target="_blank" rel="noopener">
             {strings.documentation} <Icon name="arrow-up-right" size={14} />
           </a>
         )}
@@ -271,7 +271,7 @@ const t = copy[lang];
         .filter(Boolean)[0];
       const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Image de couverture de « ${article.title} »`;
       return (
-        <a class:list={['writing-row', { 'writing-row--has-cover': Boolean(article.coverImage) }]} href={article.url} target="_blank" rel="noopener noreferrer">
+        <a class:list={['writing-row', { 'writing-row--has-cover': Boolean(article.coverImage) }]} href={withRef(article.url)} target="_blank" rel="noopener">
           <span class="writing-row__index">{String(index + 1).padStart(2, '0')}</span>
           {article.coverImage && (
             <span class="writing-row__cover" aria-hidden="true">
@@ -343,8 +343,8 @@ const t = copy[lang];
         {t.contactCta} <Icon name="arrow-right" size={16} />
       </a>
       <div class="contact-band__links">
-        <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener noreferrer">{t.linkedin} <Icon name="arrow-up-right" size={13} /></a>
-        <a href="https://github.com/ErwanLT" target="_blank" rel="noopener noreferrer">{t.github} <Icon name="arrow-up-right" size={13} /></a>
+        <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">{t.linkedin} <Icon name="arrow-up-right" size={13} /></a>
+        <a href="https://github.com/ErwanLT" target="_blank" rel="noopener">{t.github} <Icon name="arrow-up-right" size={13} /></a>
       </div>
     </div>
   </div>

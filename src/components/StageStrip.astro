@@ -1,4 +1,5 @@
 ---
+import { withRef } from '../consts';
 import type { Lang } from '../data/types';
 import { stageAppearances } from '../data/talks';
 import Icon from './Icon.astro';
@@ -23,9 +24,9 @@ const videoLabel = lang === 'en' ? 'watch the recording' : 'voir la vidéo';
           <li>
             {appearance.url ? (
               <a
-                href={appearance.url}
+                href={withRef(appearance.url)}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 title={`${appearance.talk.title[lang]} — ${videoLabel}`}
               >
                 {appearance.event} <Icon name="arrow-up-right" size={12} />

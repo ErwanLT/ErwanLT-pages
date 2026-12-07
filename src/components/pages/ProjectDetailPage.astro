@@ -1,5 +1,5 @@
 ---
-import { absoluteUrl, withBase } from '../../consts';
+import { absoluteUrl, withBase, withRef } from '../../consts';
 import { articleById, categoryLabel } from '../../data/articles';
 import { formatDate, route, ui } from '../../data/i18n';
 import type { Lang, Project } from '../../data/types';
@@ -71,7 +71,7 @@ const jsonLd = {
       <div class="side-card__actions">
         {
           project.links.map((link) => (
-            <a href={link.url} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener noreferrer' : undefined}>
+            <a href={withRef(link.url)} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}>
               {link.label[lang]}
               <Icon name={link.external ? 'arrow-up-right' : 'arrow-right'} size={13} />
             </a>
@@ -109,7 +109,7 @@ const jsonLd = {
         {lang === 'en'
           ? 'The earlier version of this project lives in a separate repository: '
           : 'La version précédente de ce projet vit dans un dépôt séparé : '}
-        <a href={project.legacyRepository} target="_blank" rel="noopener noreferrer">
+        <a href={project.legacyRepository} target="_blank" rel="noopener">
           ErwanLT/quarkus-demo <Icon name="arrow-up-right" size={12} />
         </a>
       </p>
@@ -123,7 +123,7 @@ const jsonLd = {
         <ul class="related-list">
           {related.map((article) => (
             <li>
-              <a href={article.url} target="_blank" rel="noopener noreferrer">
+              <a href={withRef(article.url)} target="_blank" rel="noopener">
                 <span class="related-list__meta">
                   {article.categories.map((id) => categoryLabel(id)?.label[lang]).filter(Boolean)[0]}
                   <span aria-hidden="true">·</span>

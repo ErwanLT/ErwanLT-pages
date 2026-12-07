@@ -1,5 +1,5 @@
 ---
-import { withBase } from '../../consts';
+import { withBase, withRef } from '../../consts';
 import { route } from '../../data/i18n';
 import { profiles } from '../../data/profiles';
 import type { Lang } from '../../data/types';
@@ -66,7 +66,7 @@ const github = profiles.find((profile) => profile.icon === 'github')!;
 
 <section class="wrap contact-layout">
   <div class="contact-primary">
-    <a class="contact-card contact-card--primary" href={linkedin.url} target="_blank" rel="noopener noreferrer">
+    <a class="contact-card contact-card--primary" href={linkedin.url} target="_blank" rel="noopener">
       <span class="contact-card__icon"><Icon name="linkedin" size={22} /></span>
       <span class="contact-card__body">
         <strong>{lang === 'en' ? 'Message me on LinkedIn' : 'Écrivez-moi sur LinkedIn'}</strong>
@@ -75,7 +75,7 @@ const github = profiles.find((profile) => profile.icon === 'github')!;
       <Icon name="arrow-up-right" size={18} />
     </a>
 
-    <a class="contact-card" href={github.url} target="_blank" rel="noopener noreferrer">
+    <a class="contact-card" href={github.url} target="_blank" rel="noopener">
       <span class="contact-card__icon"><Icon name="github" size={22} /></span>
       <span class="contact-card__body">
         <strong>{lang === 'en' ? 'Open an issue on GitHub' : 'Ouvrir un ticket sur GitHub'}</strong>
@@ -106,7 +106,7 @@ const github = profiles.find((profile) => profile.icon === 'github')!;
   <div class="profile-grid">
     {
       profiles.map((profile) => (
-        <a class="profile-card" href={profile.url} target="_blank" rel="noopener noreferrer">
+        <a class="profile-card" href={withRef(profile.url)} target="_blank" rel="noopener">
           <span class="profile-card__icon"><Icon name={profile.icon} size={20} /></span>
           <span class="profile-card__body">
             <strong>{profile.name}</strong>
