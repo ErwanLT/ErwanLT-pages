@@ -97,6 +97,31 @@ export const projects: Project[] = [
           ],
         },
       },
+      {
+        title: { en: 'Evolution & milestones', fr: 'Évolution & jalons' },
+        paragraphs: {
+          en: [
+            'Goblin grew in public, one capability boundary at a time — from raw fault injection to agent-readable resilience verification, then to broader Quarkus coverage and a stable public API.',
+          ],
+          fr: [
+            'Goblin a grandi en public, une frontière de capacité à la fois — de l’injection brute de pannes à la vérification de résilience lisible par un agent, puis à une couverture Quarkus plus large et une API publique stabilisée.',
+          ],
+        },
+        bullets: {
+          en: [
+            '0.1 – 0.3 · Building the chaos engine — fault injection, targeting, chaos layers and observability.',
+            '0.4.0 · From chaos injection to resilience verification — Dev MCP, saved scenarios, a resilience inventory and a playbook for AI agents.',
+            '0.5.0 · Expanding Quarkus coverage — support for Reactive Routes.',
+            '1.0.x · Stability and maturity — stable public API, production guardrails and consolidation. Current version: 1.0.2.',
+          ],
+          fr: [
+            '0.1 – 0.3 · Construction du moteur de chaos — injection de pannes, ciblage, couches de chaos et observabilité.',
+            '0.4.0 · De l’injection de chaos à la vérification de résilience — Dev MCP, scénarios sauvegardés, inventaire de résilience et playbook pour agents IA.',
+            '0.5.0 · Élargissement de la couverture Quarkus — prise en charge des Reactive Routes.',
+            '1.0.x · Stabilité et maturité — API publique stabilisée, garde-fous de production et consolidation. Version actuelle : 1.0.2.',
+          ],
+        },
+      },
     ],
     links: [
       {
@@ -112,6 +137,11 @@ export const projects: Project[] = [
       {
         label: { en: 'Demo application', fr: 'Application de démonstration' },
         url: 'https://github.com/ErwanLT/quarkus-goblin-demo',
+        external: true,
+      },
+      {
+        label: { en: 'Full roadmap', fr: 'Roadmap complète' },
+        url: 'https://github.com/quarkiverse/quarkus-goblin/blob/main/ROADMAP.md',
         external: true,
       },
     ],

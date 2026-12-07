@@ -24,8 +24,8 @@ export const nowEntries: NowEntry[] = [
   {
     id: 'goblin',
     short: {
-      en: 'Quarkus Goblin 1.0 and its Dev MCP playbook',
-      fr: 'Quarkus Goblin 1.0 et son playbook Dev MCP',
+      en: 'Quarkus Goblin 1.0.2 and its Dev MCP playbook',
+      fr: 'Quarkus Goblin 1.0.2 et son playbook Dev MCP',
     },
     title: { en: 'Keeping Quarkus Goblin moving', fr: 'Faire vivre Quarkus Goblin' },
     body: {
