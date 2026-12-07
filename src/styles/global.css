@@ -1329,6 +1329,10 @@ main {
 
 .about-header__avatar {
   display: block;
+  /* The width/height attributes reserve space; keep the image square at any width. */
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
   border: 1px solid var(--line);
   background: var(--bg-soft);
   border-radius: 25px;
