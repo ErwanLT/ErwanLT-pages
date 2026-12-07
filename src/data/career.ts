@@ -198,13 +198,23 @@ export const education: CareerMilestone[] = [
   },
 ];
 
-/** Anthropic Academy courses listed on the profile (no dates given). */
-export const certifications: string[] = [
-  'AI Fluency: Framework & Foundations',
-  'AI Fluency for Builders',
-  'Building with the Claude API',
-  'Introduction to Model Context Protocol',
-  'Model Context Protocol: Advanced Topics',
+/** Certifications grouped by issuing body, as listed on the profile (no dates given). */
+export interface CertificationGroup {
+  issuer: string;
+  items: string[];
+}
+
+export const certifications: CertificationGroup[] = [
+  {
+    issuer: 'Anthropic Academy',
+    items: [
+      'AI Fluency: Framework & Foundations',
+      'AI Fluency for Builders',
+      'Building with the Claude API',
+      'Introduction to Model Context Protocol',
+      'Model Context Protocol: Advanced Topics',
+    ],
+  },
 ];
 
 /** First year of professional experience, for "since …" copy. */

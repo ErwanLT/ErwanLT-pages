@@ -23,6 +23,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@types/pdfkit": "^0.17.7",
+    "pdfkit": "^0.21.0",
     "satori": "^0.64.3",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3"

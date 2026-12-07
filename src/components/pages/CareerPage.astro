@@ -2,6 +2,7 @@
 import { withBase } from '../../consts';
 import { CAREER_START_YEAR, certifications, durationLabel, education, formatPeriod, roles } from '../../data/career';
 import { route } from '../../data/i18n';
+import { cvPath } from '../../data/cv';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import PageHeader from '../PageHeader.astro';
@@ -32,11 +33,13 @@ const copy = {
     educationTitle: 'Where it started.',
     certEyebrow: 'Certifications',
     certTitle: 'Recent courses.',
-    certNote: 'Anthropic Academy courses on AI fluency, the Claude API and the Model Context Protocol.',
+    certNote: 'Courses on AI fluency, the Claude API and the Model Context Protocol.',
     ctaTitle: 'Hiring, or staffing a project?',
     ctaBody: 'LinkedIn has the same history with recommendations. For anything else, the contact page lists the fastest ways to reach me.',
     cta: 'Get in touch',
     linkedin: 'View on LinkedIn',
+    cv: 'Download the CV (PDF)',
+    cvOther: 'Version française',
   },
   fr: {
     eyebrow: 'Parcours',
@@ -55,11 +58,13 @@ const copy = {
     educationTitle: 'Là où tout a commencé.',
     certEyebrow: 'Certifications',
     certTitle: 'Formations récentes.',
-    certNote: 'Cours de l’Anthropic Academy sur la maîtrise de l’IA, l’API Claude et le Model Context Protocol.',
+    certNote: 'Formations sur la maîtrise de l’IA, l’API Claude et le Model Context Protocol.',
     ctaTitle: 'Un recrutement ou un projet à staffer ?',
     ctaBody: 'LinkedIn reprend le même parcours, avec les recommandations. Pour le reste, la page contact indique les moyens les plus rapides de me joindre.',
     cta: 'Me contacter',
     linkedin: 'Voir sur LinkedIn',
+    cv: 'Télécharger le CV (PDF)',
+    cvOther: 'English version',
   },
 };
 
@@ -68,7 +73,16 @@ const employers = [...new Set(roles.map((role) => role.employer))];
 const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
 ---
 
-<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang}>
+  <div class="hero__actions">
+    <a class="button button--primary" href={withBase(cvPath(lang))} download>
+      <Icon name="arrow-down" size={16} /> {t.cv}
+    </a>
+    <a class="button button--ghost" href={withBase(cvPath(lang === 'en' ? 'fr' : 'en'))} download hreflang={lang === 'en' ? 'fr' : 'en'}>
+      {t.cvOther}
+    </a>
+  </div>
+</PageHeader>
 
 <section class="wrap career-layout">
   <ol class="career-timeline" aria-label={t.timelineLabel}>
@@ -122,6 +136,9 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
       <div><dt>{t.stack}</dt><dd>{t.stackValue}</dd></div>
     </dl>
     <div class="side-card__actions">
+      <a href={withBase(cvPath(lang))} download>
+        {t.cv} <Icon name="arrow-down" size={14} />
+      </a>
       <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">
         {t.linkedin} <Icon name="arrow-up-right" size={14} />
       </a>
@@ -145,9 +162,14 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
   <article class="panel">
     <SectionHeading eyebrow={t.certEyebrow} title={t.certTitle} lang={lang} />
     <p class="career-note">{t.certNote}</p>
-    <ul class="plain-list">
-      {certifications.map((item) => <li>{item}</li>)}
-    </ul>
+    {certifications.map((group) => (
+      <div class="career-certs">
+        <p class="career-certs__issuer">{group.issuer}</p>
+        <ul class="career-certs__list">
+          {group.items.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    ))}
   </article>
 </section>
 

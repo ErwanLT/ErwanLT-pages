@@ -8,7 +8,7 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 
 - **Home** — introduction, featured project, selected writing, speaking topics and contact.
 - **About** — role, focus, working principles, expertise and links.
-- **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and certifications, from `src/data/career.ts`.
+- **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and certifications, from `src/data/career.ts`, plus a downloadable CV in French and English (`/cv/erwan-le-tutour-cv-fr.pdf`, `/cv/erwan-le-tutour-cv-en.pdf`) drawn with pdfkit at build time from the same data (`src/data/cv.ts`), so updating `career.ts` updates both.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
 - **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, client-side filters by category and platform, and an RSS feed per language.
 - **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits.
