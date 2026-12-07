@@ -3,6 +3,7 @@ import type { Lang, Localized } from './types';
 export const routes = {
   home: { en: '/en/', fr: '/fr/' },
   about: { en: '/en/about/', fr: '/fr/a-propos/' },
+  career: { en: '/en/career/', fr: '/fr/parcours/' },
   projects: { en: '/en/projects/', fr: '/fr/projets/' },
   writing: { en: '/en/writing/', fr: '/fr/articles/' },
   speaking: { en: '/en/speaking/', fr: '/fr/conferences/' },
@@ -31,6 +32,7 @@ export const navItems = (lang: Lang) =>
   [
     { key: 'home' as const, label: lang === 'en' ? 'Home' : 'Accueil', href: route('home', lang) },
     { key: 'about' as const, label: lang === 'en' ? 'About' : 'À propos', href: route('about', lang) },
+    { key: 'career' as const, label: lang === 'en' ? 'Career' : 'Parcours', href: route('career', lang) },
     {
       key: 'projects' as const,
       label: lang === 'en' ? 'Projects' : 'Projets',

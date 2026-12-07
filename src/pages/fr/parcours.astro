@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CareerPage from '../../components/pages/CareerPage.astro';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+
+const lang: Lang = 'fr';
+const path = route('career', lang);
+const title = 'Parcours — Erwan Le Tutour';
+const description =
+  'Parcours d’Erwan Le Tutour, ingénieur backend Java depuis 2013 : Infotel puis SFEIR, pour PSA, ADP, Thales, Enedis et le Groupe Agrica. Formation et certifications.';
+---
+
+<BaseLayout lang={lang} title={title} description={description} path={path} alternatePath={route('career', 'en')} ogType="profile">
+  <CareerPage lang={lang} />
+</BaseLayout>

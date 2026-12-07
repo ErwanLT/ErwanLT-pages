@@ -1,0 +1,167 @@
+---
+import { withBase } from '../../consts';
+import { CAREER_START_YEAR, certifications, durationLabel, education, formatPeriod, roles } from '../../data/career';
+import { route } from '../../data/i18n';
+import type { Lang } from '../../data/types';
+import Icon from '../Icon.astro';
+import PageHeader from '../PageHeader.astro';
+import SectionHeading from '../SectionHeading.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const years = new Date().getUTCFullYear() - CAREER_START_YEAR;
+
+const copy = {
+  en: {
+    eyebrow: 'Career',
+    title: `Shipping Java to production since ${CAREER_START_YEAR}.`,
+    lede: `${years} years of backend work for clients in automotive, energy, transport, payroll and social protection, first at Infotel, then at SFEIR. The detail below is what I did, with whom, and with what.`,
+    glance: 'At a glance',
+    now: 'Now',
+    nowValue: 'Java backend developer at SFEIR, for Groupe Agrica',
+    employers: 'Employers',
+    clients: 'Clients',
+    stack: 'Core stack',
+    stackValue: 'Java, Spring Boot, Quarkus, SQL, testing',
+    timelineLabel: 'Professional experience',
+    team: 'Team',
+    educationEyebrow: 'Education',
+    educationTitle: 'Where it started.',
+    certEyebrow: 'Certifications',
+    certTitle: 'Recent courses.',
+    certNote: 'Anthropic Academy courses on AI fluency, the Claude API and the Model Context Protocol.',
+    ctaTitle: 'Hiring, or staffing a project?',
+    ctaBody: 'LinkedIn has the same history with recommendations. For anything else, the contact page lists the fastest ways to reach me.',
+    cta: 'Get in touch',
+    linkedin: 'View on LinkedIn',
+  },
+  fr: {
+    eyebrow: 'Parcours',
+    title: `Du Java en production depuis ${CAREER_START_YEAR}.`,
+    lede: `${years} ans de développement backend pour l’automobile, l’énergie, le transport, la paie et la protection sociale, d’abord chez Infotel puis chez SFEIR. Le détail ci-dessous : ce que j’ai fait, pour qui, et avec quoi.`,
+    glance: 'En bref',
+    now: 'Aujourd’hui',
+    nowValue: 'Développeur backend Java chez SFEIR, pour le Groupe Agrica',
+    employers: 'Employeurs',
+    clients: 'Clients',
+    stack: 'Stack principale',
+    stackValue: 'Java, Spring Boot, Quarkus, SQL, tests',
+    timelineLabel: 'Expérience professionnelle',
+    team: 'Équipe',
+    educationEyebrow: 'Formation',
+    educationTitle: 'Là où tout a commencé.',
+    certEyebrow: 'Certifications',
+    certTitle: 'Formations récentes.',
+    certNote: 'Cours de l’Anthropic Academy sur la maîtrise de l’IA, l’API Claude et le Model Context Protocol.',
+    ctaTitle: 'Un recrutement ou un projet à staffer ?',
+    ctaBody: 'LinkedIn reprend le même parcours, avec les recommandations. Pour le reste, la page contact indique les moyens les plus rapides de me joindre.',
+    cta: 'Me contacter',
+    linkedin: 'Voir sur LinkedIn',
+  },
+};
+
+const t = copy[lang];
+const employers = [...new Set(roles.map((role) => role.employer))];
+const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
+---
+
+<PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+
+<section class="wrap career-layout">
+  <ol class="career-timeline" aria-label={t.timelineLabel}>
+    {
+      roles.map((role) => (
+        <li class:list={['career-role', { 'career-role--current': role.end === null }]}>
+          <p class="career-role__period">
+            <time datetime={role.start}>{formatPeriod(role.start, role.end, lang)}</time>
+            <span aria-hidden="true">·</span>
+            <span>{durationLabel(role.start, role.end, lang)}</span>
+          </p>
+          <h2 class="career-role__title">{role.title[lang]}</h2>
+          <p class="career-role__org">
+            <strong>{role.employer}</strong>
+            {role.client && (
+              <>
+                <span aria-hidden="true">→</span>
+                <span>{role.client}</span>
+              </>
+            )}
+          </p>
+          <p class="career-role__context">{role.context[lang]}</p>
+          <ul class="career-role__highlights">
+            {role.highlights[lang].map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+          {role.team && (
+            <p class="career-role__team">
+              <span class="mono-label">{t.team}</span> {role.team[lang]}
+            </p>
+          )}
+          {role.stack && (
+            <ul class="tag-list">
+              {role.stack.map((item) => (
+                <li class="tag">{item}</li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+
+  <aside class="side-card career-aside" aria-label={t.glance}>
+    <p class="mono-label">{t.glance}</p>
+    <dl>
+      <div><dt>{t.now}</dt><dd>{t.nowValue}</dd></div>
+      <div><dt>{t.employers}</dt><dd>{employers.join(' · ')}</dd></div>
+      <div><dt>{t.clients}</dt><dd>{clients.join(' · ')}</dd></div>
+      <div><dt>{t.stack}</dt><dd>{t.stackValue}</dd></div>
+    </dl>
+    <div class="side-card__actions">
+      <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">
+        {t.linkedin} <Icon name="arrow-up-right" size={14} />
+      </a>
+    </div>
+  </aside>
+</section>
+
+<section class="section wrap two-columns">
+  <article class="panel">
+    <SectionHeading eyebrow={t.educationEyebrow} title={t.educationTitle} lang={lang} />
+    <ul class="career-milestones">
+      {education.map((item) => (
+        <li>
+          <span class="mono-label">{item.year}</span>
+          <span>{item.label[lang]}</span>
+        </li>
+      ))}
+    </ul>
+  </article>
+
+  <article class="panel">
+    <SectionHeading eyebrow={t.certEyebrow} title={t.certTitle} lang={lang} />
+    <p class="career-note">{t.certNote}</p>
+    <ul class="plain-list">
+      {certifications.map((item) => <li>{item}</li>)}
+    </ul>
+  </article>
+</section>
+
+<section class="wrap contact-band contact-band--light">
+  <div class="contact-band__inner">
+    <div>
+      <p class="mono-label">{t.eyebrow}</p>
+      <h2>{t.ctaTitle}</h2>
+      <p>{t.ctaBody}</p>
+    </div>
+    <div class="contact-band__actions">
+      <a class="button button--primary" href={withBase(route('contact', lang))}>
+        {t.cta} <Icon name="arrow-right" size={16} />
+      </a>
+    </div>
+  </div>
+</section>

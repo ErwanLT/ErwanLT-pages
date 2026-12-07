@@ -8,6 +8,7 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 
 - **Home** — introduction, featured project, selected writing, speaking topics and contact.
 - **About** — role, focus, working principles, expertise and links.
+- **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and certifications, from `src/data/career.ts`.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
 - **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, client-side filters by category and platform, and an RSS feed per language.
 - **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits.
@@ -58,6 +59,7 @@ docs/               # legacy Jekyll site, kept untouched
 | --------- | -------------------- | --------------------- |
 | Home      | `/en/`               | `/fr/`                |
 | About     | `/en/about/`         | `/fr/a-propos/`       |
+| Career    | `/en/career/`        | `/fr/parcours/`       |
 | Projects  | `/en/projects/`      | `/fr/projets/`        |
 | Project   | `/en/projects/:slug/`| `/fr/projets/:slug/`  |
 | Writing   | `/en/writing/`       | `/fr/articles/`       |
