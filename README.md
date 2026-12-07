@@ -113,4 +113,4 @@ The project site is served from `/ErwanLT-pages`, configured in `astro.config.mj
 
 ## Legacy content
 
-`docs/` contains the previous Jekyll site and articles. It is intentionally preserved; `Gemfile` and `Dockerfile` only exist to preview it locally. Do not delete it without checking whether any legacy URLs still need redirects.
+`docs/` contains the previous Jekyll site and articles. It is intentionally preserved; `Gemfile` and `Dockerfile` only exist to preview it locally. Its URLs (the `permalink` of each page) still resolve: `src/data/legacy-redirects.json`, loaded by `astro.config.mjs`, maps each of the 174 former URLs to the article on sfeir.dev (with `?ref=erwanlt.github.io`), or to the French writing catalogue for tag pages and articles with no published equivalent. GitHub Pages cannot send HTTP 301s, so Astro emits small `noindex` pages with a meta refresh and a canonical link; they are left out of the sitemap.
