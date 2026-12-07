@@ -2653,3 +2653,21 @@ main {
   font-weight: 600;
   color: var(--accent);
 }
+
+/* RSS link on the writing page --------------------------------------------- */
+
+.feed-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.feed-link:hover {
+  text-decoration: underline;
+}

@@ -9,17 +9,19 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 - **Home** — introduction, featured project, selected writing, speaking topics and contact.
 - **About** — role, focus, working principles, expertise and links.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
-- **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, and client-side filters by category and platform.
-- **Speaking** — proposed talk topics only. No invented events, dates or recordings.
+- **Writing** — a curated catalogue of published articles with canonical links, platform and language labels, bilingual summaries, client-side filters by category and platform, and an RSS feed per language.
+- **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits.
 - **Contact** — LinkedIn and GitHub, without a form, newsletter, analytics or tracking.
 
-The site is fully static. There is no backend, database, comment system, newsletter or third-party analytics.
+The site is fully static. There is no backend, database, comment system, newsletter or third-party analytics, and no third-party request at runtime: fonts are self-hosted.
 
 ## Stack
 
 - Astro 7 (static output)
 - TypeScript (strict)
-- `@astrojs/sitemap`
+- `@astrojs/sitemap` and `@astrojs/rss`
+- Self-hosted fonts via Fontsource (Space Grotesk, Source Serif 4)
+- Social cards rendered at build time with `satori` + `sharp`
 - Plain CSS with a light/dark theme and system/`localStorage` preference
 - GitHub Actions + GitHub Pages
 
@@ -79,7 +81,7 @@ When adding a page, add both an English and a French route under `src/pages/`, p
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds the site on every push to `main`, runs `npm run check`, uploads `dist/` and deploys it with GitHub Pages.
+`.github/workflows/deploy.yml` builds the site on every push to `main`, runs `npm run check`, uploads `dist/` and deploys it with GitHub Pages. The build reads the latest Quarkus Goblin release from the GitHub API (`src/data/github.ts`), authenticated with the workflow's `GITHUB_TOKEN`; if the API is unreachable the facts are simply omitted.
 
 For the workflow to publish, the repository must use **GitHub Actions** as its Pages source:
 
@@ -104,9 +106,11 @@ The project site is served from `/ErwanLT-pages`, configured in `astro.config.mj
 - Unique titles, descriptions and canonical URLs.
 - `hreflang` alternates and `x-default`, Open Graph and Twitter metadata.
 - Generated sitemap and `robots.txt`.
+- RSS feeds at `/en/rss.xml` and `/fr/rss.xml`, advertised in every page head.
+- A generated Open Graph image for each section and project page (`src/data/og.ts`, `src/pages/og/`); home pages use the hand-made `public/og-image.png`.
 - Structured data: `Person` and `WebSite` on the home page, `SoftwareSourceCode` on project pages.
 - `prefers-reduced-motion` respected; print styles included.
 
 ## Legacy content
 
-`docs/` contains the previous Jekyll site and articles. It is intentionally preserved. Do not delete it without checking whether any legacy URLs still need redirects.
+`docs/` contains the previous Jekyll site and articles. It is intentionally preserved; `Gemfile` and `Dockerfile` only exist to preview it locally. Do not delete it without checking whether any legacy URLs still need redirects.

@@ -1,6 +1,8 @@
 ---
 import { articles, categories } from '../../data/articles';
 import { ui } from '../../data/i18n';
+import { feedPath } from '../../data/feed';
+import { withBase } from '../../consts';
 import type { Lang } from '../../data/types';
 import ArticleCard from '../ArticleCard.astro';
 import PageHeader from '../PageHeader.astro';
@@ -26,6 +28,7 @@ const copy = {
     platformLabel: strings.filterByPlatform,
     resultLabel: 'results',
     reset: 'Reset',
+    feed: 'Follow via RSS',
   },
   fr: {
     eyebrow: 'Articles',
@@ -39,6 +42,7 @@ const copy = {
     platformLabel: strings.filterByPlatform,
     resultLabel: 'résultats',
     reset: 'Réinitialiser',
+    feed: 'Suivre par RSS',
   },
 };
 
@@ -55,6 +59,10 @@ const platforms = [
   <aside class="writing-note">
     <p class="mono-label">{t.about}</p>
     <p>{t.aboutBody}</p>
+    <a class="feed-link" href={withBase(feedPath(lang))}>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" /></svg>
+      {t.feed}
+    </a>
   </aside>
 
   <div class="writing-catalogue">
