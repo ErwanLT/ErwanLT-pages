@@ -35,6 +35,25 @@ export interface ProjectLink {
   external?: boolean;
 }
 
+/** A presentation video, embedded on the project page (YouTube). */
+export interface ProjectVideo {
+  lang: Lang;
+  youtubeId: string;
+  title: string;
+}
+
+/** Third-party coverage of a project: “they talk about it”. */
+export interface ProjectMention {
+  title: string;
+  url: string;
+  author: string;
+  authorRole: Localized;
+  publication: string;
+  publishedAt: string;
+  language: Lang;
+  summary: Localized;
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -46,7 +65,11 @@ export interface Project {
   description: Localized;
   repository: string;
   documentation?: string;
+  /** Where a newcomer starts: drives the “Try it” buttons. */
+  quickStart?: string;
   legacyRepository?: string;
+  videos?: ProjectVideo[];
+  mentions?: ProjectMention[];
   technologies: string[];
   sections: ProjectSection[];
   links: ProjectLink[];

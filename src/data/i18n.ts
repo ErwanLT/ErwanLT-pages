@@ -44,6 +44,7 @@ export const navItems = (lang: Lang) =>
       label: lang === 'en' ? 'Writing' : 'Articles',
       href: route('writing', lang),
     },
+    { key: 'now' as const, label: 'Now', href: route('now', lang) },
     {
       key: 'speaking' as const,
       label: lang === 'en' ? 'Speaking' : 'Conférences',

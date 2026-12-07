@@ -431,6 +431,7 @@ main {
 
 .site-nav a {
   display: inline-block;
+  white-space: nowrap;
   padding: 0.35rem 0;
   font-size: 0.88rem;
   font-weight: 500;
@@ -3046,4 +3047,201 @@ main {
 .filters__more[hidden],
 .article-card[hidden] {
   display: none;
+}
+
+/* Project page: demo videos and third-party coverage ------------------------ */
+
+.project-hero .hero__actions {
+  margin-top: 1.5rem;
+}
+
+.project-videos,
+.mentions-section {
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+
+.project-videos h2,
+.mentions-section h2 {
+  font-size: 1.55rem;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1.5rem;
+  max-width: 760px;
+  margin-top: 1.4rem;
+}
+
+.video {
+  margin: 0;
+}
+
+.video__facade,
+.video__frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+
+.video__facade {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.video__facade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.video__facade:hover img,
+.video__facade:focus-visible img {
+  transform: scale(1.03);
+}
+
+.video__play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  padding-left: 4px;
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 30%);
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s ease;
+}
+
+.video__facade:hover .video__play,
+.video__facade:focus-visible .video__play {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video figcaption {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 0.7rem;
+}
+
+.video figcaption a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.video figcaption a:hover {
+  color: var(--accent);
+}
+
+.mention-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mention {
+  max-width: 76ch;
+  padding: 1.4rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.mention h3 {
+  margin: 0.4rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.mention p {
+  color: var(--ink-soft);
+}
+
+.mention__meta {
+  margin: 0;
+}
+
+.mention__author {
+  font-size: 0.92rem;
+}
+
+.mention__author strong {
+  color: var(--ink);
+}
+
+/* Home: social proof under the featured project, and the /now card. --------- */
+
+.feature__mention {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.feature__mention a {
+  color: var(--accent);
+}
+
+.feature__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.6rem;
+}
+
+.now-card__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.now-card__title .mono-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.now-card__title time {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.now-card .button {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.2rem;
+}
+
+.split-section .button {
+  margin-right: 1rem;
+}
+
+.video-alt {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.video-alt a {
+  color: var(--accent);
 }

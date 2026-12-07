@@ -5,7 +5,7 @@ import { formatDate, projectPath, route, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
 import { repoStats, STAR_DISPLAY_THRESHOLD } from '../../data/github';
 import { talks } from '../../data/talks';
-import { nowEntries } from '../../data/now';
+import { nowEntries, nowUpdatedAt } from '../../data/now';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import ProjectCard from '../ProjectCard.astro';
@@ -25,15 +25,21 @@ const featuredArticles = featuredArticleIds
   .filter((article): article is NonNullable<typeof article> => Boolean(article))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const goblinStats = await repoStats(featuredProject.repository);
+const mention = featuredProject.mentions?.[0];
+const demoHref = withBase(`${projectPath(lang, featuredProject.slug)}#demo`);
 
 const copy = {
   en: {
     heroLede:
       'I build Java backends with Spring Boot and Quarkus, maintain Quarkus Goblin, and write about architecture, resilience, open source and the history of computing.',
-    explore: 'Explore the work',
-    read: 'Read the writing',
+    tryGoblin: 'Try Goblin',
+    watchDemo: 'Watch the demo',
+    proposeTalk: 'Invite me to speak',
     now: 'Now',
-    based: 'Based in France',
+    updated: 'Updated',
+    nowCta: 'See the /now page',
+    mentionBy: 'Featured by',
+    mentionOn: 'on',
     featuredEyebrow: '01 — Featured project',
     featuredTitle: 'Chaos, on purpose.',
     featuredBody:
@@ -74,10 +80,14 @@ const copy = {
   fr: {
     heroLede:
       'Je construis des backends Java avec Spring Boot et Quarkus, je maintiens Quarkus Goblin, et j’écris sur l’architecture, la résilience, l’open source et l’histoire de l’informatique.',
-    explore: 'Explorer les projets',
-    read: 'Lire les articles',
+    tryGoblin: 'Essayer Goblin',
+    watchDemo: 'Voir la démo',
+    proposeTalk: 'Me proposer un talk',
     now: 'En ce moment',
-    based: 'Basé en France',
+    updated: 'Mis à jour le',
+    nowCta: 'Voir la page /now',
+    mentionBy: 'Présenté par',
+    mentionOn: 'sur',
     featuredEyebrow: '01 — Projet à la une',
     featuredTitle: 'Le chaos, exprès.',
     featuredBody:
@@ -136,23 +146,28 @@ const t = copy[lang];
     <h1 class="hero__title">Erwan <em>Le Tutour</em></h1>
     <p class="hero__lede">{t.heroLede}</p>
     <div class="hero__actions">
-      <a class="button button--primary" href={withBase(route('projects', lang))}>
-        {t.explore} <Icon name="arrow-right" size={16} />
-      </a>
-      <a class="button button--ghost" href={withBase(route('writing', lang))}>{t.read}</a>
+      {featuredProject.quickStart && (
+        <a class="button button--primary" href={featuredProject.quickStart} target="_blank" rel="noopener">
+          {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
+        </a>
+      )}
+      <a class="button button--ghost" href={demoHref}><Icon name="play" size={14} /> {t.watchDemo}</a>
+      <a class="button button--ghost" href={withBase(route('speaking', lang))}>{t.proposeTalk}</a>
     </div>
   </div>
 
   <aside class="hero__aside" aria-label={t.now}>
     <div class="now-card">
-      <p class="mono-label">{t.now}</p>
-      <ul>
-        {nowEntries.slice(0, 3).map((entry) => <li>{entry.short[lang]}</li>)}
-      </ul>
-      <p class="now-card__meta">
-        <span>{t.based}</span>
-        <a href={withBase(route('now', lang))}>{lang === 'en' ? 'More on /now' : 'Tout voir sur /now'} <Icon name="arrow-right" size={12} /></a>
+      <p class="now-card__title">
+        <span class="mono-label"><span class="status-dot" aria-hidden="true"></span> {t.now}</span>
+        <time datetime={nowUpdatedAt}>{t.updated} {formatDate(nowUpdatedAt, lang)}</time>
       </p>
+      <ul>
+        {nowEntries.map((entry) => <li>{entry.short[lang]}</li>)}
+      </ul>
+      <a class="button button--ghost" href={withBase(route('now', lang))}>
+        {t.nowCta} <Icon name="arrow-right" size={14} />
+      </a>
     </div>
   </aside>
 </section>
@@ -186,12 +201,26 @@ const t = copy[lang];
           )}
         </ul>
       )}
+      {mention && (
+        <p class="feature__mention">
+          {t.mentionBy} <strong>{mention.author}</strong> ({mention.authorRole[lang]}) {t.mentionOn}{' '}
+          <a href={mention.url} target="_blank" rel="noopener">{mention.publication}</a>
+        </p>
+      )}
       <p class="feature__lede">{t.featuredBody}</p>
       <ul class="tick-list">
         {t.featuredBullets.map((bullet) => (
           <li><Icon name="check" size={15} /> <span>{bullet}</span></li>
         ))}
       </ul>
+      <div class="feature__actions">
+        {featuredProject.quickStart && (
+          <a class="button button--primary" href={featuredProject.quickStart} target="_blank" rel="noopener">
+            {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
+          </a>
+        )}
+        <a class="button button--ghost" href={demoHref}><Icon name="play" size={14} /> {t.watchDemo}</a>
+      </div>
       <div class="link-row">
         <a href={featuredProject.repository} target="_blank" rel="noopener">
           {strings.repository} <Icon name="arrow-up-right" size={14} />
@@ -289,6 +318,9 @@ const t = copy[lang];
     <h2 class="split-section__title">{t.speakingTitle}</h2>
     <p class="split-section__body">{t.speakingBody}</p>
     <StageStrip lang={lang} />
+    <a class="button button--primary" href={withBase(route('contact', lang))}>
+      {t.proposeTalk} <Icon name="arrow-right" size={16} />
+    </a>
     <a class="text-link" href={withBase(route('speaking', lang))}>
       {t.speakingCta} <Icon name="arrow-right" size={15} />
     </a>

@@ -16,17 +16,46 @@ const related = project.relatedArticles
   .map((id) => articleById(id))
   .filter((article): article is NonNullable<typeof article> => Boolean(article));
 const backHref = withBase(route('projects', lang));
+// Show the video in the page's language; the other versions get a plain link.
+// With no video in that language, show them all.
+const allVideos = project.videos ?? [];
+const sameLang = allVideos.filter((video) => video.lang === lang);
+const videos = sameLang.length > 0 ? sameLang : allVideos;
+const otherVideos = sameLang.length > 0 ? allVideos.filter((video) => video.lang !== lang) : [];
+const mentions = project.mentions ?? [];
 
 const copy = {
   en: {
     overview: 'Overview',
     back: 'All projects',
     atAGlance: 'At a glance',
+    tryIt: `Try ${project.name}`,
+    watchDemo: 'Watch the demo',
+    videoEyebrow: 'Video',
+    videoTitle: 'See it in action',
+    videoLang: { en: 'English version', fr: 'French version' },
+    play: 'Play the video',
+    alsoIn: { en: 'Also available in English:', fr: 'Also available in French:' },
+    mentionsEyebrow: 'Coverage',
+    mentionsTitle: 'What others say about it',
+    readOn: 'Read on',
+    inEnglish: 'In English',
   },
   fr: {
     overview: 'Vue d’ensemble',
     back: 'Tous les projets',
     atAGlance: 'En bref',
+    tryIt: `Essayer ${project.name.replace('Quarkus ', '')}`,
+    watchDemo: 'Voir la démo',
+    videoEyebrow: 'Vidéo',
+    videoTitle: 'Voir l’outil en action',
+    videoLang: { en: 'Version anglaise', fr: 'Version française' },
+    play: 'Lancer la vidéo',
+    alsoIn: { en: 'Aussi disponible en anglais :', fr: 'Aussi disponible en français :' },
+    mentionsEyebrow: 'Ils en parlent',
+    mentionsTitle: 'Ce qu’en disent les autres',
+    readOn: 'Lire sur',
+    inEnglish: 'En anglais',
   },
 };
 
@@ -57,6 +86,20 @@ const jsonLd = {
       <p class="eyebrow">{project.role[lang]}</p>
       <h1>{project.name}</h1>
       <p class="project-hero__lede">{project.summary[lang]}</p>
+      {(project.quickStart || videos.length > 0) && (
+        <div class="hero__actions">
+          {project.quickStart && (
+            <a class="button button--primary" href={project.quickStart} target="_blank" rel="noopener">
+              {t.tryIt} <Icon name="arrow-up-right" size={16} />
+            </a>
+          )}
+          {videos.length > 0 && (
+            <a class="button button--ghost" href="#demo">
+              <Icon name="play" size={14} /> {t.watchDemo}
+            </a>
+          )}
+        </div>
+      )}
     </div>
     <aside class="side-card" aria-label={t.atAGlance}>
       <p class="mono-label">{t.atAGlance}</p>
@@ -80,6 +123,40 @@ const jsonLd = {
       </div>
     </aside>
   </header>
+
+  {
+    videos.length > 0 && (
+      <section class="project-videos" id="demo" aria-labelledby="demo-title">
+        <p class="eyebrow">{t.videoEyebrow}</p>
+        <h2 id="demo-title">{t.videoTitle}</h2>
+        <div class="video-grid">
+          {videos.map((video) => (
+            <figure class="video">
+              {/* Facade: nothing loads from YouTube but the thumbnail until the visitor presses play. */}
+              <button class="video__facade" type="button" data-youtube={video.youtubeId} data-title={video.title} aria-label={`${t.play} : ${video.title}`}>
+                <img src={`https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width="480" height="360" />
+                <span class="video__play" aria-hidden="true"><Icon name="play" size={26} /></span>
+              </button>
+              <figcaption>
+                <span class="mono-label">{t.videoLang[video.lang]}</span>
+                <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} target="_blank" rel="noopener" lang={video.lang}>
+                  {video.title} <Icon name="arrow-up-right" size={12} />
+                </a>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        {otherVideos.map((video) => (
+          <p class="video-alt">
+            {t.alsoIn[video.lang]}{' '}
+            <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} target="_blank" rel="noopener" lang={video.lang}>
+              {video.title} <Icon name="arrow-up-right" size={12} />
+            </a>
+          </p>
+        ))}
+      </section>
+    )
+  }
 
   <div class="project-sections">
     {
@@ -117,6 +194,33 @@ const jsonLd = {
   }
 
   {
+    mentions.length > 0 && (
+      <section class="mentions-section" aria-labelledby="mentions-title">
+        <p class="eyebrow">{t.mentionsEyebrow}</p>
+        <h2 id="mentions-title">{t.mentionsTitle}</h2>
+        <ul class="mention-list">
+          {mentions.map((mention) => (
+            <li class="mention">
+              <p class="mention__meta mono-label">
+                {mention.publication} <span aria-hidden="true">·</span> {formatDate(mention.publishedAt, lang)}
+                {mention.language !== lang && <> <span aria-hidden="true">·</span> {t.inEnglish}</>}
+              </p>
+              <h3 lang={mention.language}>{mention.title}</h3>
+              <p>{mention.summary[lang]}</p>
+              <p class="mention__author">
+                <strong>{mention.author}</strong>, {mention.authorRole[lang]}
+              </p>
+              <a class="text-link" href={mention.url} target="_blank" rel="noopener">
+                {t.readOn} {mention.publication} <Icon name="arrow-up-right" size={14} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
     related.length > 0 && (
       <section class="related-section">
         <h2>{strings.relatedWriting}</h2>
@@ -147,3 +251,19 @@ const jsonLd = {
 </article>
 
 <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+<script>
+  // Swap a video thumbnail for the privacy-enhanced YouTube player on demand.
+  for (const facade of document.querySelectorAll<HTMLButtonElement>('[data-youtube]')) {
+    facade.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${facade.dataset.youtube}?autoplay=1&rel=0`;
+      iframe.title = facade.dataset.title ?? 'YouTube';
+      iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      iframe.className = 'video__frame';
+      facade.replaceWith(iframe);
+      iframe.focus();
+    });
+  }
+</script>

@@ -21,6 +21,26 @@ export const projects: Project[] = [
     },
     repository: 'https://github.com/Quarkiverse/quarkus-goblin',
     documentation: 'https://docs.quarkiverse.io/quarkus-goblin/dev/',
+    quickStart: 'https://docs.quarkiverse.io/quarkus-goblin/dev/#_quick_start',
+    videos: [
+      { lang: 'fr', youtubeId: 'w8k4nZndldg', title: 'Quarkus Goblin : le guide complet du chaos engineering pour Quarkus' },
+      { lang: 'en', youtubeId: 'm1r9_GVlTNs', title: 'Quarkus Goblin: The Complete Guide to Chaos Engineering for Quarkus' },
+    ],
+    mentions: [
+      {
+        title: 'Quarkus Goblin: Learn Chaos Engineering on One REST Call',
+        url: 'https://www.the-main-thread.com/p/quarkus-goblin-chaos-engineering',
+        author: 'Markus Eisele',
+        authorRole: { en: 'Java Champion', fr: 'Java Champion' },
+        publication: 'The Main Thread',
+        publishedAt: '2026-09-24',
+        language: 'en',
+        summary: {
+          en: 'A hands-on tutorial: target one REST resource with latency and 503 errors, then check that the caller’s timeout, retry and fallback return honest degraded data.',
+          fr: 'Un tutoriel pratique : cibler une seule ressource REST avec de la latence et des erreurs 503, puis vérifier que le timeout, le retry et le repli de l’appelant renvoient des données dégradées honnêtes.',
+        },
+      },
+    ],
     technologies: [
       'Java',
       'Quarkus',
