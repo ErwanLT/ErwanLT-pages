@@ -321,6 +321,7 @@ export const articles: Article[] = [
 ];
 
 export const featuredArticleIds = [
+  'spotify-ai-artists',
   'goblin-chaos',
   'goblin-horde',
   'mechanical-turk',
