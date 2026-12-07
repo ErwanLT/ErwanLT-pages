@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 import type { Lang } from '../data/types';
+import { ogImageFor } from '../data/og';
 
 interface Props {
   lang: Lang;
@@ -17,6 +18,7 @@ interface Props {
 }
 
 const { lang, title, description, path, alternatePath, ogType, noindex, jsonLd } = Astro.props;
+const image = ogImageFor(path);
 ---
 
 <!doctype html>
@@ -29,6 +31,7 @@ const { lang, title, description, path, alternatePath, ogType, noindex, jsonLd }
       path={path}
       alternatePath={alternatePath}
       ogType={ogType}
+      image={image}
       noindex={noindex}
       jsonLd={jsonLd}
     />

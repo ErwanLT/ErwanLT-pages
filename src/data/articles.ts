@@ -208,7 +208,7 @@ export const articles: Article[] = [
   {
     id: 'goblin-chaos',
     coverImage: 'https://storage.ghost.io/c/0b/31/0b31478e-a66a-46f1-8c34-d44388e21192/content/images/size/w1200/2026/09/goblin-img.png',
-    title: 'Quarkus Goblin : le chaos arrive dans quarkus',
+    title: 'Quarkus Goblin : le chaos arrive dans Quarkus',
     url: 'https://www.sfeir.dev/back/quarkus-goblin-le-chaos-arrive-dans-quarkus/',
     platform: 'SFEIR.dev',
     platformKey: 'sfeir',

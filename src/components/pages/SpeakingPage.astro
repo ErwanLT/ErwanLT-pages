@@ -5,6 +5,7 @@ import { talks } from '../../data/talks';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import PageHeader from '../PageHeader.astro';
+import StageStrip from '../StageStrip.astro';
 
 interface Props {
   lang: Lang;
@@ -72,6 +73,10 @@ const statusLabel = (status: string) =>
 ---
 
 <PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
+
+<div class="wrap speaking-stage">
+  <StageStrip lang={lang} />
+</div>
 
 <section class="wrap speaking-layout">
   <aside class="speaking-aside">

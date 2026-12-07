@@ -1,0 +1,63 @@
+import type { Lang } from './types';
+import { projectPath, route } from './i18n';
+import { projects } from './projects';
+
+/** Text drawn on a page's social card (src/pages/og/[...page].png.ts). */
+export interface OgCard {
+  lang: Lang;
+  eyebrow: string;
+  title: string;
+  subtitle?: string;
+  tags?: string[];
+}
+
+const sectionCards: Record<Exclude<Parameters<typeof route>[0], 'home'>, Record<Lang, Omit<OgCard, 'lang'>>> = {
+  about: {
+    en: { eyebrow: 'About', title: 'Java backend engineer, open-source maintainer, and writer.' },
+    fr: { eyebrow: 'À propos', title: 'Ingénieur backend Java, mainteneur open source et auteur.' },
+  },
+  projects: {
+    en: { eyebrow: 'Projects', title: 'Tools, experiments and a tavern.' },
+    fr: { eyebrow: 'Projets', title: 'Des outils, des expérimentations et une taverne.' },
+  },
+  writing: {
+    en: { eyebrow: 'Writing', title: 'A catalogue, not a mirror.' },
+    fr: { eyebrow: 'Articles', title: 'Un catalogue, pas un miroir.' },
+  },
+  speaking: {
+    en: { eyebrow: 'Speaking', title: 'Talks about systems that bend — and do not break.' },
+    fr: { eyebrow: 'Conférences', title: 'Des systèmes qui plient — sans casser.' },
+  },
+  contact: {
+    en: { eyebrow: 'Contact', title: 'Let us compare notes.' },
+    fr: { eyebrow: 'Contact', title: 'Comparons nos notes.' },
+  },
+};
+
+/** Page path (e.g. `/fr/conferences/`) → card. Home pages keep the hand-made /og-image.png. */
+export const ogCards = new Map<string, OgCard>();
+
+for (const lang of ['en', 'fr'] as const) {
+  for (const [key, cards] of Object.entries(sectionCards)) {
+    ogCards.set(route(key as keyof typeof sectionCards, lang), { lang, ...cards[lang] });
+  }
+  for (const project of projects) {
+    ogCards.set(projectPath(lang, project.slug), {
+      lang,
+      eyebrow: lang === 'en' ? 'Project' : 'Projet',
+      title: project.name,
+      subtitle: project.summary[lang],
+      tags: project.technologies.slice(0, 4),
+    });
+  }
+}
+
+/** `/fr/conferences/` → `fr/conferences`, the endpoint parameter. */
+export function ogSlug(path: string): string {
+  return path.replace(/^\/|\/$/g, '');
+}
+
+/** Site path of the card image for a page, or undefined to use the default image. */
+export function ogImageFor(path: string): string | undefined {
+  return ogCards.has(path) ? `/og/${ogSlug(path)}.png` : undefined;
+}

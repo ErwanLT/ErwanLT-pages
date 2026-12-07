@@ -86,6 +86,13 @@ function isActive(href: string): boolean {
     }
   }
 
+  // On narrow screens the nav scrolls horizontally: keep the current page visible.
+  const nav = document.querySelector<HTMLElement>('.site-nav');
+  const current = nav?.querySelector<HTMLElement>('a[aria-current="page"]');
+  if (nav && current && nav.scrollWidth > nav.clientWidth) {
+    nav.scrollLeft = current.offsetLeft - nav.offsetLeft - 20;
+  }
+
   if (button) {
     button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
     button.addEventListener('click', () => {

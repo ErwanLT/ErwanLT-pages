@@ -72,3 +72,14 @@ export const talks: Talk[] = [
     status: 'proposed',
   },
 ];
+
+export interface StageAppearance {
+  event: string;
+  talk: Talk;
+  url?: string;
+}
+
+/** Every event where a talk was given, in the order listed in the data. */
+export const stageAppearances: StageAppearance[] = talks.flatMap((talk) =>
+  (talk.references ?? []).map((ref) => ({ event: ref.label, talk, url: ref.url })),
+);

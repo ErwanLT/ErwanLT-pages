@@ -1,0 +1,41 @@
+---
+import type { Lang } from '../data/types';
+import { stageAppearances } from '../data/talks';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const count = stageAppearances.length;
+const label =
+  lang === 'en' ? `On stage · ${count} events` : `Déjà sur scène · ${count} événements`;
+const videoLabel = lang === 'en' ? 'watch the recording' : 'voir la vidéo';
+---
+
+{
+  count > 0 && (
+    <div class="stage-strip">
+      <p class="mono-label">{label}</p>
+      <ul class="stage-strip__list">
+        {stageAppearances.map((appearance) => (
+          <li>
+            {appearance.url ? (
+              <a
+                href={appearance.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`${appearance.talk.title[lang]} — ${videoLabel}`}
+              >
+                {appearance.event} <Icon name="arrow-up-right" size={12} />
+              </a>
+            ) : (
+              <span title={appearance.talk.title[lang]}>{appearance.event}</span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
