@@ -93,6 +93,7 @@ function categoriesFor(folder, tags) {
 
 const articles = [];
 let skipped = 0;
+const missingCover = [];
 for await (const file of markdownFiles(VAULT)) {
   const parsed = parseFrontMatter(await readFile(file, 'utf8'));
   if (!parsed || !/^published$/i.test(parsed.data.status ?? '')) continue;
@@ -106,12 +107,15 @@ for await (const file of markdownFiles(VAULT)) {
   }
   const folder = relative(VAULT, file).split(sep).slice(0, -1).join('/');
   const tags = Array.isArray(data.tags) ? data.tags : [];
+  const coverImage = data.banner || undefined;
+  const slug = data.sfeir_slug || url.replace(/\/$/, '').split('/').pop();
+  if (!coverImage) missingCover.push(slug);
   articles.push({
-    slug: data.sfeir_slug || url.replace(/\/$/, '').split('/').pop(),
+    slug,
     title,
     url,
     publishedAt: String(data.published_at).slice(0, 10),
-    coverImage: data.banner || undefined,
+    coverImage,
     tags: tags.map((tag) => tag.replace(/-/g, ' ')),
     categories: categoriesFor(folder, tags),
     excerpt: data.excerpt || excerpt(body),
@@ -121,3 +125,7 @@ for await (const file of markdownFiles(VAULT)) {
 articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.title.localeCompare(b.title));
 await writeFile(OUT, `${JSON.stringify(articles, null, 2)}\n`);
 console.log(`${articles.length} published articles written to ${relative(process.cwd(), OUT)} (${skipped} skipped: no sfeir.dev URL, title or date).`);
+if (missingCover.length > 0) {
+  console.warn(`Warning: ${missingCover.length} article(s) without cover image (banner):`);
+  for (const slug of missingCover) console.warn(` - ${slug}`);
+}

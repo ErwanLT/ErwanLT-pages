@@ -333,7 +333,7 @@ const curatedArticles: Article[] = [
   {
     id: 'wow-pandemic',
     coverImage: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/0*M6lKtlrdY4iaRkYe',
-    title: 'What if one the great plague of the century happen in a video game',
+    title: 'What if one of the great plagues of the century happened in a video game?',
     url: MEDIUM_PANDEMIC,
     platform: 'Medium',
     platformKey: 'medium',

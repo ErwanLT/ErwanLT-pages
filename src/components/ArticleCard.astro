@@ -22,7 +22,6 @@ const categories = article.categories
 const date = formatDate(article.publishedAt, lang);
 const languageLabel = article.language === 'fr' ? 'FR' : 'EN';
 const platformLabel = article.platform.split(' · ')[0];
-const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Image de couverture de « ${article.title} »`;
 ---
 
 <article
@@ -34,7 +33,7 @@ const coverAlt = lang === 'en' ? `Cover image for “${article.title}”` : `Ima
 >
   {article.coverImage && (
     <a class="article-card__cover" href={withRef(article.url)} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-      <img src={article.coverImage} alt={coverAlt} loading="lazy" decoding="async" />
+      <img src={article.coverImage} alt="" loading="lazy" decoding="async" />
     </a>
   )}
 
