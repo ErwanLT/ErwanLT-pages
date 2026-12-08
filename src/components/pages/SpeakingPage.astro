@@ -151,19 +151,35 @@ const statusLabel = (status: string) =>
           {talk.references && talk.references.length > 0 && (
             <div class="talk-card__section">
               <p class="mono-label">{t.referencesLabel}</p>
-              <ul class="talk-references">
-                {talk.references.map((ref) => (
-                  <li>
-                    {ref.url ? (
-                      <a href={withRef(ref.url)} target="_blank" rel="noopener">
-                        {ref.label} <Icon name="arrow-up-right" size={12} />
-                      </a>
-                    ) : (
-                      <span>{ref.label}</span>
-                    )}
-                  </li>
-                ))}
-              </ul>
+              <div class="talk-years">
+                {(() => {
+                  const groups: { year: string; items: typeof talk.references }[] = [];
+                  for (const ref of talk.references ?? []) {
+                    const year = ref.date ? ref.date.slice(0, 4) : '—';
+                    const last = groups[groups.length - 1];
+                    if (last && last.year === year) last.items.push(ref);
+                    else groups.push({ year, items: [ref] });
+                  }
+                  return groups.map((group) => (
+                    <div class="talk-year">
+                      <span class="talk-year__label">{group.year}</span>
+                      <ul class="talk-references">
+                        {group.items.map((ref) => (
+                          <li class="talk-reference">
+                            {ref.url ? (
+                              <a href={withRef(ref.url)} target="_blank" rel="noopener">
+                                {ref.label} <Icon name="arrow-up-right" size={12} />
+                              </a>
+                            ) : (
+                              <span>{ref.label}</span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ));
+                })()}
+              </div>
             </div>
           )}
         </article>

@@ -1049,6 +1049,27 @@ main {
   margin-bottom: 0.7rem;
 }
 
+.stage-strip__years {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.stage-strip__year {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: start;
+}
+
+.stage-strip__year-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--pop);
+  letter-spacing: 0.03em;
+  padding-top: 0.45rem;
+}
+
 .stage-strip__list {
   display: flex;
   flex-wrap: wrap;
@@ -1080,6 +1101,18 @@ main {
 
 .stage-strip__list svg {
   color: var(--accent);
+}
+
+.stage-strip__date {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.stage-strip__date::before {
+  content: '·';
+  margin-right: 0.3rem;
+  color: var(--muted);
 }
 
 .speaking-stage .stage-strip {
@@ -2152,18 +2185,46 @@ main {
   text-decoration: underline;
 }
 
+.talk-years {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.talk-year {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: start;
+}
+
+.talk-year__label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--pop);
+  letter-spacing: 0.03em;
+  padding-top: 0.15rem;
+}
+
 .talk-references {
   list-style: none;
   padding: 0;
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem 0.9rem;
+  gap: 0.35rem 0.9rem;
 }
 
 .talk-references li {
   font-size: 0.78rem;
   color: var(--ink-soft);
+}
+
+.talk-reference {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  flex-wrap: wrap;
 }
 
 .talk-references a {

@@ -1,5 +1,6 @@
 ---
 import { withRef } from '../consts';
+import { formatDate } from '../data/i18n';
 import type { Lang } from '../data/types';
 import { stageAppearances } from '../data/talks';
 import Icon from './Icon.astro';
@@ -13,30 +14,46 @@ const count = stageAppearances.length;
 const label =
   lang === 'en' ? `On stage · ${count} events` : `Déjà sur scène · ${count} événements`;
 const videoLabel = lang === 'en' ? 'watch the recording' : 'voir la vidéo';
+
+const groups: { year: string; items: typeof stageAppearances }[] = [];
+for (const appearance of stageAppearances) {
+  const year = appearance.date ? appearance.date.slice(0, 4) : (lang === 'en' ? 'Upcoming' : 'À venir');
+  const last = groups[groups.length - 1];
+  if (last && last.year === year) last.items.push(appearance);
+  else groups.push({ year, items: [appearance] });
+}
 ---
 
 {
   count > 0 && (
     <div class="stage-strip">
       <p class="mono-label">{label}</p>
-      <ul class="stage-strip__list">
-        {stageAppearances.map((appearance) => (
-          <li>
-            {appearance.url ? (
-              <a
-                href={withRef(appearance.url)}
-                target="_blank"
-                rel="noopener"
-                title={`${appearance.talk.title[lang]} — ${videoLabel}`}
-              >
-                {appearance.event} <Icon name="arrow-up-right" size={12} />
-              </a>
-            ) : (
-              <span title={appearance.talk.title[lang]}>{appearance.event}</span>
-            )}
-          </li>
+      <div class="stage-strip__years">
+        {groups.map((group) => (
+          <div class="stage-strip__year">
+            <span class="stage-strip__year-label">{group.year}</span>
+            <ul class="stage-strip__list">
+              {group.items.map((appearance) => (
+                <li>
+                  {appearance.url ? (
+                    <a
+                      href={withRef(appearance.url)}
+                      target="_blank"
+                      rel="noopener"
+                      title={`${appearance.talk.title[lang]}${appearance.date ? ` · ${formatDate(appearance.date, lang)}` : ''} — ${videoLabel}`}
+                    >
+                      {appearance.event}
+                      <Icon name="arrow-up-right" size={12} />
+                    </a>
+                  ) : (
+                    <span title={appearance.talk.title[lang]}>{appearance.event}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </ul>
+      </div>
     </div>
   )
 }

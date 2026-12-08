@@ -84,6 +84,8 @@ export interface TalkLink {
 export interface TalkReference {
   label: string;
   url?: string;
+  /** ISO date (YYYY-MM-DD) of the appearance. */
+  date?: string;
 }
 
 export interface Talk {
