@@ -135,7 +135,7 @@ strong {
 }
 
 :focus-visible {
-  outline: 2px solid var(--pop);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -301,7 +301,7 @@ main {
 .button--primary:hover {
   color: var(--accent-ink);
   background: var(--accent-strong);
-  border-color: var(--pop);
+  border-color: var(--accent-strong);
 }
 
 .button--ghost {
@@ -449,7 +449,7 @@ main {
 
 .site-nav a[aria-current='page'] {
   color: var(--ink);
-  border-bottom-color: var(--pop);
+  border-bottom-color: var(--accent);
 }
 
 .header-controls {
@@ -646,8 +646,8 @@ main {
 }
 
 .section-heading__link:hover {
-  color: var(--pop);
-  border-color: var(--pop);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .section-intro {
@@ -987,7 +987,7 @@ main {
 }
 
 .writing-row:hover .writing-row__arrow {
-  color: var(--pop);
+  color: var(--accent);
   transform: translate(2px, -2px);
 }
 
