@@ -12,7 +12,7 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 - **Now** — a dated now page (nownownow.com convention) from `src/data/now.ts`, with the current mission, the latest Goblin release and the latest articles filled in at build time. The home page's “Now” card reads the same entries. Update `nowUpdatedAt` with each change; after 90 days the page warns that it may be stale.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
 - **Writing** — the full catalogue of published articles (every sfeir.dev article plus the Medium versions) with canonical links, platform and language labels, client-side search, filters by category and platform, a “show more” button, and an RSS feed per language (latest 40 entries).
-- **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits.
+- **Speaking** — talks already given (with the events and recordings) and talks proposed to organisers, plus the speaker bio and downloadable speaker kits (`/speaker-kit-fr.pdf`, `/speaker-kit-en.pdf`), drawn with pdfkit at build time from `talks.ts`, `projects.ts` and `profiles.ts` (`src/data/speaker-kit.ts`): a new event or talk updates the kits too.
 - **Contact** — LinkedIn and GitHub, without a form, newsletter, analytics or tracking.
 
 The site is fully static. There is no backend, database, comment system, newsletter or third-party analytics, and no third-party request at runtime: fonts are self-hosted.
@@ -91,7 +91,7 @@ npm run sync:articles
 
 It reads `~/Documents/Obsidian Vault` (override with `VAULT_PATH=/path/to/vault`) and keeps only notes whose front matter has `status: Published` and a sfeir.dev URL (`source_url`, or `sfeir_slug`). Drafts are ignored. From each note it keeps the title, URL, `published_at`, `banner`, tags, a category guessed from the folder and tags, and an excerpt (`excerpt`, or the first paragraph cut to 220 characters); the article body is never copied. Run it after publishing, check the diff of `src/data/vault-articles.json`, then commit.
 - `projects.ts` — project pages, technologies, sections, links and related articles.
-- `talks.ts` — speaking topics. Only add `accepted` or `delivered` talks when an event, date and (ideally) slides or a recording are confirmed.
+- `talks.ts` — speaking topics, also used by the speaker kits (abstract, audience, languages, events with dates, recordings, links). Only add `accepted` or `delivered` talks when an event, date and (ideally) slides or a recording are confirmed.
 - `profiles.ts` — public profile links.
 - `i18n.ts` — routes, UI strings and date formatting.
 - `types.ts` — shared content types.
@@ -107,6 +107,16 @@ For the workflow to publish, the repository must use **GitHub Actions** as its P
 1. Open **Settings → Pages**.
 2. Under **Build and deployment → Source**, choose **GitHub Actions**.
 3. Push to `main` or run the workflow manually.
+
+### Weekly link check
+
+`.github/workflows/links.yml` runs every Monday (and on demand from the Actions tab). It builds the site and checks every link with [lychee](https://lychee.cli.rs/), configured in `lychee.toml`: internal pages, sfeir.dev articles, legacy redirects, images. Links to the site itself are checked against the build, not the live site. When something is broken, the workflow opens an issue labelled `broken-links`, or updates the one already open. LinkedIn and Medium refuse automated requests, so they are skipped.
+
+To run it locally (with `lychee` installed, after `npm run build`):
+
+```bash
+rm -rf .linkcheck && mkdir .linkcheck && cp -R dist .linkcheck/ErwanLT-pages && lychee --config lychee.toml --root-dir "$PWD/.linkcheck" --remap "https://erwanlt.github.io/ErwanLT-pages file://$PWD/.linkcheck/ErwanLT-pages" '.linkcheck/ErwanLT-pages/**/*.html'
+```
 
 The previous Jekyll site remains in `docs/` as historical content. The new site is built from the repository root and outputs to `dist/`.
 

@@ -1,5 +1,5 @@
 ---
-import { withBase, withRef } from '../../consts';
+import { coverThumb, withBase, withRef } from '../../consts';
 import { featuredArticleIds, articleById, categoryLabel } from '../../data/articles';
 import { formatDate, projectPath, route, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
@@ -294,7 +294,7 @@ const t = copy[lang];
           <span class="writing-row__index">{String(index + 1).padStart(2, '0')}</span>
           {article.coverImage && (
             <span class="writing-row__cover" aria-hidden="true">
-              <img src={article.coverImage} alt="" loading="lazy" decoding="async" />
+              <img src={coverThumb(article.coverImage)} alt="" loading="lazy" decoding="async" />
             </span>
           )}
           <span class="writing-row__body">

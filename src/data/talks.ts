@@ -14,6 +14,10 @@ export const talks: Talk[] = [
     topics: ['Chaos Engineering', 'Spring Boot', 'Resilience', 'Java', 'Testing'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'delivered',
+    audience: {
+      en: 'Java developers, Spring Boot users, backend engineers and architects.',
+      fr: 'Développeurs Java, utilisateurs de Spring Boot, ingénieurs backend et architectes.',
+    },
     links: [
       {
         label: { en: 'Github', fr: 'Github' },
@@ -47,6 +51,10 @@ export const talks: Talk[] = [
     topics: ['Quarkus', 'Chaos Engineering', 'Fault Tolerance', 'Resilience', 'Dev UI'],
     languages: { en: ['French', 'English'], fr: ['Français', 'Anglais'] },
     status: 'proposed',
+    audience: {
+      en: 'Java developers, Quarkus users, backend engineers and architects.',
+      fr: 'Développeurs Java, utilisateurs de Quarkus, ingénieurs backend et architectes.',
+    },
     links: [
       {
         label: { en: 'Documentation', fr: 'Documentation' },
@@ -71,6 +79,10 @@ export const talks: Talk[] = [
     topics: ['Impostor syndrome', 'Career', 'Soft skills', 'Tech culture'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'proposed',
+    audience: {
+      en: 'Developers, engineering teams, students and tech communities.',
+      fr: 'Développeurs, équipes d’ingénierie, étudiants et communautés tech.',
+    },
   },
 ];
 

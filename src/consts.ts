@@ -56,3 +56,26 @@ export function withRef(url: string): string {
   parsed.searchParams.set('ref', new URL(SITE.url).hostname);
   return parsed.toString();
 }
+
+/**
+ * A lighter copy of a remote cover image, for thumbnails. Covers are shown at
+ * about 300px wide, but the sources are often 1300–2000px PNGs; Ghost (sfeir.dev),
+ * Unsplash and Medium all resize and re-encode on the fly from the URL.
+ * Unknown hosts are returned unchanged.
+ */
+export function coverThumb(url: string, width = 600): string {
+  if (url.includes('/content/images/')) {
+    // Ghost: /content/images/[size/wNNN/][format/xxx/]YYYY/MM/file → resized WebP.
+    return url.replace(/\/content\/images\/(?:size\/w\d+\/)?(?:format\/\w+\/)?/, `/content/images/size/w${width}/format/webp/`);
+  }
+  if (url.startsWith('https://images.unsplash.com/')) {
+    const resized = new URL(url);
+    resized.searchParams.set('w', String(width));
+    resized.searchParams.set('fm', 'webp');
+    return resized.toString();
+  }
+  if (url.startsWith('https://miro.medium.com/')) {
+    return url.replace(/resize:fit:\d+/, `resize:fit:${width}`);
+  }
+  return url;
+}

@@ -5,3 +5,7 @@
 /.astro/
 /.idea/
 .DS_Store
+
+# Link check scratch copy and cache
+.linkcheck/
+.lycheecache

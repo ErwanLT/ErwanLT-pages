@@ -1,0 +1,22 @@
+# Link check for the built site (see .github/workflows/links.yml).
+# To run it locally, see "Weekly link check" in the README.
+
+index_files = ["index.html"]
+max_concurrency = 8
+max_retries = 2
+timeout = 30
+# 429: sfeir.dev and others rate-limit bursts; that is not a broken link.
+accept = ["100..=103", "200..=299", "429"]
+cache = true
+max_cache_age = "1d"
+
+exclude = [
+  # Both answer 403/999 to every bot, so they can't be checked from CI.
+  'linkedin\.com',
+  'medium\.com',
+]
+
+exclude_path = [
+  # The 404 page's canonical URL is, by design, not a real page.
+  '404\.html$',
+]

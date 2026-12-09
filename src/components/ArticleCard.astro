@@ -1,5 +1,5 @@
 ---
-import { withRef } from '../consts';
+import { coverThumb, withRef } from '../consts';
 import { categoryLabel } from '../data/articles';
 import { formatDate, ui } from '../data/i18n';
 import type { Article, Lang } from '../data/types';
@@ -33,7 +33,7 @@ const platformLabel = article.platform.split(' · ')[0];
 >
   {article.coverImage && (
     <a class="article-card__cover" href={withRef(article.url)} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-      <img src={article.coverImage} alt="" loading="lazy" decoding="async" />
+      <img src={coverThumb(article.coverImage)} alt="" loading="lazy" decoding="async" />
     </a>
   )}
 

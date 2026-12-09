@@ -1,9 +1,7 @@
-import { readFile } from 'node:fs/promises';
-import { createRequire } from 'node:module';
-import PDFDocument from 'pdfkit';
 import { SITE, absoluteUrl } from '../consts';
 import { sfeirArticleCount } from './articles';
 import { CAREER_START_YEAR, certifications, education, formatPeriod, roles } from './career';
+import { createPdf, pdfColors as colors } from './pdf';
 import { stageAppearances } from './talks';
 import type { Lang } from './types';
 
@@ -18,11 +16,6 @@ export const cvLangs = ['fr', 'en'] as const;
 export function cvPath(lang: Lang): string {
   return `/cv/erwan-le-tutour-cv-${lang}.pdf`;
 }
-
-const require = createRequire(import.meta.url);
-const font = (file: string) => readFile(require.resolve(file));
-
-const colors = { ink: '#1b1d21', soft: '#474c54', muted: '#6c726d', accent: '#1f5f4a', line: '#dcd5c7' };
 
 const copy = {
   en: {
@@ -68,40 +61,8 @@ const copy = {
 export async function renderCv(lang: Lang): Promise<Buffer> {
   const t = copy[lang];
   const sep = lang === 'en' ? ': ' : ' : ';
-  const [regular, medium, bold, serifItalic] = await Promise.all([
-    font('@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff'),
-    font('@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff'),
-    font('@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff'),
-    font('@fontsource/source-serif-4/files/source-serif-4-latin-400-italic.woff'),
-  ]);
-
   const margin = 48;
-  const doc = new PDFDocument({
-    size: 'A4',
-    margins: { top: margin, bottom: margin + 14, left: margin, right: margin },
-    info: {
-      Title: `${SITE.name} — CV`,
-      Author: SITE.name,
-      Subject: t.headline,
-    },
-    lang: lang === 'en' ? 'en-GB' : 'fr-FR',
-    displayTitle: true,
-    bufferPages: true,
-  });
-  // No ligatures: pdfkit does not map ligature glyphs back to text, so "fi"
-  // and "ff" would vanish when the PDF is copied or parsed by an ATS.
-  const pdf = doc as unknown as { _initOptions: (...args: unknown[]) => Record<string, unknown> };
-  const initOptions = pdf._initOptions.bind(doc);
-  pdf._initOptions = (...args) => ({ ...initOptions(...args), features: { liga: false, clig: false } });
-
-  doc.registerFont('regular', regular);
-  doc.registerFont('medium', medium);
-  doc.registerFont('bold', bold);
-  doc.registerFont('serif-italic', serifItalic);
-
-  const chunks: Buffer[] = [];
-  doc.on('data', (chunk: Buffer) => chunks.push(chunk));
-  const done = new Promise<Buffer>((resolve) => doc.on('end', () => resolve(Buffer.concat(chunks))));
+  const { doc, done } = await createPdf({ title: `${SITE.name} — CV`, author: SITE.name, subject: t.headline }, lang, margin);
 
   const width = doc.page.width - margin * 2;
   const bottom = () => doc.page.height - doc.page.margins.bottom;

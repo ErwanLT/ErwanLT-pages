@@ -1,0 +1,93 @@
+name: Check links
+
+# Every Monday, build the site and check every link in it: internal pages,
+# sfeir.dev and Medium articles, legacy redirects, images. When something is
+# broken, open an issue (or update the open one) with the report.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: links
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Links carry the /ErwanLT-pages base path: serve dist/ under it, and point
+      # absolute links to the site (canonical, Open Graph) at the same copy.
+      - name: Prepare the site copy
+        run: |
+          mkdir -p .linkcheck
+          cp -R dist .linkcheck/ErwanLT-pages
+
+      - name: Restore lychee cache
+        uses: actions/cache@v4
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}
+          restore-keys: lychee-
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          output: lychee-report.md
+          format: markdown
+          args: >-
+            --config lychee.toml
+            --root-dir ${{ github.workspace }}/.linkcheck
+            --remap 'https://erwanlt.github.io/ErwanLT-pages file://${{ github.workspace }}/.linkcheck/ErwanLT-pages'
+            --no-progress
+            '.linkcheck/ErwanLT-pages/**/*.html'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Open or update the issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create broken-links --color d73a4a --description 'Reported by the weekly link check' 2>/dev/null || true
+          {
+            echo "The weekly link check found broken links ([run]($RUN_URL))."
+            echo
+            cat lychee-report.md
+          } > issue.md
+          number=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file issue.md
+            gh issue comment "$number" --body "Still broken on $(date -u +%F): see [the run]($RUN_URL)."
+          else
+            gh issue create --title 'Liens cassés détectés' --label broken-links --body-file issue.md
+          fi
+
+      - name: Fail the run when links are broken
+        if: steps.lychee.outputs.exit_code != 0
+        run: exit 1
