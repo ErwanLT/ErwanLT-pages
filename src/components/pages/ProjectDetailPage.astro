@@ -23,7 +23,7 @@ const sameLang = allVideos.filter((video) => video.lang === lang);
 const videos = sameLang.length > 0 ? sameLang : allVideos;
 const otherVideos = sameLang.length > 0 ? allVideos.filter((video) => video.lang !== lang) : [];
 const mentions = project.mentions ?? [];
-const [leadImage, ...otherImages] = project.gallery ?? [];
+const detailImage = project.gallery?.find((image) => image.src.endsWith('.webp') || image.src.endsWith('.gif')) ?? project.gallery?.[0];
 
 const copy = {
   en: {
@@ -166,27 +166,11 @@ const jsonLd = {
   }
 
   {
-    leadImage && (
-      <section class="project-gallery" aria-labelledby="gallery-title">
-        <p class="eyebrow">{t.galleryEyebrow}</p>
-        <h2 id="gallery-title">{t.galleryTitle}</h2>
-        <figure class="shot shot--lead">
-          <img src={withBase(leadImage.src)} alt={leadImage.alt[lang]} width={leadImage.width} height={leadImage.height} loading="lazy" decoding="async" />
-          <figcaption>{leadImage.caption[lang]}</figcaption>
-        </figure>
-        {otherImages.length > 0 && (
-          <div class="shot-grid">
-            {otherImages.map((image) => (
-              <figure class="shot">
-                <a href={withBase(image.src)} target="_blank" rel="noopener" aria-label={`${t.enlarge} : ${image.caption[lang]}`}>
-                  <img src={withBase(image.src)} alt={image.alt[lang]} width={image.width} height={image.height} loading="lazy" decoding="async" />
-                </a>
-                <figcaption>{image.caption[lang]}</figcaption>
-              </figure>
-            ))}
-          </div>
-        )}
-      </section>
+    detailImage && (
+      <figure class="project-demo-shot">
+        <img src={withBase(detailImage.src)} alt={detailImage.alt[lang]} width={detailImage.width} height={detailImage.height} loading="lazy" decoding="async" />
+        <figcaption>{detailImage.caption[lang]}</figcaption>
+      </figure>
     )
   }
 

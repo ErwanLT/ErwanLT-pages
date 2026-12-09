@@ -29,12 +29,12 @@ export const talks: Talk[] = [
       }
     ],
     references: [
-      { label: 'Tremplin devQuest', url: 'https://www.youtube.com/watch?v=u3J6q4bj9Zc', date: '2025-05-14' },
-      { label: 'JUG Summer Camp 2025', url: 'https://youtu.be/KoZB4NWN7_c?si=6iVyb53oApqTiL0J', date: '2025-09-05' },
+      { label: 'Tremplin devQuest', url: 'https://www.youtube.com/watch?v=u3J6q4bj9Zc', date: '2025-05-14', photo: '/images/talks/tremplin.png' },
+      { label: 'JUG Summer Camp 2025', url: 'https://youtu.be/KoZB4NWN7_c?si=6iVyb53oApqTiL0J', date: '2025-09-05', photo: '/images/talks/jug-summer-camp.png' },
       { label: 'Codeurs en Seine 2025', date: '2025-11-20' },
       { label: 'DevFest Lyon 2025', date: '2025-11-28' },
       { label: 'Touraine Tech 2026', url: 'https://www.youtube.com/watch?v=bjDRvj5V4dU&list=PLLh1aYCogl4eIU0IabERKBrdvjbtapzhh&index=4', date: '2026-02-13' },
-      { label: 'DevLille 2026', url: 'https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s', date: '2026-06-12' },
+      { label: 'DevLille 2026', url: 'https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s', date: '2026-06-12', photo: '/images/talks/dev-lille.png' },
       { label: 'Snowcamp 2027 (Grenoble)', url: 'https://snowcamp.io/', date: '2027-01-15' },
     ],
   },

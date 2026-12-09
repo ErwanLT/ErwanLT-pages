@@ -28,16 +28,29 @@ export const projects: Project[] = [
     ],
     gallery: [
       {
+        src: '/images/goblin/goblin.png',
+        width: 1254,
+        height: 1254,
+        alt: {
+          en: 'Quarkus Goblin project visual.',
+          fr: 'Visuel du projet Quarkus Goblin.',
+        },
+        caption: {
+          en: 'Quarkus Goblin, chaos engineering for Quarkus in development mode.',
+          fr: 'Quarkus Goblin, le chaos engineering pour Quarkus en mode développement.',
+        },
+      },
+      {
         src: '/images/goblin/demo.webp',
         width: 960,
         height: 600,
         alt: {
           en: 'Animation: latency then an exception are switched on from the Goblin Dev UI; the endpoint retries, @Fallback answers, and every assault appears in the history.',
-          fr: 'Animation : latence puis exception activées depuis la Dev UI de Goblin ; l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
+          fr: 'Animation : latence puis exception activées depuis la Dev UI de Goblin ; l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
         },
         caption: {
           en: 'Latency, then an exception, switched on from the Dev UI: the endpoint retries, @Fallback answers, and every assault shows up in the history.',
-          fr: 'Latence, puis exception, activées depuis la Dev UI : l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
+          fr: 'Latence, puis exception, activées depuis la Dev UI : l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
         },
       },
       {
@@ -232,6 +245,21 @@ export const projects: Project[] = [
     },
     repository: 'https://github.com/ErwanLT/quarkus-goblin-demo',
     legacyRepository: 'https://github.com/ErwanLT/quarkus-demo',
+    gallery: [
+      {
+        src: '/images/falling-whale/tavern.jpeg',
+        width: 1024,
+        height: 682,
+        alt: {
+          en: 'Illustration of The Falling Whale, the fictional medieval tavern that gives the demo project its domain.',
+          fr: 'Illustration de The Falling Whale, la taverne médiévale fictive qui sert de domaine au projet de démonstration.',
+        },
+        caption: {
+          en: 'The Falling Whale: a fictional tavern used as a concrete domain for Quarkus backend concerns.',
+          fr: 'The Falling Whale : une taverne fictive utilisée comme domaine concret pour des problématiques backend Quarkus.',
+        },
+      },
+    ],
     technologies: [
       'Java',
       'Quarkus',

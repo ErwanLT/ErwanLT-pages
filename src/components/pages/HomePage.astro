@@ -316,6 +316,13 @@ const t = copy[lang];
     <p class="eyebrow">{t.speakingEyebrow}</p>
     <h2 class="split-section__title">{t.speakingTitle}</h2>
     <p class="split-section__body">{t.speakingBody}</p>
+    <p class="speaking-proof">
+      <strong>{talks.flatMap((talk) => talk.references ?? []).length}</strong> {lang === 'en' ? 'events' : 'événements'}
+      <span class="talk-photos__sep" aria-hidden="true">·</span>
+      <strong>{talks.length}</strong> talks
+      <span class="talk-photos__sep" aria-hidden="true">·</span>
+      <strong>2025 → 2027</strong>
+    </p>
     <StageStrip lang={lang} />
     <a class="button button--primary" href={withBase(route('contact', lang))}>
       {t.proposeTalk} <Icon name="arrow-right" size={16} />

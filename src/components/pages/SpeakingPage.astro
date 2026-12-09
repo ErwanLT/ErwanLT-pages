@@ -70,6 +70,9 @@ const copy = {
 const t = copy[lang];
 const statusLabel = (status: string) =>
   status === 'proposed' ? strings.proposed : status === 'accepted' ? strings.accepted : strings.delivered;
+
+const appearances = talks.flatMap((talk) => (talk.references ?? []).map((ref) => ({ ...ref, talkTitle: talk.title[lang] })));
+const talkPhotos = appearances.filter((ref) => ref.photo);
 ---
 
 <PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
@@ -77,6 +80,43 @@ const statusLabel = (status: string) =>
 <div class="wrap speaking-stage">
   <StageStrip lang={lang} />
 </div>
+
+{talkPhotos.length > 0 && (
+  <section class="wrap talk-photos" aria-label={lang === 'en' ? 'On stage photos' : 'Photos sur scène'}>
+    <div class="talk-photos__head">
+      <p class="mono-label">{lang === 'en' ? 'On stage' : 'Sur scène'}</p>
+      <p class="talk-photos__stats">
+        <strong>{appearances.length}</strong> {lang === 'en' ? 'events' : 'événements'}
+        <span class="talk-photos__sep" aria-hidden="true">·</span>
+        <strong>{talks.length}</strong> {lang === 'en' ? (talks.length > 1 ? 'talks' : 'talk') : (talks.length > 1 ? 'talks' : 'talk')}
+        <span class="talk-photos__sep" aria-hidden="true">·</span>
+        <strong>{lang === 'en' ? 'since 2025' : 'depuis 2025'}</strong>
+      </p>
+    </div>
+    <div class="talk-photos__grid">
+      {talkPhotos.map((photo, index) => (
+        <figure class:list={['talk-photo', `talk-photo--${(index % 5) + 1}`]}>
+          <div class="talk-photo__frame">
+            <div class="talk-photo__paper" aria-hidden="true"></div>
+            <img src={withBase(photo.photo!)} alt={`${photo.talkTitle} — ${photo.label}`} loading="lazy" decoding="async" />
+          </div>
+          <figcaption>
+            <span class="talk-photo__event">{photo.label}</span>
+            {photo.date && <span class="talk-photo__year">{photo.date.slice(0, 4)}</span>}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <svg class="talk-photos__filters" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="torn-paper" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="5" seed="3" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+    </svg>
+  </section>
+)}
 
 <section class="wrap speaking-layout">
   <aside class="speaking-aside">

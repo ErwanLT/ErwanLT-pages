@@ -97,6 +97,8 @@ export interface TalkReference {
   url?: string;
   /** ISO date (YYYY-MM-DD) of the appearance. */
   date?: string;
+  /** Photo from this appearance, served from public/. */
+  photo?: string;
 }
 
 export interface Talk {
