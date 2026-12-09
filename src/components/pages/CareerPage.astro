@@ -1,7 +1,6 @@
 ---
 import { withBase, withRef } from '../../consts';
 import { CAREER_START_YEAR, certifications, durationLabel, education, formatPeriod, roles } from '../../data/career';
-import { route } from '../../data/i18n';
 import { cvPath } from '../../data/cv';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
@@ -31,12 +30,9 @@ const copy = {
     team: 'Team',
     educationEyebrow: 'Education',
     educationTitle: 'Where it started.',
-    certEyebrow: 'Certifications',
+    certEyebrow: 'Courses',
     certTitle: 'Recent courses.',
     certNote: 'Courses on AI fluency, the Claude API and the Model Context Protocol.',
-    ctaTitle: 'Hiring, or staffing a project?',
-    ctaBody: 'LinkedIn has the same history with recommendations. For anything else, the contact page lists the fastest ways to reach me.',
-    cta: 'Get in touch',
     linkedin: 'View on LinkedIn',
     cv: 'Download the CV (PDF)',
     cvOther: 'Version française',
@@ -56,12 +52,9 @@ const copy = {
     team: 'Équipe',
     educationEyebrow: 'Formation',
     educationTitle: 'Là où tout a commencé.',
-    certEyebrow: 'Certifications',
+    certEyebrow: 'Formation continue',
     certTitle: 'Formations récentes.',
     certNote: 'Formations sur la maîtrise de l’IA, l’API Claude et le Model Context Protocol.',
-    ctaTitle: 'Un recrutement ou un projet à staffer ?',
-    ctaBody: 'LinkedIn reprend le même parcours, avec les recommandations. Pour le reste, la page contact indique les moyens les plus rapides de me joindre.',
-    cta: 'Me contacter',
     linkedin: 'Voir sur LinkedIn',
     cv: 'Télécharger le CV (PDF)',
     cvOther: 'English version',
@@ -181,19 +174,4 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
       </div>
     ))}
   </article>
-</section>
-
-<section class="wrap contact-band contact-band--light">
-  <div class="contact-band__inner">
-    <div>
-      <p class="mono-label">{t.eyebrow}</p>
-      <h2>{t.ctaTitle}</h2>
-      <p>{t.ctaBody}</p>
-    </div>
-    <div class="contact-band__actions">
-      <a class="button button--primary" href={withBase(route('contact', lang))}>
-        {t.cta} <Icon name="arrow-right" size={16} />
-      </a>
-    </div>
-  </div>
 </section>

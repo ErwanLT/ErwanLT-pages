@@ -198,7 +198,7 @@ export const education: CareerMilestone[] = [
   },
 ];
 
-/** Certifications grouped by issuing body, as listed on the profile. */
+/** Course completion certificates grouped by issuer (not proctored certifications). */
 export interface Certification {
   name: string;
   url?: string;

@@ -8,7 +8,7 @@ Live site (once GitHub Pages is switched to GitHub Actions): **https://erwanlt.g
 
 - **Home** — introduction, featured project, selected writing, speaking topics and contact.
 - **About** — role, focus, working principles, expertise and links.
-- **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and certifications, from `src/data/career.ts`, plus a downloadable CV in French and English (`/cv/erwan-le-tutour-cv-fr.pdf`, `/cv/erwan-le-tutour-cv-en.pdf`) drawn with pdfkit at build time from the same data (`src/data/cv.ts`), so updating `career.ts` updates both.
+- **Career** — professional timeline (Infotel, then SFEIR, with clients and highlights), education and courses, from `src/data/career.ts`, plus a downloadable CV in French and English (`/cv/erwan-le-tutour-cv-fr.pdf`, `/cv/erwan-le-tutour-cv-en.pdf`) drawn with pdfkit at build time from the same data (`src/data/cv.ts`), so updating `career.ts` updates both.
 - **Now** — a dated now page (nownownow.com convention) from `src/data/now.ts`, with the current mission, the latest Goblin release and the latest articles filled in at build time. The home page's “Now” card reads the same entries. Update `nowUpdatedAt` with each change; after 90 days the page warns that it may be stale.
 - **Projects** — Quarkus Goblin, The Falling Whale and Java Benchmark, each with a dedicated page.
 - **Writing** — the full catalogue of published articles (every sfeir.dev article plus the Medium versions) with canonical links, platform and language labels, client-side search, filters by category and platform, a “show more” button, and an RSS feed per language (latest 40 entries).

@@ -34,7 +34,7 @@ const copy = {
     languages: 'Languages',
     languagesBody: 'French (native) · English (full professional)',
     education: 'Education',
-    certifications: 'Certifications',
+    certifications: 'Courses',
     footer: 'Full and up-to-date version',
   },
   fr: {
@@ -53,7 +53,7 @@ const copy = {
     languages: 'Langues',
     languagesBody: 'Français (langue maternelle) · Anglais (professionnel complet)',
     education: 'Formation',
-    certifications: 'Certifications',
+    certifications: 'Formation continue',
     footer: 'Version complète et à jour',
   },
 };
@@ -150,7 +150,7 @@ export async function renderCv(lang: Lang): Promise<Buffer> {
   section(t.languages);
   doc.font('regular').fontSize(9.2).fillColor(colors.soft).text(t.languagesBody, margin, doc.y, { width });
 
-  // Education, certifications -------------------------------------------------
+  // Education, courses --------------------------------------------------------
   section(t.education);
   education.forEach((item) => {
     const y = doc.y;
