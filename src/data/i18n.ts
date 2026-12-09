@@ -155,3 +155,22 @@ export function formatDate(date: string, lang: Lang): string {
     timeZone: 'UTC',
   }).format(value);
 }
+
+/** Convert backtick-wrapped terms to <code> and escape the rest for safe HTML injection. */
+export function inlineCode(text: string): string {
+  const escape = (value: string) =>
+    value
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+
+  return text
+    .split(/(`[^`]+`)/g)
+    .map((part) => {
+      const match = part.match(/^`([^`]+)`$/);
+      if (match) return `<code>${escape(match[1])}</code>`;
+      return escape(part);
+    })
+    .join('');
+}

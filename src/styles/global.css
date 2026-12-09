@@ -129,6 +129,16 @@ strong {
   font-weight: 600;
 }
 
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.08em 0.35em;
+  border-radius: 0.3em;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
 ::selection {
   background: var(--accent);
   color: var(--accent-ink);

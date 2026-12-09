@@ -1,6 +1,6 @@
 ---
 import { withBase, withRef } from '../../consts';
-import { route, ui } from '../../data/i18n';
+import { inlineCode, route, ui } from '../../data/i18n';
 import { talks } from '../../data/talks';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
@@ -117,7 +117,7 @@ const statusLabel = (status: string) =>
             <span class:list={['badge', 'badge--status', talk.status === 'delivered' && 'badge--delivered']}>{statusLabel(talk.status)}</span>
           </div>
           <h2>{talk.title[lang]}</h2>
-          <p class="talk-card__abstract">{talk.abstract[lang]}</p>
+          <p class="talk-card__abstract" set:html={inlineCode(talk.abstract[lang])} />
           <dl class="talk-card__meta">
             <div>
               <dt>{t.languagesLabel}</dt>
