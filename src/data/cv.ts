@@ -203,7 +203,17 @@ export async function renderCv(lang: Lang): Promise<Buffer> {
     if (index > 0) doc.moveDown(0.4);
     doc.font('bold').fontSize(9.4).fillColor(colors.ink).text(group.issuer, margin, doc.y, { width });
     doc.moveDown(0.15);
-    group.items.forEach((item) => bullet(item));
+    group.items.forEach((item) => {
+      const x = margin + 10;
+      const y = doc.y;
+      doc.font('regular').fontSize(9.2).fillColor(colors.accent).text('•', margin + 1, y, { lineBreak: false });
+      if (item.url) {
+        doc.fillColor(colors.accent).text(item.name, x, y, { width: width - 10, lineGap: 1.2, link: item.url, underline: false });
+      } else {
+        doc.fillColor(colors.soft).text(item.name, x, y, { width: width - 10, lineGap: 1.2 });
+      }
+      doc.moveDown(0.15);
+    });
   });
 
   // Footer on every page: link back to the always-current career page ----------

@@ -43,7 +43,7 @@ for (const appearance of stageAppearances) {
                       title={`${appearance.talk.title[lang]}${appearance.date ? ` · ${formatDate(appearance.date, lang)}` : ''} — ${videoLabel}`}
                     >
                       {appearance.event}
-                      <Icon name="arrow-up-right" size={12} />
+                      <Icon name="arrow-up-right" size={12} />
                     </a>
                   ) : (
                     <span title={appearance.talk.title[lang]}>{appearance.event}</span>

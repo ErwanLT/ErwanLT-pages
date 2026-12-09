@@ -198,21 +198,27 @@ export const education: CareerMilestone[] = [
   },
 ];
 
-/** Certifications grouped by issuing body, as listed on the profile (no dates given). */
+/** Certifications grouped by issuing body, as listed on the profile. */
+export interface Certification {
+  name: string;
+  url?: string;
+}
+
 export interface CertificationGroup {
   issuer: string;
-  items: string[];
+  items: Certification[];
 }
 
 export const certifications: CertificationGroup[] = [
   {
     issuer: 'Anthropic Academy',
     items: [
-      'AI Fluency: Framework & Foundations',
-      'AI Fluency for Builders',
-      'Building with the Claude API',
-      'Introduction to Model Context Protocol',
-      'Model Context Protocol: Advanced Topics',
+      { name: 'AI Fluency: Framework & Foundations', url: 'https://verify.skilljar.com/c/rni25x473dcf' },
+      { name: 'AI Fluency for Builders', url: 'https://verify.skilljar.com/c/nnvatvkoyzuc' },
+      { name: 'Building with the Claude API', url: 'https://verify.skilljar.com/c/u6yvzdrqfbei' },
+      { name: 'Introduction to Model Context Protocol', url: 'https://verify.skilljar.com/c/ofsv8zktupsc' },
+      { name: 'Model Context Protocol: Advanced Topics', url: 'https://verify.skilljar.com/c/hw78rc8mtox9' },
+      { name: 'Claude Code in Action', url: 'https://verify.skilljar.com/c/ntoefeswtajc' },
     ],
   },
 ];

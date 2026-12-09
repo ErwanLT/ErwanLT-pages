@@ -17,13 +17,13 @@ export const projects: Project[] = [
     },
     description: {
       en: 'Chaos engineering for Quarkus applications, with a deliberate safety boundary: development only, never production.',
-      fr: 'Du chaos engineering pour les applications Quarkus, avec une frontière de sécurité assumée : le développement uniquement, jamais la production.',
+      fr: 'Du chaos engineering pour les applications Quarkus, avec une frontière de sécurité assumée : le développement uniquement, jamais la production.',
     },
     repository: 'https://github.com/Quarkiverse/quarkus-goblin',
     documentation: 'https://docs.quarkiverse.io/quarkus-goblin/dev/',
     quickStart: 'https://docs.quarkiverse.io/quarkus-goblin/dev/#_quick_start',
     videos: [
-      { lang: 'fr', youtubeId: 'w8k4nZndldg', title: 'Quarkus Goblin : le guide complet du chaos engineering pour Quarkus' },
+      { lang: 'fr', youtubeId: 'w8k4nZndldg', title: 'Quarkus Goblin : le guide complet du chaos engineering pour Quarkus' },
       { lang: 'en', youtubeId: 'm1r9_GVlTNs', title: 'Quarkus Goblin: The Complete Guide to Chaos Engineering for Quarkus' },
     ],
     mentions: [
@@ -37,7 +37,7 @@ export const projects: Project[] = [
         language: 'en',
         summary: {
           en: 'A hands-on tutorial: target one REST resource with latency and 503 errors, then check that the caller’s timeout, retry and fallback return honest degraded data.',
-          fr: 'Un tutoriel pratique : cibler une seule ressource REST avec de la latence et des erreurs 503, puis vérifier que le timeout, le retry et le repli de l’appelant renvoient des données dégradées honnêtes.',
+          fr: 'Un tutoriel pratique : cibler une seule ressource REST avec de la latence et des erreurs 503, puis vérifier que le timeout, le retry et le repli de l’appelant renvoient des données dégradées honnêtes.',
         },
       },
     ],
@@ -59,7 +59,7 @@ export const projects: Project[] = [
             'Goblin fills that gap during development. It makes failure a deliberate, observable experiment rather than a surprise.',
           ],
           fr: [
-            'Quarkus donne déjà aux équipes les outils pour survivre aux pannes : MicroProfile Fault Tolerance, timeouts, retries, disjoncteurs, replis et health probes. Ce qui manque, c’est un moyen simple de déclencher les pannes que ces mécanismes sont censés absorber. Trop souvent, la première panne réaliste est découverte en production.',
+            'Quarkus donne déjà aux équipes les outils pour survivre aux pannes : MicroProfile Fault Tolerance, timeouts, retries, disjoncteurs, replis et health probes. Ce qui manque, c’est un moyen simple de déclencher les pannes que ces mécanismes sont censés absorber. Trop souvent, la première panne réaliste est découverte en production.',
             'Goblin comble ce vide pendant le développement. Il transforme la panne en expérience volontaire et observable, plutôt qu’en surprise.',
           ],
         },
@@ -72,7 +72,7 @@ export const projects: Project[] = [
             'Assaults can be combined, targeted with a blast radius, saved as scenarios and observed through structured logs, history, metrics and tracing.',
           ],
           fr: [
-            'Goblin est une extension Quarkus qui injecte des pannes à la frontière HTTP, dans la couche service et sur les appels sortants REST Client ou Vert.x WebClient. Le code applicatif reste exempt d’annotations de chaos : la configuration, la Dev UI et, depuis la 0.4, Dev MCP sont les interfaces.',
+            'Goblin est une extension Quarkus qui injecte des pannes à la frontière HTTP, dans la couche service et sur les appels sortants REST Client ou Vert.x WebClient. Le code applicatif reste exempt d’annotations de chaos : la configuration, la Dev UI et, depuis la 0.4, Dev MCP sont les interfaces.',
             'Les assauts peuvent être combinés, ciblés avec un blast radius, enregistrés comme scénarios et observés via les logs structurés, l’historique, les métriques et le tracing.',
           ],
         },
@@ -112,8 +112,8 @@ export const projects: Project[] = [
             'An agent can observe the state, read the history and stop the chaos on its own. It must ask a human before arming an assault. The experiment produced better questions than a rules engine would have — and a useful division of labour: the goblin strikes, the entity concludes, the developer decides.',
           ],
           fr: [
-            'La version 0.4 a ouvert Goblin aux agents IA via Quarkus Dev MCP. Le vrai problème de design n’était pas de donner accès aux manettes, mais de rendre cet accès sûr et lisible : un playbook, un inventaire des annotations de résilience, un contrat RESILIENCE.md et un modèle d’autorisation.',
-            'Un agent peut observer l’état, lire l’historique et arrêter le chaos seul. Il doit demander à un humain avant d’armer un assaut. L’expérience a produit de meilleures questions qu’un moteur de règles — et une répartition utile : le gobelin frappe, l’entité conclut, le développeur décide.',
+            'La version 0.4 a ouvert Goblin aux agents IA via Quarkus Dev MCP. Le vrai problème de design n’était pas de donner accès aux manettes, mais de rendre cet accès sûr et lisible : un playbook, un inventaire des annotations de résilience, un contrat RESILIENCE.md et un modèle d’autorisation.',
+            'Un agent peut observer l’état, lire l’historique et arrêter le chaos seul. Il doit demander à un humain avant d’armer un assaut. L’expérience a produit de meilleures questions qu’un moteur de règles — et une répartition utile : le gobelin frappe, l’entité conclut, le développeur décide.',
           ],
         },
       },
@@ -138,7 +138,7 @@ export const projects: Project[] = [
             '0.1 – 0.3 · Construction du moteur de chaos — injection de pannes, ciblage, couches de chaos et observabilité.',
             '0.4.0 · De l’injection de chaos à la vérification de résilience — Dev MCP, scénarios sauvegardés, inventaire de résilience et playbook pour agents IA.',
             '0.5.0 · Élargissement de la couverture Quarkus — prise en charge des Reactive Routes.',
-            '1.0.x · Stabilité et maturité — API publique stabilisée, garde-fous de production et consolidation. Version actuelle : 1.0.2.',
+            '1.0.x · Stabilité et maturité — API publique stabilisée, garde-fous de production et consolidation. Version actuelle : 1.0.2.',
           ],
         },
       },
@@ -207,7 +207,7 @@ export const projects: Project[] = [
             'The tavern is not a thin CRUD example. It is a small system with dependencies, failure modes and customers who expect an answer even when something is broken.',
           ],
           fr: [
-            'The Falling Whale est une taverne médiévale fictive utilisée comme domaine d’une application de démonstration Quarkus. Derrière la carte, les commandes, les marchands et la cave, chaque service est un prétexte pour exercer une préoccupation backend réelle : persistance, appels REST, cache, messaging, tolérance aux pannes, observabilité, édition ou compilation native.',
+            'The Falling Whale est une taverne médiévale fictive utilisée comme domaine d’une application de démonstration Quarkus. Derrière la carte, les commandes, les marchands et la cave, chaque service est un prétexte pour exercer une préoccupation backend réelle : persistance, appels REST, cache, messaging, tolérance aux pannes, observabilité, édition ou compilation native.',
             'La taverne n’est pas un exemple CRUD minimal. C’est un petit système avec des dépendances, des modes de panne et des clients qui attendent une réponse même quand quelque chose casse.',
           ],
         },
@@ -240,14 +240,14 @@ export const projects: Project[] = [
         },
       },
       {
-        title: { en: 'Why a tavern?', fr: 'Pourquoi une taverne ?' },
+        title: { en: 'Why a tavern?', fr: 'Pourquoi une taverne ?' },
         paragraphs: {
           en: [
             'The tavern gives resilience a vocabulary. “What does a customer see when the cellar is down?” and “how long may an order take before it should fail?” are easier to debate with a concrete domain than with an abstract diagram.',
             'The narrative is a teaching device. The engineering decisions remain the point.',
           ],
           fr: [
-            'La taverne donne un vocabulaire à la résilience. « Que voit un client quand la cave est en panne ? » et « combien de temps une commande peut-elle prendre avant d’échouer ? » se discutent plus facilement avec un domaine concret qu’avec un diagramme abstrait.',
+            'La taverne donne un vocabulaire à la résilience. « Que voit un client quand la cave est en panne ? » et « combien de temps une commande peut-elle prendre avant d’échouer ? » se discutent plus facilement avec un domaine concret qu’avec un diagramme abstrait.',
             'La narration est un outil pédagogique. Les décisions d’ingénierie restent le sujet.',
           ],
         },
@@ -304,13 +304,13 @@ export const projects: Project[] = [
     technologies: ['Java', 'Spring Boot', 'Quarkus', 'Struts 2', 'JVM'],
     sections: [
       {
-        title: { en: 'Why another benchmark?', fr: 'Pourquoi un benchmark de plus ?' },
+        title: { en: 'Why another benchmark?', fr: 'Pourquoi un benchmark de plus ?' },
         paragraphs: {
           en: [
             'Framework comparisons are often a collection of marketing numbers produced on different applications. This project starts from a simpler question: what happens when the same application, the same dataset and the same JVM are used to compare Spring Boot, Quarkus and Struts 2?',
           ],
           fr: [
-            'Les comparaisons de frameworks sont souvent une collection de chiffres marketing produits sur des applications différentes. Ce projet part d’une question plus simple : que se passe-t-il quand la même application, le même jeu de données et la même JVM servent à comparer Spring Boot, Quarkus et Struts 2 ?',
+            'Les comparaisons de frameworks sont souvent une collection de chiffres marketing produits sur des applications différentes. Ce projet part d’une question plus simple : que se passe-t-il quand la même application, le même jeu de données et la même JVM servent à comparer Spring Boot, Quarkus et Struts 2 ?',
           ],
         },
       },
@@ -347,7 +347,7 @@ export const projects: Project[] = [
             'Most of the work is controlling variables: identical endpoints, identical data, warm-up, measurement windows and a clear account of what was tuned. The project is as much about benchmark discipline as about the frameworks themselves.',
           ],
           fr: [
-            'L’essentiel du travail consiste à contrôler les variables : endpoints identiques, données identiques, warm-up, fenêtres de mesure et description claire de ce qui a été réglé. Le projet parle autant de discipline de benchmark que des frameworks eux-mêmes.',
+            'L’essentiel du travail consiste à contrôler les variables : endpoints identiques, données identiques, warm-up, fenêtres de mesure et description claire de ce qui a été réglé. Le projet parle autant de discipline de benchmark que des frameworks eux-mêmes.',
           ],
         },
       },

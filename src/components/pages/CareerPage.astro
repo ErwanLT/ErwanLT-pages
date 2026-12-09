@@ -1,5 +1,5 @@
 ---
-import { withBase } from '../../consts';
+import { withBase, withRef } from '../../consts';
 import { CAREER_START_YEAR, certifications, durationLabel, education, formatPeriod, roles } from '../../data/career';
 import { route } from '../../data/i18n';
 import { cvPath } from '../../data/cv';
@@ -44,7 +44,7 @@ const copy = {
   fr: {
     eyebrow: 'Parcours',
     title: `Du Java en production depuis ${CAREER_START_YEAR}.`,
-    lede: `${years} ans de développement backend pour l’automobile, l’énergie, le transport, la paie et la protection sociale, d’abord chez Infotel puis chez SFEIR. Le détail ci-dessous : ce que j’ai fait, pour qui, et avec quoi.`,
+    lede: `${years} ans de développement backend pour l’automobile, l’énergie, le transport, la paie et la protection sociale, d’abord chez Infotel puis chez SFEIR. Le détail ci-dessous : ce que j’ai fait, pour qui, et avec quoi.`,
     glance: 'En bref',
     now: 'Aujourd’hui',
     nowValue: 'Développeur backend Java chez SFEIR, pour le Groupe Agrica',
@@ -59,7 +59,7 @@ const copy = {
     certEyebrow: 'Certifications',
     certTitle: 'Formations récentes.',
     certNote: 'Formations sur la maîtrise de l’IA, l’API Claude et le Model Context Protocol.',
-    ctaTitle: 'Un recrutement ou un projet à staffer ?',
+    ctaTitle: 'Un recrutement ou un projet à staffer ?',
     ctaBody: 'LinkedIn reprend le même parcours, avec les recommandations. Pour le reste, la page contact indique les moyens les plus rapides de me joindre.',
     cta: 'Me contacter',
     linkedin: 'Voir sur LinkedIn',
@@ -78,7 +78,7 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
     <a class="button button--primary" href={withBase(cvPath(lang))} download>
       <Icon name="arrow-down" size={16} /> {t.cv}
     </a>
-    <a class="button button--ghost" href={withBase(cvPath(lang === 'en' ? 'fr' : 'en'))} download hreflang={lang === 'en' ? 'fr' : 'en'}>
+    <a class="button button--ghost" href={withBase(cvPath(lang === 'en' ? 'fr' : 'en'))} download hreflang={lang === 'en' ? 'fr' : 'en'}>
       {t.cvOther}
     </a>
   </div>
@@ -140,7 +140,7 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
         {t.cv} <Icon name="arrow-down" size={14} />
       </a>
       <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">
-        {t.linkedin} <Icon name="arrow-up-right" size={14} />
+        {t.linkedin} <Icon name="arrow-up-right" size={14} />
       </a>
     </div>
   </aside>
@@ -166,7 +166,17 @@ const clients = [...new Set(roles.map((role) => role.client).filter(Boolean))];
       <div class="career-certs">
         <p class="career-certs__issuer">{group.issuer}</p>
         <ul class="career-certs__list">
-          {group.items.map((item) => <li>{item}</li>)}
+          {group.items.map((item) => (
+            <li>
+              {item.url ? (
+                <a class="career-certs__link" href={withRef(item.url)} target="_blank" rel="noopener">
+                  {item.name}&nbsp;<span class="career-certs__arrow"><Icon name="arrow-up-right" size={12} /></span>
+                </a>
+              ) : (
+                item.name
+              )}
+            </li>
+          ))}
         </ul>
       </div>
     ))}

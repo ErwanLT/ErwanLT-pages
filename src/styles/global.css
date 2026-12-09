@@ -2955,6 +2955,31 @@ main {
   color: var(--accent);
 }
 
+.career-certs__link {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 95, 74, 0.35);
+  text-underline-offset: 3px;
+}
+
+.career-certs__link:hover {
+  color: var(--accent);
+}
+
+.career-certs__arrow {
+  display: inline-flex;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.career-certs__arrow .icon {
+  vertical-align: 0;
+}
+
+:root[data-theme='dark'] .career-certs__link {
+  text-decoration-color: rgba(122, 199, 168, 0.35);
+}
+
 /* --------------------------------------------------------------------------
    Now
    -------------------------------------------------------------------------- */

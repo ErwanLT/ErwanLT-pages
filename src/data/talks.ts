@@ -9,7 +9,7 @@ export const talks: Talk[] = [
     },
     abstract: {
       en: 'Modern systems are increasingly complex, distributed and unpredictable. How do you make sure your application can survive the unexpected? This talk introduces chaos engineering and shows how Chaos Monkey for Spring Boot can deliberately inject disruptions into a Spring Boot application to test robustness and resilience before a real incident does.',
-      fr: 'Les systèmes modernes sont de plus en plus complexes, distribués et imprévisibles. Face à cette réalité, une question se pose : comment s’assurer que votre application peut survivre à l’inattendu ? Ce talk introduit le Chaos Engineering et montre comment Chaos Monkey for Spring Boot permet de simuler des comportements inattendus au sein d’une application Spring Boot pour éprouver sa robustesse et sa résilience avant qu’un incident réel ne survienne.',
+      fr: 'Les systèmes modernes sont de plus en plus complexes, distribués et imprévisibles. Face à cette réalité, une question se pose : comment s’assurer que votre application peut survivre à l’inattendu ? Ce talk introduit le Chaos Engineering et montre comment Chaos Monkey for Spring Boot permet de simuler des comportements inattendus au sein d’une application Spring Boot pour éprouver sa robustesse et sa résilience avant qu’un incident réel ne survienne.',
     },
     topics: ['Chaos Engineering', 'Spring Boot', 'Resilience', 'Java', 'Testing'],
     languages: { en: ['French'], fr: ['Français'] },
@@ -42,7 +42,7 @@ export const talks: Talk[] = [
     },
     abstract: {
       en: 'Have you ever seen your `@Fallback` trigger for real — not in a mock test, but under actual latency? Quarkus offers excellent resilience mechanisms (`@Timeout`, `@Retry`, `@Fallback`, `@CircuitBreaker`), but no simple way to trigger the failures they are meant to handle. Quarkus Goblin fills that gap by injecting faults directly into a dev-mode application: latency, exceptions, forced HTTP statuses, degraded dependencies and corrupted responses. All controlled from the Dev UI, with no code changes and no chaos artefact in the production build.',
-      fr: 'Votre `@Fallback`, vous l’avez déjà vu se déclencher ? Pas dans un test avec un mock, mais en vrai, sous une vraie latence ? Quarkus offre d’excellents mécanismes de résilience (`@Timeout`, `@Retry`, `@Fallback`, `@CircuitBreaker`), mais aucun moyen simple de déclencher les pannes qu’ils sont censés gérer. Quarkus Goblin comble ce manque en injectant des pannes directement dans l’application en mode dev : latence, exceptions, statuts HTTP forcés, dépendances dégradées, réponses corrompues. Le tout piloté depuis la Dev UI, sans modifier une seule ligne de code et sans aucun artefact de chaos dans le build de production.',
+      fr: 'Votre `@Fallback`, vous l’avez déjà vu se déclencher ? Pas dans un test avec un mock, mais en vrai, sous une vraie latence ? Quarkus offre d’excellents mécanismes de résilience (`@Timeout`, `@Retry`, `@Fallback`, `@CircuitBreaker`), mais aucun moyen simple de déclencher les pannes qu’ils sont censés gérer. Quarkus Goblin comble ce manque en injectant des pannes directement dans l’application en mode dev : latence, exceptions, statuts HTTP forcés, dépendances dégradées, réponses corrompues. Le tout piloté depuis la Dev UI, sans modifier une seule ligne de code et sans aucun artefact de chaos dans le build de production.',
     },
     topics: ['Quarkus', 'Chaos Engineering', 'Fault Tolerance', 'Resilience', 'Dev UI'],
     languages: { en: ['French', 'English'], fr: ['Français', 'Anglais'] },
@@ -62,7 +62,7 @@ export const talks: Talk[] = [
     id: 'impostor-syndrome',
     title: {
       en: 'Impostor syndrome: from doubt to confidence',
-      fr: 'Syndrome de l’imposteur : du doute à la confiance',
+      fr: 'Syndrome de l’imposteur : du doute à la confiance',
     },
     abstract: {
       en: 'Impostor syndrome affects many people, especially in tech. It shows up as a feeling of illegitimacy and self-doubt despite objective successes. This talk explores what it is, where it comes from, and how to turn it into a lever for confidence and professional growth.',
@@ -83,5 +83,5 @@ export interface StageAppearance {
 
 /** Every event where a talk was given, in the order listed in the data. */
 export const stageAppearances: StageAppearance[] = talks.flatMap((talk) =>
-  (talk.references ?? []).map((ref) => ({ event: ref.label, talk, url: ref.url, date: ref.date })),
+  (talk.references ?? []).map((ref) => ({ event: ref.label, talk, url: ref.url, date: ref.date })),
 );

@@ -111,14 +111,14 @@ const copy = {
     locationValue: 'France',
     whatTitle: 'Ce que je fais',
     whatParagraphs: [
-      'Je construis et fais évoluer des applications backend Java : API REST, persistance, intégrations, messaging et les préoccupations opérationnelles qui arrivent après la première requête réussie. L’essentiel de mon travail se situe autour de Spring Boot et Quarkus, avec un intérêt marqué pour le comportement des services quand une dépendance est lente, indisponible ou simplement fautive.',
-      'J’ai créé et je maintiens Quarkus Goblin, une extension Quarkus de chaos engineering pour le développement. C’est une réponse pratique à un problème récurrent : les équipes déclarent des timeouts, des retries, des disjoncteurs et des replis, puis les observent rarement face à une panne réaliste. Goblin rend cette expérience possible sans mettre du chaos en production.',
-      'J’écris aussi. Pour sfeir.dev et Medium, je couvre Java et Quarkus, l’architecture backend, la résilience, l’open source, l’IA appliquée à l’ingénierie logicielle, et l’histoire et la culture informatique. Les sujets varient, mais le fil reste le même : expliquer comment les systèmes fonctionnent et pourquoi les compromis comptent.',
+      'Je construis et fais évoluer des applications backend Java : API REST, persistance, intégrations, messaging et les préoccupations opérationnelles qui arrivent après la première requête réussie. L’essentiel de mon travail se situe autour de Spring Boot et Quarkus, avec un intérêt marqué pour le comportement des services quand une dépendance est lente, indisponible ou simplement fautive.',
+      'J’ai créé et je maintiens Quarkus Goblin, une extension Quarkus de chaos engineering pour le développement. C’est une réponse pratique à un problème récurrent : les équipes déclarent des timeouts, des retries, des disjoncteurs et des replis, puis les observent rarement face à une panne réaliste. Goblin rend cette expérience possible sans mettre du chaos en production.',
+      'J’écris aussi. Pour sfeir.dev et Medium, je couvre Java et Quarkus, l’architecture backend, la résilience, l’open source, l’IA appliquée à l’ingénierie logicielle, et l’histoire et la culture informatique. Les sujets varient, mais le fil reste le même : expliquer comment les systèmes fonctionnent et pourquoi les compromis comptent.',
     ],
     howTitle: 'Ma façon de travailler',
     howParagraphs: [
       'Je préfère le code lisible au code astucieux, les contrats explicites aux conventions implicites, et les tests qui décrivent le comportement plutôt que l’implémentation. Je me méfie de la complexité qui ne sait pas se justifier et des affirmations qui ne peuvent pas être démontrées.',
-      'La résilience n’est pas une liste d’annotations. C’est un ensemble de décisions sur ce qui doit se passer quand quelque chose casse : ce que voit le client, ce que le système préserve, ce qu’il abandonne et qui décide. J’aime les projets où ces décisions sont écrites et testées.',
+      'La résilience n’est pas une liste d’annotations. C’est un ensemble de décisions sur ce qui doit se passer quand quelque chose casse : ce que voit le client, ce que le système préserve, ce qu’il abandonne et qui décide. J’aime les projets où ces décisions sont écrites et testées.',
     ],
     expertiseEyebrow: 'Expertise',
     expertiseTitle: 'Là où je vais en profondeur.',
@@ -129,7 +129,7 @@ const copy = {
       },
       {
         title: 'Spring Boot & Quarkus',
-        body: 'Deux écosystèmes, une même question : comment construire des services simples à exécuter et honnêtes sur leur comportement.',
+        body: 'Deux écosystèmes, une même question : comment construire des services simples à exécuter et honnêtes sur leur comportement.',
       },
       {
         title: 'Architecture & REST',
@@ -158,11 +158,11 @@ const copy = {
     ],
     osTitle: 'L’open source, en pratique',
     osBody:
-      'Quarkus Goblin est le projet que je maintiens le plus activement : une extension officielle du Quarkiverse, documentée, releasée et utilisée au-delà de mes propres expérimentations. The Falling Whale est son application de démonstration, une taverne Quarkus construite pour explorer l’architecture et la résilience. Java Benchmark est un projet plus petit et plus méthodologique, sur la comparaison honnête de frameworks backend.',
+      'Quarkus Goblin est le projet que je maintiens le plus activement : une extension officielle du Quarkiverse, documentée, releasée et utilisée au-delà de mes propres expérimentations. The Falling Whale est son application de démonstration, une taverne Quarkus construite pour explorer l’architecture et la résilience. Java Benchmark est un projet plus petit et plus méthodologique, sur la comparaison honnête de frameworks backend.',
     osCta: 'Explorer les projets',
     writingTitle: 'Écriture et conférences',
     writingBody:
-      'J’écris pour sfeir.dev, où je publie des articles de fond en français, et pour Medium, où une partie de ce travail est disponible en anglais. J’aime les conférences qui vont au-delà du tour de framework : une panne en direct, un compromis concret, une histoire qui a un propos.',
+      'J’écris pour sfeir.dev, où je publie des articles de fond en français, et pour Medium, où une partie de ce travail est disponible en anglais. J’aime les conférences qui vont au-delà du tour de framework : une panne en direct, un compromis concret, une histoire qui a un propos.',
     writingCta: 'Lire une sélection d’articles',
     speakingCta: 'Voir les sujets de conférence',
     elsewhere: 'Ailleurs',
@@ -179,7 +179,7 @@ const t = copy[lang];
     <img
       class="about-header__avatar"
       src={withBase('/avatar.jpeg')}
-      alt={lang === 'en' ? 'Portrait of Erwan Le Tutour' : 'Portrait d’Erwan Le Tutour'}
+      alt={lang === 'en' ? 'Portrait of Erwan Le Tutour' : 'Portrait d’Erwan Le Tutour'}
       width="320"
       height="320"
       loading="eager"
@@ -230,7 +230,7 @@ const t = copy[lang];
 
 <section class="section wrap two-columns">
   <article class="panel">
-    <p class="eyebrow">{lang === 'en' ? 'Open source' : 'Open source'}</p>
+    <p class="eyebrow">{lang === 'en' ? 'Open source' : 'Open source'}</p>
     <h2>{t.osTitle}</h2>
     <p>{t.osBody}</p>
     <a class="text-link" href={withBase(route('projects', lang))}>
@@ -239,7 +239,7 @@ const t = copy[lang];
   </article>
 
   <article class="panel">
-    <p class="eyebrow">{lang === 'en' ? 'Writing' : 'Écriture'}</p>
+    <p class="eyebrow">{lang === 'en' ? 'Writing' : 'Écriture'}</p>
     <h2>{t.writingTitle}</h2>
     <p>{t.writingBody}</p>
     <div class="link-row">
@@ -261,7 +261,7 @@ const t = copy[lang];
           <span>{profile.handle}</span>
           <span class="profile-card__description">{profile.description[lang]}</span>
         </span>
-        <Icon name="arrow-up-right" size={16} />
+        <Icon name="arrow-up-right" size={16} />
       </a>
     ))}
   </div>

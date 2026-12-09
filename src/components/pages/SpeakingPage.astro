@@ -47,7 +47,7 @@ const copy = {
       'Je parle en français et en anglais. Voici les talks que je donne ou propose, avec le matériel et les références lorsqu’ils existent.',
     note: 'Kit conférencier',
     noteBody:
-      'Besoin d’une bio, d’un portrait ou d’un résumé pour votre programme ? Les kits conférencier regroupent tout au même endroit.',
+      'Besoin d’une bio, d’un portrait ou d’un résumé pour votre programme ? Les kits conférencier regroupent tout au même endroit.',
     bioLabel: 'Bio conférencier',
     bio: 'Erwan Le Tutour est ingénieur backend Java chez SFEIR, créateur et mainteneur de Quarkus Goblin, et auteur technique. Il privilégie les démos en direct, les modes de panne concrets et les compromis derrière les décisions de résilience.',
     formats: 'Formats',
@@ -60,7 +60,7 @@ const copy = {
     linksLabel: 'Liens',
     referencesLabel: 'Références',
     watch: 'Voir',
-    ctaTitle: 'Un programme en tête ?',
+    ctaTitle: 'Un programme en tête ?',
     ctaBody:
       'Précisez le public, le format et le niveau de profondeur souhaité. Je peux adapter un résumé, proposer une démo en direct et préparer un plan de slides.',
     cta: 'Ouvrir la conversation',
@@ -69,7 +69,7 @@ const copy = {
 
 const t = copy[lang];
 const statusLabel = (status: string) =>
-  status === 'proposed' ? strings.proposed : status === 'accepted' ? strings.accepted : strings.delivered;
+  status === 'proposed' ? strings.proposed : status === 'accepted' ? strings.accepted : strings.delivered;
 ---
 
 <PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
@@ -141,7 +141,7 @@ const statusLabel = (status: string) =>
               <div class="talk-card__links">
                 {talk.links.map((link) => (
                   <a class="talk-link" href={withRef(link.url)} target="_blank" rel="noopener">
-                    {link.label[lang]} <Icon name="arrow-up-right" size={13} />
+                    {link.label[lang]} <Icon name="arrow-up-right" size={13} />
                   </a>
                 ))}
               </div>
@@ -154,8 +154,8 @@ const statusLabel = (status: string) =>
               <div class="talk-years">
                 {(() => {
                   const groups: { year: string; items: typeof talk.references }[] = [];
-                  for (const ref of talk.references ?? []) {
-                    const year = ref.date ? ref.date.slice(0, 4) : '—';
+                  for (const ref of talk.references ?? []) {
+                    const year = ref.date ? ref.date.slice(0, 4) : '—';
                     const last = groups[groups.length - 1];
                     if (last && last.year === year) last.items.push(ref);
                     else groups.push({ year, items: [ref] });
@@ -166,11 +166,11 @@ const statusLabel = (status: string) =>
                       <ul class="talk-references">
                         {group.items.map((ref) => (
                           <li class="talk-reference">
-                            {ref.url ? (
+                            {ref.url ? (
                               <a href={withRef(ref.url)} target="_blank" rel="noopener">
-                                {ref.label} <Icon name="arrow-up-right" size={12} />
+                                {ref.label} <Icon name="arrow-up-right" size={12} />
                               </a>
-                            ) : (
+                            ) : (
                               <span>{ref.label}</span>
                             )}
                           </li>

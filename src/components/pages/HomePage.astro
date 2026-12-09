@@ -18,8 +18,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const strings = ui[lang];
-const featuredProject = projects.find((project) => project.featured) ?? projects[0];
-const otherProjects = projects.filter((project) => project.slug !== featuredProject.slug);
+const featuredProject = projects.find((project) => project.featured) ?? projects[0];
+const otherProjects = projects.filter((project) => project.slug !== featuredProject.slug);
 const featuredArticles = featuredArticleIds
   .map((id) => articleById(id))
   .filter((article): article is NonNullable<typeof article> => Boolean(article))
@@ -93,7 +93,7 @@ const copy = {
     featuredBody:
       'J’ai créé Goblin parce que déclarer un retry ne prouve pas qu’il fonctionne. L’extension injecte des pannes réalistes en développement — latence, exceptions, erreurs HTTP, dégradation de dépendances — pour éprouver Fault Tolerance, les health probes et les replis face à quelque chose de réel.',
     featuredBullets: [
-      'Piloté par configuration : aucune annotation de chaos dans le code applicatif.',
+      'Piloté par configuration : aucune annotation de chaos dans le code applicatif.',
       'Assauts combinables, ciblage, auto-off et scénarios rejouables.',
       'Mode développement uniquement. Un build de production qui le contient échoue.',
     ],
@@ -110,7 +110,7 @@ const copy = {
     speakingEyebrow: '04 — Conférences',
     speakingTitle: 'Des systèmes qui plient — sans casser.',
     speakingBody:
-      'Je donne des conférences en français et en anglais sur Spring Boot, Quarkus, le chaos engineering, la résilience et la face humaine de la tech. Certaines ont déjà été jouées ; d’autres sont prêtes pour votre programme.',
+      'Je donne des conférences en français et en anglais sur Spring Boot, Quarkus, le chaos engineering, la résilience et la face humaine de la tech. Certaines ont déjà été jouées ; d’autres sont prêtes pour votre programme.',
     speakingCta: 'Voir les talks & le kit conférencier',
     aboutEyebrow: '05 — À propos',
     aboutTitle: 'L’ingénierie, puis le récit.',
@@ -120,7 +120,7 @@ const copy = {
     aboutCta: 'En savoir plus',
     contactTitle: 'Comparons nos notes.',
     contactBody:
-      'Un projet Quarkus, un problème de résilience, un projet open source ou un programme de conférence ? LinkedIn est le moyen le plus rapide de me joindre.',
+      'Un projet Quarkus, un problème de résilience, un projet open source ou un programme de conférence ? LinkedIn est le moyen le plus rapide de me joindre.',
     contactCta: 'Me contacter',
     linkedin: 'LinkedIn',
     github: 'GitHub',
@@ -135,20 +135,20 @@ const t = copy[lang];
     <img
       class="hero__portrait"
       src={withBase('/avatar.jpeg')}
-      alt={lang === 'en' ? 'Portrait of Erwan Le Tutour' : 'Portrait d’Erwan Le Tutour'}
+      alt={lang === 'en' ? 'Portrait of Erwan Le Tutour' : 'Portrait d’Erwan Le Tutour'}
       width="88"
       height="88"
       loading="eager"
       decoding="async"
       fetchpriority="high"
     />
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>{lang === 'en' ? 'Java Backend Engineer · Open Source Maintainer · Writer' : 'Ingénieur backend Java · Mainteneur open source · Auteur'}</p>
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>{lang === 'en' ? 'Java Backend Engineer · Open Source Maintainer · Writer' : 'Ingénieur backend Java · Mainteneur open source · Auteur'}</p>
     <h1 class="hero__title">Erwan <em>Le Tutour</em></h1>
     <p class="hero__lede">{t.heroLede}</p>
     <div class="hero__actions">
       {featuredProject.quickStart && (
         <a class="button button--primary" href={featuredProject.quickStart} target="_blank" rel="noopener">
-          {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
+          {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
         </a>
       )}
       <a class="button button--ghost" href={demoHref}><Icon name="play" size={14} /> {t.watchDemo}</a>
@@ -186,16 +186,16 @@ const t = copy[lang];
       <p class="mono-label">Quarkus extension · Open source</p>
       <h3>{featuredProject.name}</h3>
       {goblinStats && (
-        <ul class="repo-stats" aria-label={lang === 'en' ? 'Repository facts' : 'Le dépôt en bref'}>
+        <ul class="repo-stats" aria-label={lang === 'en' ? 'Repository facts' : 'Le dépôt en bref'}>
           {goblinStats.latestRelease && (
             <li>
               <strong>v{goblinStats.latestRelease.replace(/^v/, '')}</strong>
               {goblinStats.releasedAt && (
-                <span>{lang === 'en' ? 'released' : 'publiée le'} {formatDate(goblinStats.releasedAt, lang)}</span>
+                <span>{lang === 'en' ? 'released' : 'publiée le'} {formatDate(goblinStats.releasedAt, lang)}</span>
               )}
             </li>
           )}
-          <li><strong>Quarkiverse</strong><span>{lang === 'en' ? 'official extension hub' : 'hub officiel des extensions'}</span></li>
+          <li><strong>Quarkiverse</strong><span>{lang === 'en' ? 'official extension hub' : 'hub officiel des extensions'}</span></li>
           {goblinStats.stars >= STAR_DISPLAY_THRESHOLD && (
             <li><strong>★ {goblinStats.stars}</strong><span>GitHub</span></li>
           )}
@@ -216,18 +216,18 @@ const t = copy[lang];
       <div class="feature__actions">
         {featuredProject.quickStart && (
           <a class="button button--primary" href={featuredProject.quickStart} target="_blank" rel="noopener">
-            {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
+            {t.tryGoblin} <Icon name="arrow-up-right" size={16} />
           </a>
         )}
         <a class="button button--ghost" href={demoHref}><Icon name="play" size={14} /> {t.watchDemo}</a>
       </div>
       <div class="link-row">
         <a href={featuredProject.repository} target="_blank" rel="noopener">
-          {strings.repository} <Icon name="arrow-up-right" size={14} />
+          {strings.repository} <Icon name="arrow-up-right" size={14} />
         </a>
         {featuredProject.documentation && (
           <a href={featuredProject.documentation} target="_blank" rel="noopener">
-            {strings.documentation} <Icon name="arrow-up-right" size={14} />
+            {strings.documentation} <Icon name="arrow-up-right" size={14} />
           </a>
         )}
         <a href={withBase(projectPath(lang, featuredProject.slug))}>
@@ -365,8 +365,8 @@ const t = copy[lang];
         {t.contactCta} <Icon name="arrow-right" size={16} />
       </a>
       <div class="contact-band__links">
-        <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">{t.linkedin} <Icon name="arrow-up-right" size={13} /></a>
-        <a href="https://github.com/ErwanLT" target="_blank" rel="noopener">{t.github} <Icon name="arrow-up-right" size={13} /></a>
+        <a href="https://www.linkedin.com/in/erwan-le-tutour/" target="_blank" rel="noopener">{t.linkedin} <Icon name="arrow-up-right" size={13} /></a>
+        <a href="https://github.com/ErwanLT" target="_blank" rel="noopener">{t.github} <Icon name="arrow-up-right" size={13} /></a>
       </div>
     </div>
   </div>

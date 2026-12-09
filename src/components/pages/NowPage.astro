@@ -21,7 +21,7 @@ const ageDays = Math.floor((Date.now() - new Date(`${nowUpdatedAt}T12:00:00Z`).g
 const stale = ageDays > NOW_STALE_AFTER_DAYS;
 const currentRole = roles.find((role) => role.end === null);
 const goblin = projects.find((project) => project.slug === 'quarkus-goblin');
-const goblinStats = goblin ? await repoStats(goblin.repository) : null;
+const goblinStats = goblin ? await repoStats(goblin.repository) : null;
 const latest = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
 
 const copy = {
@@ -44,9 +44,9 @@ const copy = {
   fr: {
     eyebrow: 'Maintenant',
     title: 'Ce qui m’occupe en ce moment.',
-    lede: 'Une page « now », dans l’esprit de nownownow.com : pas une biographie, simplement ce qui prend mon temps et mon attention en ce moment.',
+    lede: 'Une page « now », dans l’esprit de nownownow.com : pas une biographie, simplement ce qui prend mon temps et mon attention en ce moment.',
     updated: 'Mis à jour le',
-    stale: `Cette page n’a pas été mise à jour depuis plus de ${Math.round(NOW_STALE_AFTER_DAYS / 30)} mois : une partie n’est peut-être plus vraie.`,
+    stale: `Cette page n’a pas été mise à jour depuis plus de ${Math.round(NOW_STALE_AFTER_DAYS / 30)} mois : une partie n’est peut-être plus vraie.`,
     snapshot: 'En un coup d’œil',
     day: 'Au quotidien',
     release: 'Dernière version de Goblin',
@@ -61,7 +61,7 @@ const copy = {
 
 const t = copy[lang];
 const linkFor = (entry: (typeof nowEntries)[number]) =>
-  entry.link?.project ? withBase(projectPath(lang, entry.link.project)) : entry.link?.route ? withBase(route(entry.link.route, lang)) : null;
+  entry.link?.project ? withBase(projectPath(lang, entry.link.project)) : entry.link?.route ? withBase(route(entry.link.route, lang)) : null;
 ---
 
 <PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang}>
@@ -101,7 +101,7 @@ const linkFor = (entry: (typeof nowEntries)[number]) =>
       {currentRole && (
         <div>
           <dt>{t.day}</dt>
-          <dd>{currentRole.title[lang]} · {currentRole.employer}{currentRole.client ? `, ${currentRole.client}` : ''}</dd>
+          <dd>{currentRole.title[lang]} · {currentRole.employer}{currentRole.client ? `, ${currentRole.client}` : ''}</dd>
         </div>
       )}
       {goblinStats?.latestRelease && (
@@ -128,7 +128,7 @@ const linkFor = (entry: (typeof nowEntries)[number]) =>
         <a href={withRef(article.url)} target="_blank" rel="noopener">
           <span class="mono-label">{article.platform} · {formatDate(article.publishedAt, lang)}</span>
           <span class="now-articles__title">{article.title}</span>
-          <Icon name="arrow-up-right" size={16} />
+          <Icon name="arrow-up-right" size={16} />
         </a>
       </li>
     ))}
