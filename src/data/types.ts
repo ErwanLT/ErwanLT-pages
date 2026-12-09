@@ -42,6 +42,15 @@ export interface ProjectVideo {
   title: string;
 }
 
+/** A screenshot or animation of the project, served from public/. */
+export interface ProjectImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: Localized;
+  caption: Localized;
+}
+
 /** Third-party coverage of a project: “they talk about it”. */
 export interface ProjectMention {
   title: string;
@@ -69,6 +78,8 @@ export interface Project {
   quickStart?: string;
   legacyRepository?: string;
   videos?: ProjectVideo[];
+  /** The first image is shown large; the others as a grid. */
+  gallery?: ProjectImage[];
   mentions?: ProjectMention[];
   technologies: string[];
   sections: ProjectSection[];

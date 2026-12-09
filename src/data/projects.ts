@@ -26,6 +26,54 @@ export const projects: Project[] = [
       { lang: 'fr', youtubeId: 'w8k4nZndldg', title: 'Quarkus Goblin : le guide complet du chaos engineering pour Quarkus' },
       { lang: 'en', youtubeId: 'm1r9_GVlTNs', title: 'Quarkus Goblin: The Complete Guide to Chaos Engineering for Quarkus' },
     ],
+    gallery: [
+      {
+        src: '/images/goblin/demo.webp',
+        width: 960,
+        height: 600,
+        alt: {
+          en: 'Animation: latency then an exception are switched on from the Goblin Dev UI; the endpoint retries, @Fallback answers, and every assault appears in the history.',
+          fr: 'Animation : latence puis exception activées depuis la Dev UI de Goblin ; l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
+        },
+        caption: {
+          en: 'Latency, then an exception, switched on from the Dev UI: the endpoint retries, @Fallback answers, and every assault shows up in the history.',
+          fr: 'Latence, puis exception, activées depuis la Dev UI : l’endpoint réessaie, @Fallback répond, et chaque assaut apparaît dans l’historique.',
+        },
+      },
+      {
+        src: '/images/goblin/dev-ui-dashboard.webp',
+        width: 1200,
+        height: 934,
+        alt: {
+          en: 'Goblin chaos dashboard in the Quarkus Dev UI: activation, level, auto-off and the chaos layers (database, messaging, service, outbound HTTP, inbound REST).',
+          fr: 'Tableau de bord de Goblin dans la Dev UI de Quarkus : activation, niveau, auto-off et couches de chaos (base de données, messaging, service, HTTP sortant, REST entrant).',
+        },
+        caption: { en: 'The chaos dashboard, in the Quarkus Dev UI.', fr: 'Le tableau de bord du chaos, dans la Dev UI de Quarkus.' },
+      },
+      {
+        src: '/images/goblin/dev-ui-history.webp',
+        width: 1200,
+        height: 658,
+        alt: {
+          en: 'Goblin assault history: each injected latency or exception with its time, method, type, duration and active configuration.',
+          fr: 'Historique des assauts de Goblin : chaque latence ou exception injectée avec son heure, sa méthode, son type, sa durée et la configuration active.',
+        },
+        caption: { en: 'Every assault is recorded, filterable and exportable as Markdown.', fr: 'Chaque assaut est historisé, filtrable et exportable en Markdown.' },
+      },
+      {
+        src: '/images/goblin/grafana-taverne.webp',
+        width: 1200,
+        height: 1088,
+        alt: {
+          en: 'Grafana dashboard of the demo tavern under chaos: assaults per type and layer, injected latency, responses by status and fallbacks served.',
+          fr: 'Dashboard Grafana de la taverne de démonstration sous le chaos : assauts par type et par couche, latence injectée, réponses par statut et replis servis.',
+        },
+        caption: {
+          en: 'With the metrics module, in Grafana: the demo tavern under assault, and its fallbacks taking over.',
+          fr: 'Avec le module de métriques, dans Grafana : la taverne de démonstration sous les assauts, et ses replis qui prennent le relais.',
+        },
+      },
+    ],
     mentions: [
       {
         title: 'Quarkus Goblin: Learn Chaos Engineering on One REST Call',

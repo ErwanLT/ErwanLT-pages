@@ -3350,3 +3350,59 @@ main {
 .video-alt a {
   color: var(--accent);
 }
+
+/* Project page: screenshots -------------------------------------------------- */
+
+.project-gallery {
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.project-gallery h2 {
+  font-size: 1.55rem;
+}
+
+.shot {
+  margin: 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.shot--lead {
+  max-width: 960px;
+  margin-top: 1.4rem;
+}
+
+.shot figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  align-items: start;
+}
+
+.shot-grid img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top left;
+  transition: border-color 0.2s ease;
+}
+
+.shot-grid a:hover img,
+.shot-grid a:focus-visible img {
+  border-color: var(--accent);
+}

@@ -22,7 +22,8 @@ const allVideos = project.videos ?? [];
 const sameLang = allVideos.filter((video) => video.lang === lang);
 const videos = sameLang.length > 0 ? sameLang : allVideos;
 const otherVideos = sameLang.length > 0 ? allVideos.filter((video) => video.lang !== lang) : [];
-const mentions = project.mentions ?? [];
+const mentions = project.mentions ?? [];
+const [leadImage, ...otherImages] = project.gallery ?? [];
 
 const copy = {
   en: {
@@ -36,6 +37,9 @@ const copy = {
     videoLang: { en: 'English version', fr: 'French version' },
     play: 'Play the video',
     alsoIn: { en: 'Also available in English:', fr: 'Also available in French:' },
+    galleryEyebrow: 'Screenshots',
+    galleryTitle: 'What it looks like',
+    enlarge: 'Open full size',
     mentionsEyebrow: 'Coverage',
     mentionsTitle: 'What others say about it',
     readOn: 'Read on',
@@ -52,6 +56,9 @@ const copy = {
     videoLang: { en: 'Version anglaise', fr: 'Version française' },
     play: 'Lancer la vidéo',
     alsoIn: { en: 'Aussi disponible en anglais :', fr: 'Aussi disponible en français :' },
+    galleryEyebrow: 'Captures',
+    galleryTitle: 'À quoi ça ressemble',
+    enlarge: 'Ouvrir en grand',
     mentionsEyebrow: 'Ils en parlent',
     mentionsTitle: 'Ce qu’en disent les autres',
     readOn: 'Lire sur',
@@ -154,6 +161,31 @@ const jsonLd = {
             </a>
           </p>
         ))}
+      </section>
+    )
+  }
+
+  {
+    leadImage && (
+      <section class="project-gallery" aria-labelledby="gallery-title">
+        <p class="eyebrow">{t.galleryEyebrow}</p>
+        <h2 id="gallery-title">{t.galleryTitle}</h2>
+        <figure class="shot shot--lead">
+          <img src={withBase(leadImage.src)} alt={leadImage.alt[lang]} width={leadImage.width} height={leadImage.height} loading="lazy" decoding="async" />
+          <figcaption>{leadImage.caption[lang]}</figcaption>
+        </figure>
+        {otherImages.length > 0 && (
+          <div class="shot-grid">
+            {otherImages.map((image) => (
+              <figure class="shot">
+                <a href={withBase(image.src)} target="_blank" rel="noopener" aria-label={`${t.enlarge} : ${image.caption[lang]}`}>
+                  <img src={withBase(image.src)} alt={image.alt[lang]} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                </a>
+                <figcaption>{image.caption[lang]}</figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
       </section>
     )
   }
