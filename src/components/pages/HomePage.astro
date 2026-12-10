@@ -27,6 +27,9 @@ const featuredArticles = featuredArticleIds
 const goblinStats = await repoStats(featuredProject.repository);
 const mention = featuredProject.mentions?.[0];
 const demoHref = withBase(`${projectPath(lang, featuredProject.slug)}#demo`);
+// The real Dev UI recording; a still screenshot for visitors who ask for reduced motion.
+const demoShot = featuredProject.gallery?.find((image) => image.src.endsWith('demo.webp'));
+const stillShot = featuredProject.gallery?.find((image) => image.src.endsWith('dev-ui-dashboard.webp'));
 
 const copy = {
   en: {
@@ -50,11 +53,6 @@ const copy = {
       'Development mode only. A production build that carries it fails.',
     ],
     viewCase: 'Read the project page',
-    panelTitle: 'goblin · dev mode',
-    panelBadge: 'dev only',
-    panelRows: ['Latency', 'Exceptions', 'HTTP status', 'Dependency degradation'],
-    panelFooter: 'Never in production',
-    panelCaption: 'An illustration of the fault layers, not a live console.',
     projectsEyebrow: '02 — Selected projects',
     projectsTitle: 'Other ways I explore the stack.',
     writingEyebrow: '03 — Selected writing',
@@ -98,11 +96,6 @@ const copy = {
       'Mode développement uniquement. Un build de production qui le contient échoue.',
     ],
     viewCase: 'Lire la page du projet',
-    panelTitle: 'goblin · mode dev',
-    panelBadge: 'dev only',
-    panelRows: ['Latence', 'Exceptions', 'Statut HTTP', 'Dégradation de dépendances'],
-    panelFooter: 'Jamais en production',
-    panelCaption: 'Une illustration des couches de panne, pas une console active.',
     projectsEyebrow: '02 — Projets sélectionnés',
     projectsTitle: 'D’autres façons d’explorer la stack.',
     writingEyebrow: '03 — Articles sélectionnés',
@@ -236,27 +229,17 @@ const t = copy[lang];
       </div>
     </div>
 
-    <figure class="fault-panel">
-      <div class="fault-panel__head">
-        <span class="fault-panel__lights" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="mono-label">{t.panelTitle}</span>
-        <span class="badge badge--danger">{t.panelBadge}</span>
-      </div>
-      <ul class="fault-panel__rows">
-        {t.panelRows.map((row, index) => (
-          <li>
-            <span class="fault-panel__number">{String(index + 1).padStart(2, '0')}</span>
-            <span>{row}</span>
-            <span class="switch" aria-hidden="true"><i></i></span>
-          </li>
-        ))}
-      </ul>
-      <div class="fault-panel__foot">
-        <span>{t.panelFooter}</span>
-        <span class="fault-panel__scope" aria-hidden="true">HTTP_IN · SERVICE · HTTP_OUT</span>
-      </div>
-      <figcaption>{t.panelCaption}</figcaption>
-    </figure>
+    {demoShot && (
+      <figure class="feature-shot">
+        <a href={demoHref} aria-label={t.watchDemo}>
+          <picture>
+            {stillShot && <source media="(prefers-reduced-motion: reduce)" srcset={withBase(stillShot.src)} width={stillShot.width} height={stillShot.height} />}
+            <img src={withBase(demoShot.src)} alt={demoShot.alt[lang]} width={demoShot.width} height={demoShot.height} loading="lazy" decoding="async" />
+          </picture>
+        </a>
+        <figcaption>{demoShot.caption[lang]}</figcaption>
+      </figure>
+    )}
   </div>
 </section>
 
