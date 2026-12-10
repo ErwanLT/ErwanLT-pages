@@ -1,6 +1,6 @@
 ---
-import { withRef } from '../consts';
-import { formatDate } from '../data/i18n';
+import { withBase } from '../consts';
+import { formatDate, talkPath } from '../data/i18n';
 import type { Lang } from '../data/types';
 import { stageAppearances, stageStats } from '../data/talks';
 import Icon from './Icon.astro';
@@ -17,7 +17,6 @@ const label =
   lang === 'en'
     ? `On stage · ${events} events${upcoming > 0 ? ` + ${upcoming} upcoming` : ''}`
     : `Déjà sur scène · ${events} événements${upcoming > 0 ? ` + ${upcoming} à venir` : ''}`;
-const videoLabel = lang === 'en' ? 'watch the recording' : 'voir la vidéo';
 
 const groups: { year: string; items: typeof stageAppearances }[] = [];
 for (const appearance of stageAppearances) {
@@ -39,19 +38,13 @@ for (const appearance of stageAppearances) {
             <ul class="stage-strip__list">
               {group.items.map((appearance) => (
                 <li>
-                  {appearance.url ? (
-                    <a
-                      href={withRef(appearance.url)}
-                      target="_blank"
-                      rel="noopener"
-                      title={`${appearance.talk.title[lang]}${appearance.date ? ` · ${formatDate(appearance.date, lang)}` : ''} — ${videoLabel}`}
-                    >
-                      {appearance.event}
-                      <Icon name="arrow-up-right" size={12} />
-                    </a>
-                  ) : (
-                    <span title={appearance.talk.title[lang]}>{appearance.event}</span>
-                  )}
+                  <a
+                    href={withBase(talkPath(lang, appearance.talk.id))}
+                    title={`${appearance.talk.title[lang]}${appearance.date ? ` · ${formatDate(appearance.date, lang)}` : ''}`}
+                  >
+                    {appearance.event}
+                    {appearance.url && /youtu\.?be/.test(appearance.url) && <Icon name="play" size={11} />}
+                  </a>
                 </li>
               ))}
             </ul>

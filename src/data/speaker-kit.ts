@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { SITE, absoluteUrl } from '../consts';
 import { sfeirArticleCount } from './articles';
-import { formatDate } from './i18n';
+import { formatDate, projectPath, talkPath } from './i18n';
 import { createPdf, pdfColors as colors } from './pdf';
 import { profiles } from './profiles';
 import { projects } from './projects';
@@ -53,6 +53,8 @@ const copy = {
     upcoming: 'upcoming',
     recordings: 'Recordings',
     links: 'Links',
+    talkPage: 'Talk page',
+    slides: 'Slides (PDF)',
     projects: 'Selected projects',
     contact: 'Contact',
     contactBody: 'For a talk proposal, a technical collaboration or a chat about Java and open source, LinkedIn is the fastest way to reach me.',
@@ -89,6 +91,8 @@ const copy = {
     upcoming: 'à venir',
     recordings: 'Captations',
     links: 'Liens',
+    talkPage: 'Page du talk',
+    slides: 'Slides (PDF)',
     projects: 'Projets sélectionnés',
     contact: 'Contact',
     contactBody: 'Pour une proposition de conférence, une collaboration technique ou un échange autour de Java et de l’open source, LinkedIn est le moyen le plus rapide de me joindre.',
@@ -234,7 +238,11 @@ export async function renderSpeakerKit(lang: Lang): Promise<Buffer> {
       t.recordings,
       references.filter((ref) => ref.url && RECORDING_HOSTS.test(ref.url)).map((ref) => ({ label: ref.label, url: ref.url })),
     );
-    linkLine(t.links, (talk.links ?? []).map((link) => ({ label: link.label[lang], url: link.url })));
+    linkLine(t.links, [
+      { label: t.talkPage, url: absoluteUrl(talkPath(lang, talk.id)) },
+      ...(talk.slidesUrl ? [{ label: t.slides, url: talk.slidesUrl }] : []),
+      ...(talk.links ?? []).map((link) => ({ label: link.label[lang], url: link.url })),
+    ]);
   });
 
   // Projects -------------------------------------------------------------------
@@ -251,7 +259,7 @@ export async function renderSpeakerKit(lang: Lang): Promise<Buffer> {
       linkLine(t.links, [
         { label: 'GitHub', url: project.repository },
         ...(project.documentation ? [{ label: 'Documentation', url: project.documentation }] : []),
-        { label: lang === 'en' ? 'Project page' : 'Page du projet', url: absoluteUrl(`/${lang}/${lang === 'en' ? 'projects' : 'projets'}/${project.slug}/`) },
+        { label: lang === 'en' ? 'Project page' : 'Page du projet', url: absoluteUrl(projectPath(lang, project.slug)) },
       ]);
     });
 

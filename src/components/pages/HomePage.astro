@@ -1,7 +1,7 @@
 ---
 import { coverThumb, withBase, withRef } from '../../consts';
 import { featuredArticleIds, articleById, categoryLabel } from '../../data/articles';
-import { formatDate, projectPath, route, ui } from '../../data/i18n';
+import { formatDate, projectPath, route, talkPath, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
 import { repoStats, STAR_DISPLAY_THRESHOLD } from '../../data/github';
 import { talks } from '../../data/talks';
@@ -10,7 +10,6 @@ import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import ProjectCard from '../ProjectCard.astro';
 import SectionHeading from '../SectionHeading.astro';
-import StageStats from '../StageStats.astro';
 import StageStrip from '../StageStrip.astro';
 
 interface Props {
@@ -317,7 +316,6 @@ const t = copy[lang];
     <p class="eyebrow">{t.speakingEyebrow}</p>
     <h2 class="split-section__title">{t.speakingTitle}</h2>
     <p class="split-section__body">{t.speakingBody}</p>
-    <StageStats lang={lang} class="speaking-proof" />
     <StageStrip lang={lang} />
     <a class="button button--primary" href={withBase(route('contact', lang))}>
       {t.proposeTalk} <Icon name="arrow-right" size={16} />
@@ -331,7 +329,7 @@ const t = copy[lang];
       <li>
         <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
         <span class="topic-list__title">
-          {talk.title[lang]}
+          <a href={withBase(talkPath(lang, talk.id))}>{talk.title[lang]}</a>
           {talk.status === 'delivered' && (
             <span class="badge badge--delivered">{strings.delivered}</span>
           )}
