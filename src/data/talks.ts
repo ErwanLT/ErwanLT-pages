@@ -93,6 +93,56 @@ export const talks: Talk[] = [
       en: 'Check, from the development loop, that your resilience mechanisms really hold: inject a chosen failure, watch how the system behaves, compare it with what you expected, and fix. With a live demo proving, in five minutes, that a `@Timeout` and its `@Fallback` work.',
       fr: 'Vérifier, dès la boucle de développement, que vos mécanismes de résilience tiennent réellement : injecter une panne choisie, observer le comportement du système, comparer avec l’attendu et corriger. Avec en démonstration la preuve, en 5 minutes, qu’un `@Timeout` et son `@Fallback` fonctionnent.',
     },
+    outline: {
+      en: [
+        { label: 'The awkward question: have you ever seen your `@Fallback` fire?' },
+        {
+          label: 'Chaos engineering',
+          children: [
+            { label: 'What it is, its benefits and its limits' },
+            { label: 'Four steps: inject, observe, compare, fix' },
+          ],
+        },
+        { label: 'The gap in Quarkus: resilience that is declared but never tested locally' },
+        {
+          label: 'Quarkus Goblin',
+          children: [
+            { label: 'The promise: zero lines of code changed, zero chaos artefact in production' },
+            { label: 'The architecture: injection on incoming requests, on responses and on outgoing calls' },
+            { label: 'The arsenal: performance and stability, corruption and contract' },
+            { label: 'Assault profiles: SLOW_FAILURE, INTERMITTENT, TIMEOUT…' },
+            { label: 'Controlling the blast radius: share of requests, packages, annotations' },
+          ],
+        },
+        { label: 'The Dev UI: drive the chaos, keep a record of every assault and export a report' },
+        { label: 'Demo: prove in five minutes that a `@Timeout` holds' },
+        { label: 'Wrapping up: a resilience mechanism is proven, not declared' },
+      ],
+      fr: [
+        { label: 'La question qui fâche : votre `@Fallback`, l’avez-vous déjà vu se déclencher ?' },
+        {
+          label: 'Le chaos engineering',
+          children: [
+            { label: 'Définition, avantages et limites' },
+            { label: 'Quatre temps : injecter, observer, comparer, corriger' },
+          ],
+        },
+        { label: 'Le trou dans la raquette de Quarkus : une résilience déclarée, jamais éprouvée en local' },
+        {
+          label: 'Quarkus Goblin',
+          children: [
+            { label: 'La promesse : zéro ligne de code modifiée, zéro artefact de chaos en production' },
+            { label: 'L’architecture : injection en entrée, sur la réponse et sur les appels sortants' },
+            { label: 'L’arsenal : performance et stabilité, corruption et contrat' },
+            { label: 'Les profils d’assaut : SLOW_FAILURE, INTERMITTENT, TIMEOUT…' },
+            { label: 'Le contrôle du rayon d’action : pourcentage de requêtes, packages, annotations' },
+          ],
+        },
+        { label: 'La Dev UI : piloter, garder la trace des assauts et exporter un rapport' },
+        { label: 'Démo : prouver en 5 minutes qu’un `@Timeout` tient' },
+        { label: 'Pour finir : un mécanisme de résilience se prouve, il ne se déclare pas' },
+      ],
+    },
     slidesUrl: 'https://github.com/ErwanLT/talks/blob/main/back/goblin/Goblin.pdf',
     source: 'https://github.com/ErwanLT/talks/tree/main/back/goblin',
     relatedArticles: ['goblin-chaos', 'goblin-tavern', 'goblin-horde'],

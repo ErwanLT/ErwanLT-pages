@@ -1,4 +1,5 @@
 ---
+import { inlineCode } from '../data/i18n';
 import type { TalkOutlineItem } from '../data/types';
 
 interface Props {
@@ -13,7 +14,7 @@ const List = ordered ? 'ol' : 'ul';
 <List class:list={[{ 'talk-outline': ordered }]}>
   {items.map((entry) => (
     <li>
-      {entry.label}
+      <Fragment set:html={inlineCode(entry.label)} />
       {entry.children && <Astro.self items={entry.children} />}
     </li>
   ))}
