@@ -1,5 +1,17 @@
 import type { Article, Category } from './types';
 import vaultArticles from './vault-articles.json';
+import englishExcerptsJson from './excerpts-en.json';
+
+/** English translations of the vault excerpts, keyed by slug. */
+const englishExcerpts = englishExcerptsJson as Record<string, { fr: string; en: string }>;
+
+/** The sync script already normalises excerpts; this keeps older JSON safe. */
+const plainExcerpt = (value: string) =>
+  value
+    .replace(/\\n/g, ' ')
+    .replace(/<[^>]*>?/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 export const categories: Category[] = [
   {
@@ -63,8 +75,8 @@ const curatedArticles: Article[] = [
     categories: ['ai-emerging'],
     tags: ['AI', 'Music', 'Spotify', 'Suno'],
     summary: {
-      en: 'After making a song with Suno, a closer look at three medieval tavern “artists” on Spotify shows how AI-made music can hide in plain sight, with uneven disclosure across platforms.',
-      fr: "Après avoir généré une chanson avec Suno, enquête sur trois « artistes » de taverne médiévale sur Spotify : comment la musique faite avec l'IA se glisse dans nos playlists, avec une transparence inégale selon les plateformes.",
+      en: 'A medieval-tavern playlist, three unknown bands, and a question I can no longer shake: who is really singing? A small investigation by a listener who uses AI himself to make music.',
+      fr: "Une playlist de tavernes médiévales, trois groupes inconnus, et une question que je n'arrive plus à chasser : qui chante vraiment ? Petite enquête d'un auditeur qui utilise lui-même l'IA pour faire de la musique.",
     },
   },
   {
@@ -79,8 +91,8 @@ const curatedArticles: Article[] = [
     categories: ['java-backend', 'quarkus-open-source'],
     tags: ['Java', 'Quarkus', 'REST', 'HTTP'],
     summary: {
-      en: 'The tavern sends a courier to call a remote REST API with Quarkus REST Client — and, as usual, the interesting part is what happens when the road is blocked.',
-      fr: 'La taverne envoie un coursier consommer une API REST avec le REST Client de Quarkus — et, comme toujours, l’intérêt est dans ce qui se passe quand la route est bloquée.',
+      en: 'At The Falling Whale tavern, Brune takes to the road to query a REST API. A look at how Quarkus REST Client simplifies HTTP calls, configuration, error handling and testing.',
+      fr: 'À la taverne The Falling Whale, Brune prend la route pour interroger une API REST. Découvrez comment Quarkus REST Client simplifie les appels HTTP, la configuration, la gestion des erreurs et les tests.',
     },
   },
   {
@@ -95,8 +107,8 @@ const curatedArticles: Article[] = [
     categories: ['java-backend', 'quarkus-open-source'],
     tags: ['Java', 'Quarkus', 'GraalVM', 'Native'],
     summary: {
-      en: 'What changes when the tavern leaves the JVM and becomes a native executable: build, startup, constraints and the trade-offs of GraalVM.',
-      fr: 'Ce qui change quand la taverne quitte la JVM pour devenir un exécutable natif : build, démarrage, contraintes et compromis de GraalVM.',
+      en: 'JVM or native binary? Compiling a Quarkus application with GraalVM, understanding the closed-world assumption, getting past its three traps (reflection, resources, build-time initialisation) and measuring what you really gain.',
+      fr: "JVM ou binaire natif ? Compiler une application Quarkus avec GraalVM, comprendre l'hypothèse du monde fermé, déjouer ses trois pièges (réflexion, ressources, initialisation au build) et mesurer ce qu'on gagne vraiment.",
     },
   },
   {
@@ -111,8 +123,8 @@ const curatedArticles: Article[] = [
     categories: ['ai-emerging'],
     tags: ['AI', 'Philosophy', 'Cognition'],
     summary: {
-      en: 'A philosophical detour through machine consciousness: what we mean when we say a model “thinks”, and why the question is more useful than the answer.',
-      fr: 'Un détour philosophique par la conscience des machines : ce que l’on veut dire quand un modèle « pense », et pourquoi la question est plus utile que la réponse.',
+      en: 'What if an artificial intelligence declared “I think, therefore I am” — what could we possibly answer? From Descartes to Ghost in the Shell, via Turing and geek culture, a look at what distinguishes thought, consciousness and existence.',
+      fr: 'Et si une intelligence artificielle affirmait « Je pense, donc je suis », que serions-nous en mesure de lui répondre ? De Descartes à Ghost in the Shell, en passant par Turing et la culture geek, explorons ce qui distingue la pensée, la conscience et l’existence.',
     },
   },
   {
@@ -128,8 +140,8 @@ const curatedArticles: Article[] = [
     tags: ['AI', 'Computing history', 'Automata'],
     featured: true,
     summary: {
-      en: 'Before neural networks, the Mechanical Turk amazed Europe with a chess-playing automaton. The trick was older than the algorithm: a human was hiding inside.',
-      fr: 'Avant les réseaux de neurones, le Turc mécanique fascinait l’Europe avec un automate joueur d’échecs. La supercherie précédait l’algorithme : un humain se cachait à l’intérieur.',
+      en: 'Kempelen’s Turk played chess like no one else, but its only machine was the cabinet. From Vienna in 1770 to the shutdown of Mechanical Turk, a look back at an illusion that never really went away: behind the AI, there is always someone.',
+      fr: 'Le Turc de Kempelen jouait aux échecs comme personne, mais n’avait de machine que le meuble. De Vienne en 1770 à la fermeture de Mechanical Turk, retour sur une illusion qui n’a jamais disparu : derrière l’IA, il y a toujours quelqu’un.',
     },
   },
   {
@@ -146,8 +158,8 @@ const curatedArticles: Article[] = [
     tags: ['AI', 'Video games', 'Creative work'],
     englishUrl: MEDIUM_GTA,
     summary: {
-      en: 'Every street, sign and passer-by in Vice City was designed by someone. As generative AI enters game production, what is actually at stake?',
-      fr: 'Chaque rue, chaque enseigne et chaque passant de Vice City a été conçu par quelqu’un. À l’heure où l’IA générative entre dans la production de jeux, qu’est-ce qui se joue vraiment ?',
+      en: 'Rockstar builds Vice City street by street while generative AI promises whole worlds from a single sentence. What if the real luxury of tomorrow’s video games is human work?',
+      fr: "Rockstar construit Vice City rue par rue pendant que l'IA générative promet des mondes entiers en une phrase. Et si le vrai luxe du jeu vidéo de demain, c'était le travail humain ?",
     },
   },
   {
@@ -163,8 +175,8 @@ const curatedArticles: Article[] = [
     tags: ['Quarkus', 'Goblin', 'Resilience', 'AI agents'],
     featured: true,
     summary: {
-      en: 'Goblin 0.4 hands the chaos to an AI agent through Dev MCP: a playbook, a resilience inventory and a strict permission model. The goblin strikes, the entity concludes, the developer decides.',
-      fr: 'Goblin 0.4 confie le chaos à un agent IA via Dev MCP : un playbook, un inventaire de résilience et un modèle d’autorisation strict. Le gobelin frappe, l’entité conclut, le développeur décide.',
+      en: 'What if an AI ran the chaos? With Goblin 0.4.0 and Dev MCP, hand the horde to an autonomous agent. Thanks to the playbook and the RESILIENCE.md file, the AI tests your Quarkus defences and analyses the failures. The goblin strikes, the entity concludes, the developer decides!',
+      fr: "Et si une IA pilotait le chaos ? Avec Goblin 0.4.0 et Dev MCP, confiez la horde à un agent autonome. Grâce au carnet d'ordres et au fichier RESILIENCE.md, l'IA éprouve vos défenses Quarkus et analyse les pannes. Le gobelin frappe, l'entité conclut, le développeur décide !",
     },
   },
   {
@@ -179,8 +191,8 @@ const curatedArticles: Article[] = [
     categories: ['resilience-testing', 'quarkus-open-source'],
     tags: ['Quarkus', 'Goblin', 'Chaos engineering', 'Fault Tolerance'],
     summary: {
-      en: 'A guided tour of Quarkus Goblin in The Falling Whale: inject latency and failures, watch Fault Tolerance react, and keep the experiment under control.',
-      fr: 'Une visite guidée de Quarkus Goblin dans The Falling Whale : injecter latence et pannes, observer la réaction de Fault Tolerance et garder l’expérience sous contrôle.',
+      en: 'A @Timeout in the code has never proved that it actually fires. Tonight we unleash Quarkus Goblin in The Falling Whale tavern and, with metrics, traces and logs, look at what our defences are really worth.',
+      fr: "Un @Timeout dans le code n'a jamais prouvé qu'il se déclenche. Cette nuit, on lâche Quarkus Goblin dans la taverne de The Falling Whale, et on regarde, métriques, traces et logs à l'appui, ce que valent vraiment nos défenses.",
     },
   },
   {
@@ -195,8 +207,8 @@ const curatedArticles: Article[] = [
     categories: ['java-backend', 'architecture-design'],
     tags: ['Java', 'Quarkus', 'JasperReports', 'PDF'],
     summary: {
-      en: 'Generating printable tickets and invoices from a Quarkus service, with reusable templates and a clear separation between data and layout.',
-      fr: 'Générer des tickets et factures imprimables depuis un service Quarkus, avec des modèles réutilisables et une séparation nette entre données et mise en page.',
+      en: 'At The Falling Whale tavern, orders pile up and customers want their invoices. With JasperReports and Quarkus, let’s turn that chaos into receipts, PDFs and Excel exports, without losing the thread between Java data and layout.',
+      fr: 'À la taverne The Falling Whale, les commandes s’accumulent et les clients réclament leurs factures. Avec JasperReports et Quarkus, transformons ce chaos en tickets, PDF et exports Excel, sans perdre le fil entre données Java et mise en page.',
     },
   },
   {
@@ -211,8 +223,8 @@ const curatedArticles: Article[] = [
     categories: ['resilience-testing', 'architecture-design'],
     tags: ['Messaging', 'Retry', 'Dead Letter Queue', 'Resilience'],
     summary: {
-      en: 'When a message keeps failing, retrying forever is not resilience. A practical look at retries, dead-letter queues and the decisions behind them.',
-      fr: 'Quand un message échoue encore et encore, réessayer sans fin n’est pas de la résilience. Retour pratique sur les retries, les dead-letter queues et les décisions qu’ils imposent.',
+      en: 'When a raven comes back empty-handed, should you release it or isolate it? A look at how Quarkus handles unruly messages with Retry and the Dead Letter Queue, absorbing temporary errors without blocking the whole aviary.',
+      fr: "Quand un corbeau revient bredouille, faut-il le relâcher ou l'isoler ? Découvrez comment Quarkus gère les messages récalcitrants avec le Retry et la Dead Letter Queue, pour absorber les erreurs temporaires sans bloquer toute la volière.",
     },
   },
   {
@@ -229,8 +241,8 @@ const curatedArticles: Article[] = [
     featured: true,
     englishUrl: MEDIUM_GOBLIN,
     summary: {
-      en: 'Why I built a chaos engineering extension for Quarkus, what it injects, and the safety boundary that matters most: development mode only, never production.',
-      fr: 'Pourquoi j’ai créé une extension de chaos engineering pour Quarkus, ce qu’elle injecte et la frontière de sécurité qui compte le plus : le mode développement uniquement, jamais la production.',
+      en: 'So what is this brand-new Quarkus extension, only just released and still in preview?',
+      fr: "Mais c'est quoi cette nouvelle extension Quarkus tout juste sortie et encore en phase de preview ?",
     },
   },
   {
@@ -245,8 +257,8 @@ const curatedArticles: Article[] = [
     categories: ['resilience-testing', 'architecture-design'],
     tags: ['Quarkus', 'Resilience', 'Observability', 'Operations'],
     summary: {
-      en: 'Beyond annotations: timeouts, fallbacks, observability and incident response assembled into a practical operational resilience manual.',
-      fr: 'Au-delà des annotations : timeouts, replis, observabilité et gestion d’incident réunis dans un manuel pratique de résilience opérationnelle.',
+      en: 'Midnight, and The Falling Whale’s kitchen is on fire! Don’t panic: this practical guide puts Quarkus to the test against chaos. Graceful shutdown, probes, timeouts and robust transactions… a look at how to master operational resilience and save your service in the middle of the flames.',
+      fr: 'Minuit, la cuisine de The Falling Whale prend feu ! Pas de panique : ce guide pratique met Quarkus à l’épreuve du chaos. Arrêt gracieux, sondes, timeouts et transactions robustes... découvrez comment maîtriser la résilience opérationnelle pour sauver votre service au milieu des flammes.',
     },
   },
   {
@@ -261,8 +273,8 @@ const curatedArticles: Article[] = [
     categories: ['ai-emerging', 'computing-history'],
     tags: ['AI', 'Evolution', 'Computing history'],
     summary: {
-      en: 'What Darwin’s mechanism of selection can — and cannot — tell us about the way models are trained, selected and retired.',
-      fr: 'Ce que le mécanisme de sélection de Darwin peut — et ne peut pas — nous dire sur la manière dont les modèles sont entraînés, sélectionnés et retirés.',
+      en: 'Genetic algorithms, AlphaEvolve, model collapse: what Darwin teaches us about AI, and why our models owe more to the farm pigeon than to the wild species.',
+      fr: "Algorithmes génétiques, AlphaEvolve, model collapse : ce que Darwin nous apprend sur l'IA, et pourquoi nos modèles tiennent plus du pigeon d'élevage que de l'espèce sauvage.",
     },
   },
   {
@@ -277,8 +289,8 @@ const curatedArticles: Article[] = [
     categories: ['ai-emerging'],
     tags: ['AI', 'Research', 'Personal essay'],
     summary: {
-      en: 'A personal experiment with AI as a research assistant: transcribing, cross-checking and challenging family history without delegating the judgement.',
-      fr: 'Une expérience personnelle de l’IA comme assistante de recherche : transcrire, recouper et questionner l’histoire familiale sans déléguer le jugement.',
+      en: 'Illegible handwritten records, archives destroyed by war: how I use AI to help me trace my genealogy, without ever letting it replace archival evidence.',
+      fr: "Actes manuscrits illisibles, archives détruites par la guerre : comment j'utilise l'IA pour m'aider à remonter ma généalogie, sans jamais lui laisser remplacer la preuve archivistique.",
     },
   },
   {
@@ -293,8 +305,8 @@ const curatedArticles: Article[] = [
     categories: ['product-practice', 'architecture-design'],
     tags: ['Product', 'PDLC', 'Engineering practice'],
     summary: {
-      en: 'A plain-language definition of the product development lifecycle, from discovery to retirement, and why the boundaries between stages matter.',
-      fr: 'Une définition claire du cycle de vie de développement produit, de la découverte à la fin de vie, et pourquoi les frontières entre les étapes comptent.',
+      en: 'The PDLC (Product Delivery Life Cycle) turns a need into a usable product. From the discovery phase to continuous learning through user feedback, a look at why a product is never finished, and what sets it apart from the SDLC.',
+      fr: "Le PDLC (Product Delivery Life Cycle) transforme un besoin en un produit utilisable. De la phase de discovery à l'apprentissage continu via les retours utilisateurs, découvrez pourquoi un produit n'est jamais terminé, et ce qui le distingue du SDLC.",
     },
   },
   {
@@ -309,8 +321,8 @@ const curatedArticles: Article[] = [
     categories: ['ai-emerging'],
     tags: ['AI', 'Literature', 'Language models'],
     summary: {
-      en: 'What happens when a language model stops answering like a manual and starts writing like a reader: style, ambiguity and the limits of literary evaluation.',
-      fr: 'Que se passe-t-il quand un modèle de langage cesse de répondre comme un manuel et se met à écrire comme un lecteur : style, ambiguïté et limites de l’évaluation littéraire.',
+      en: 'What if Claude’s model names told us more than a simple product range? From Haiku to Sonnet, from Opus to Fable and Mythos, Anthropic seems to draw on centuries of poetry and literature: a naming scheme where AI finally meets art and storytelling.',
+      fr: 'Et si les noms de Claude racontaient plus qu’une simple gamme de modèles ? De Haiku à Sonnet, d’Opus à Fable et Mythos, Anthropic semble puiser dans des siècles de poésie et de littérature. Une nomenclature où l’IA croise finalement l’art et le récit.',
     },
   },
   {
@@ -372,7 +384,10 @@ const fromVault: Article[] = vaultArticles
     publishedAt: entry.publishedAt,
     categories: entry.categories,
     tags: entry.tags,
-    summary: { en: entry.excerpt, fr: entry.excerpt },
+    summary: {
+      en: englishExcerpts[entry.slug]?.en ?? plainExcerpt(entry.excerpt),
+      fr: plainExcerpt(entry.excerpt),
+    },
     coverImage: entry.coverImage,
   }));
 

@@ -16,7 +16,17 @@ import { fileURLToPath } from 'node:url';
 
 const VAULT = process.env.VAULT_PATH ?? join(homedir(), 'Documents', 'Obsidian Vault');
 const OUT = fileURLToPath(new URL('../src/data/vault-articles.json', import.meta.url));
+const EN_TRANSLATIONS = fileURLToPath(new URL('../src/data/excerpts-en.json', import.meta.url));
 const EXCERPT_MAX = 220;
+
+/** Excerpts are shown as one line of plain text: drop stray HTML and literal `\n`. */
+function plainText(value) {
+  return value
+    .replace(/\\n/g, ' ')
+    .replace(/<[^>]*>?/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
 async function* markdownFiles(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -108,7 +118,9 @@ for await (const file of markdownFiles(VAULT)) {
   const folder = relative(VAULT, file).split(sep).slice(0, -1).join('/');
   const tags = Array.isArray(data.tags) ? data.tags : [];
   const coverImage = data.banner || undefined;
-  const slug = data.sfeir_slug || url.replace(/\/$/, '').split('/').pop();
+  // `sfeir_slug` can be an empty list or a single-element list in the vault.
+  const rawSlug = Array.isArray(data.sfeir_slug) ? data.sfeir_slug[0] : data.sfeir_slug;
+  const slug = rawSlug || url.replace(/\/$/, '').split('/').pop();
   if (!coverImage) missingCover.push(slug);
   articles.push({
     slug,
@@ -118,7 +130,7 @@ for await (const file of markdownFiles(VAULT)) {
     coverImage,
     tags: tags.map((tag) => tag.replace(/-/g, ' ')),
     categories: categoriesFor(folder, tags),
-    excerpt: data.excerpt || excerpt(body),
+    excerpt: plainText(data.excerpt || excerpt(body)),
   });
 }
 
@@ -128,4 +140,33 @@ console.log(`${articles.length} published articles written to ${relative(process
 if (missingCover.length > 0) {
   console.warn(`Warning: ${missingCover.length} article(s) without cover image (banner):`);
   for (const slug of missingCover) console.warn(` - ${slug}`);
+}
+
+// English summaries live in src/data/excerpts-en.json. They are hand-maintained,
+// so flag entries that need work after a vault update. Curated articles carry
+// their bilingual summary in articles.ts, so they are skipped here.
+try {
+  const articlesSource = await readFile(fileURLToPath(new URL('../src/data/articles.ts', import.meta.url)), 'utf8');
+  const curated = new Set(
+    [...articlesSource.matchAll(/url: '([^']+)'/g)].map((match) =>
+      match[1].replace(/\/$/, '').split('/').pop().toLowerCase(),
+    ),
+  );
+  const translations = JSON.parse(await readFile(EN_TRANSLATIONS, 'utf8'));
+  const missing = [];
+  const stale = [];
+  for (const article of articles) {
+    const urlSlug = article.url.replace(/\/$/, '').split('/').pop().toLowerCase();
+    if (curated.has(article.slug.toLowerCase()) || curated.has(urlSlug)) continue;
+    const entry = translations[article.slug];
+    if (!entry?.en) missing.push(article.slug);
+    else if (entry.fr !== article.excerpt) stale.push(article.slug);
+  }
+  if (missing.length > 0 || stale.length > 0) {
+    console.warn(`${missing.length} excerpt(s) without English summary, ${stale.length} with an outdated one:`);
+    for (const slug of missing) console.warn(` - missing: ${slug}`);
+    for (const slug of stale) console.warn(` - stale:   ${slug}`);
+  }
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
 }

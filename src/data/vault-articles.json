@@ -12,6 +12,25 @@
     "excerpt": "Une playlist de tavernes médiévales, trois groupes inconnus, et une question que je n'arrive plus à chasser : qui chante vraiment ? Petite enquête d'un auditeur qui utilise lui-même l'IA pour faire de la musique."
   },
   {
+    "slug": "le-coursier-de-la-taverne-consommer-une-api-rest-avec-le-rest-client-de-quarkus",
+    "title": "Le coursier de la taverne : consommer une API REST avec le REST Client de Quarkus",
+    "url": "https://www.sfeir.dev/back/le-coursier-de-la-taverne-consommer-une-api-rest-avec-le-rest-client-de-quarkus/",
+    "publishedAt": "2026-12-03",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "REST",
+      "MicroProfile"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "architecture-design",
+      "java-backend"
+    ],
+    "excerpt": "À la taverne The Falling Whale, Brune prend la route pour interroger une API REST. Découvrez comment Quarkus REST Client simplifie les appels HTTP, la configuration, la gestion des erreurs et les tests."
+  },
+  {
     "slug": "le-barde-fige-dans-la-pierre-quarkus-natif",
     "title": "Le barde figé dans la pierre : compiler Quarkus en natif avec GraalVM",
     "url": "https://www.sfeir.dev/back/le-barde-fige-dans-la-pierre-quarkus-natif/",
@@ -46,7 +65,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Le 30 septembre 2026, Amazon a fermé Mechanical Turk. Après vingt et un ans de service, la plateforme où des milliers de personnes accomplissaient à la chaîne de petites tâches que les ordinateurs ne savaient pas faire…"
+    "excerpt": "Le Turc de Kempelen jouait aux échecs comme personne, mais n’avait de machine que le meuble. De Vienne en 1770 à la fermeture de Mechanical Turk, retour sur une illusion qui n’a jamais disparu : derrière l’IA, il y a toujours quelqu’un."
   },
   {
     "slug": "gta-vi-sera-t-il-le-dernier-jeu-video-cree-par-des-humains",
@@ -67,6 +86,28 @@
     "excerpt": "Rockstar construit Vice City rue par rue pendant que l'IA générative promet des mondes entiers en une phrase. Et si le vrai luxe du jeu vidéo de demain, c'était le travail humain ?"
   },
   {
+    "slug": "la-horde-attendre-le-goblin-dans-la-taverne-des-gobelins-pilotes-par-une-entite-superieure",
+    "title": "La horde : des gobelins pilotés par une entité supérieure",
+    "url": "https://www.sfeir.dev/back/la-horde-attendre-le-goblin-dans-la-taverne-des-gobelins-pilotes-par-une-entite-superieure/",
+    "publishedAt": "2026-11-13",
+    "tags": [
+      "Back",
+      "Java",
+      "quarkus",
+      "goblin",
+      "open source",
+      "chaos",
+      "Chaos Engineering",
+      "Resilience"
+    ],
+    "categories": [
+      "quarkus-open-source",
+      "resilience-testing",
+      "java-backend"
+    ],
+    "excerpt": "Et si une IA pilotait le chaos ? Avec Goblin 0.4.0 et Dev MCP, confiez la horde à un agent autonome. Grâce au carnet d'ordres et au fichier RESILIENCE.md, l'IA éprouve vos défenses Quarkus et analyse les pannes. Le gobelin frappe, l'entité conclut, le développeur décide !"
+  },
+  {
     "slug": "limprimerie-de-la-taverne-tickets-et-factures-avec-jasperreports-et-quarkus",
     "title": "L'imprimerie de la taverne : tickets et factures avec JasperReports et Quarkus",
     "url": "https://www.sfeir.dev/back/limprimerie-de-la-taverne-tickets-et-factures-avec-jasperreports-et-quarkus/",
@@ -83,7 +124,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Il est 22h passées, à The Falling Whale. À la Table du Dragon, un nain repousse sa chope vide et plisse les yeux devant l'addition que Brunehilde vient de griffonner au charbon sur un bout d'écorce : \"Quarante-cinq…"
+    "excerpt": "À la taverne The Falling Whale, les commandes s’accumulent et les clients réclament leurs factures. Avec JasperReports et Quarkus, transformons ce chaos en tickets, PDF et exports Excel, sans perdre le fil entre données Java et mise en page."
   },
   {
     "slug": "le-filet-de-secours-de-la-voliere-retry-et-dead-letter-queue",
@@ -101,7 +142,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La Taverne \"The Falling Whale\" a désormais sa volière en place."
+    "excerpt": "Quand un corbeau revient bredouille, faut-il le relâcher ou l'isoler ? Découvrez comment Quarkus gère les messages récalcitrants avec le Retry et la Dead Letter Queue, pour absorber les erreurs temporaires sans bloquer toute la volière."
   },
   {
     "slug": "quarkus-goblin-le-chaos-arrive-dans-quarkus",
@@ -123,7 +164,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Et puis il y a ceux qui finissent par s'imposer progressivement, article après article, talk après talk, expérimentation après expérimentation, jusqu'au jour où l'on réalise qu'ils étaient en réalité la conséquence…"
+    "excerpt": "Mais c'est quoi cette nouvelle extension Quarkus tout juste sortie et encore en phase de preview ?"
   },
   {
     "slug": "la-taverne-en-flammes-un-manuel-de-resilience-operationnelle-pour-quarkus",
@@ -143,10 +184,10 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Minuit passé, la cuisine de la taverne prend feu. Le tavernier ne peut pas fermer boutique sur le champ : il reste trois tournées en cours dans la salle commune, un corbeau qui vient de partir livrer une commande, une…"
+    "excerpt": "Minuit, la cuisine de The Falling Whale prend feu ! Pas de panique : ce guide pratique met Quarkus à l’épreuve du chaos. Arrêt gracieux, sondes, timeouts et transactions robustes... découvrez comment maîtriser la résilience opérationnelle pour sauver votre service au milieu des flammes."
   },
   {
-    "slug": [],
+    "slug": "darwin-ia-selection-artificielle-des-machines",
     "title": "Darwin et l'IA : la sélection artificielle des machines",
     "url": "https://www.sfeir.dev/ia/darwin-ia-selection-artificielle-des-machines/",
     "publishedAt": "2026-10-14",
@@ -163,7 +204,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Le mécanisme que Charles Darwin y décrit tient en quelques lignes. Les individus varient. Certaines variations aident à survivre et à se reproduire dans un milieu donné. Elles se transmettent. On répète l'opération sur…"
+    "excerpt": "Algorithmes génétiques, AlphaEvolve, model collapse : ce que Darwin nous apprend sur l'IA, et pourquoi nos modèles tiennent plus du pigeon d'élevage que de l'espèce sauvage."
   },
   {
     "slug": "ia-et-genealogie-comment-lia-ma-aide-a-remonter-le-fil-de-ma-genealogie",
@@ -180,7 +221,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "La généalogie commence toujours de la même façon : quelques noms, quelques dates, des souvenirs transmis par la famille. On cherche un acte, puis un autre, on remonte une génération, puis deux, et un jour un nom…"
+    "excerpt": "Actes manuscrits illisibles, archives détruites par la guerre : comment j'utilise l'IA pour m'aider à remonter ma généalogie, sans jamais lui laisser remplacer la preuve archivistique."
   },
   {
     "slug": "quest-ce-que-le-pdlc",
@@ -199,7 +240,7 @@
       "product-practice",
       "definitions"
     ],
-    "excerpt": "Une idée peut sembler excellente sur le papier. Mais entre cette idée et son arrivée entre les mains d'un utilisateur, il y a tout un parcours."
+    "excerpt": "Le PDLC (Product Delivery Life Cycle) transforme un besoin en un produit utilisable. De la phase de discovery à l'apprentissage continu via les retours utilisateurs, découvrez pourquoi un produit n'est jamais terminé, et ce qui le distingue du SDLC."
   },
   {
     "slug": "claude-quand-les-modeles-dia-parlent-le-langage-de-la-litterature",
@@ -215,7 +256,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Au premier abord, ça ressemble à une nomenclature marketing comme une autre. Comme chez beaucoup de fournisseurs d'IA, on distingue plusieurs modèles, plusieurs générations, plusieurs niveaux de puissance. Rien de très…"
+    "excerpt": "Et si les noms de Claude racontaient plus qu’une simple gamme de modèles ? De Haiku à Sonnet, d’Opus à Fable et Mythos, Anthropic semble puiser dans des siècles de poésie et de littérature. Une nomenclature où l’IA croise finalement l’art et le récit."
   },
   {
     "slug": "la-voliere-aux-corbeaux-messagers-introduction-a-kafka-dans-quarkus",
@@ -233,7 +274,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La Taverne \"The Falling Whale\" a connu son lot d'aventures. Le serveur au comptoir répond aux requêtes des clients depuis un bon moment, et le commis de course sait désormais filer chercher un stock de houblon en…"
+    "excerpt": "Kafka débarque à la Taverne The Falling Whale ! Découvrez comment Quarkus permet de faire circuler des messages de façon asynchrone grâce aux producers, topics, partitions et consumers, avec une volière de corbeaux pour tout comprendre."
   },
   {
     "slug": "le-dernier-developpeur",
@@ -248,7 +289,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Si vous lisez ce document, c'est que quelqu'un sait encore lire.</pre><p style=\"box-sizing: border-box; margin: 1.1em 0px; color: rgb(230, 227, 220); font-family: Spectral, Georgia, serif; font-size: 19px; font-style…"
+    "excerpt": "Si vous lisez ces lignes, c'est que quelqu'un sait encore lire le code. Les autres ont préféré demander aux machines de l'écrire. Ce document explique pourquoi il est déjà trop tard."
   },
   {
     "slug": "google-est-mort-vive-google",
@@ -263,7 +304,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Il serait même assez risqué de parier sur sa disparition. Google reste l'un des principaux points d'entrée vers le Web et son moteur de recherche continue d'être utilisé quotidiennement par des milliards de personnes."
+    "excerpt": "Du SEO au GEO, quand les moteurs de recherche entrent sur le terrain de chasse des LLMs"
   },
   {
     "slug": "quarkus-la-forge-aux-extensions",
@@ -280,7 +321,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "The Falling Whale dort encore quand le tavernier soulève la trappe. Personne, en des années de service au comptoir, n'avait remarqué cette latte de bois plus sombre que les autres, ni le courant d'air froid qui en…"
+    "excerpt": "Jusqu’ici, la Taverne utilisait la magie de Quarkus. Cette fois, le tavernier descend dans la forge pour créer sa propre extension : runtime, deployment, BuildStep, Dev UI… et surtout les pièges silencieux qui peuvent transformer une relique parfaitement forgée en artefact muet."
   },
   {
     "slug": "la-taverne-graphql-maitriser-les-arts-avances-du-comptoir",
@@ -298,7 +339,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "L'antenne de la guilde parle désormais couramment GraphQL, avec ou sans interface typesafe."
+    "excerpt": "La taverne se remplit, et le comptoir doit apprendre à tenir la cadence. Pagination par offset ou curseur, directives et résolution du problème N+1 : trois techniques pour garder une API GraphQL rapide, lisible et prête à accueillir toujours plus d’aventuriers."
   },
   {
     "slug": "la-taverne-graphql-un-royaume-de-tavernes",
@@ -316,7 +357,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Aujourd'hui, deux guildes distinctes se partagent le travail. L'une tient le grand registre des aventuriers : qui ils sont, leur classe, leur niveau, l'état de leur bourse. L'autre tient le tableau des quêtes : qui a…"
+    "excerpt": "Dans cette nouvelle escale à The Falling Whale, la taverne s'agrandit en un véritable royaume. Découvrez comment la fédération GraphQL permet à plusieurs services indépendants de parler d'une seule voix, sans révéler les frontières qui les séparent."
   },
   {
     "slug": "donnez-vie-a-vos-cli-avec-quarkus",
@@ -334,7 +375,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans l'épisode précédent, le commis rendait chacun de ses rapports en une fraction de seconde : lister des dettes, préparer une commande, purger un grimoire, tout ça tient dans quelques lignes exécutées instantanément…"
+    "excerpt": "Le commis rend toujours son rapport instantanément. Dans la vraie vie, certaines courses prennent du temps, et le tavernier mérite de savoir où il en est. C'est pourquoi il donne vie à ses CLI avec Quarkus !"
   },
   {
     "slug": "lardoise-magique-au-dessus-du-comptoir-utilisation-du-cache-dans-quarkus",
@@ -352,7 +393,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Il est 19h, à The Falling Whale. La salle commence à se remplir, et comme chaque soir, la même scène se répète : un aventurier s'accoude au comptoir et demande \"C'est quoi le menu du jour ?\". Le tavernier soupire…"
+    "excerpt": "À \\\"The Falling Whale\\\", le tavernier descend à la cave à chaque demande du menu du jour. Jusqu'à l'arrivée d'une ardoise magique. À travers cette histoire, découvrez comment Quarkus simplifie la mise en cache avec quelques annotations et améliore instantanément les performances."
   },
   {
     "slug": "le-commis-de-course-creer-une-cli-interactive-avec-quarkus",
@@ -370,7 +411,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Apprendre à un baleineau de compagnie à faire ses courses sans quitter sa chambre."
+    "excerpt": "Découvrez comment créer des applications en ligne de commande avec Quarkus et Picoli."
   },
   {
     "slug": "le-tableau-daffichage-de-la-salle-commune-sse-avec-quarkus",
@@ -389,7 +430,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "C'est très exactement le problème que le polling résout mal et que le SSE (Server-Sent Events) résout bien."
+    "excerpt": "Pourquoi demander sans cesse au tavernier s’il y a du nouveau quand le panneau peut vous prévenir lui-même ? Avec SSE, RESTEasy Reactive et Mutiny, découvrons comment diffuser des informations en temps réel dans Quarkus… et pourquoi les accents ne sont pas toujours coupables."
   },
   {
     "slug": "le-tavernier-aux-huit-bras-la-programmation-reactive-vue-depuis-le-comptoir",
@@ -407,7 +448,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "C'est exactement ce que fait un thread bloquant pendant un appel réseau, une requête base de données, ou n'importe quelle opération qui prend du temps sans consommer de CPU."
+    "excerpt": "Dans cet article, nous allons découvrir les bases de Mutiny en utilisant une métaphore simple : celle d'un tavernier capable de servir plusieurs clients sans rester bloqué devant une seule chope."
   },
   {
     "slug": "spring-boot-quarkus-et-struts-2-benchmark-comparatif-de-trois-frameworks-backend-java",
@@ -427,7 +468,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "L'écosystème Java backend a beaucoup évolué. Trois frameworks illustrent bien cette trajectoire, chacun avec son époque et sa philosophie :"
+    "excerpt": "Spring Boot, Quarkus et Struts 2 racontent chacun une époque du backend Java. Pour comparer leurs approches, j’ai reproduit la même API sur les trois frameworks et mesuré démarrage, temps de réponse, dépendances et packaging. Résultats à l’appui."
   },
   {
     "slug": "devlille-retour-sur-ledition-2026",
@@ -443,7 +484,7 @@
     "categories": [
       "events"
     ],
-    "excerpt": "Le DevLille, anciennement Devfest Lille, est un événement tech communautaire dédié à la communauté lilloise. Historiquement, l'événement était organisé dans un programme Google de grande envergure et présent un peu…"
+    "excerpt": "2 jours de conférences dans le nord, DevLille c'est l'occasion de croiser des speaker de talent et d'assister à plusieurs talks de qualité. Retour sur l'édition de 2026."
   },
   {
     "slug": "architectures-spring-boot-tour-dhorizon",
@@ -461,7 +502,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Il existe d'autres façons d'organiser un code Spring Boot, chacune avec ses propres arbitrages. Cet article fait un tour d'horizon de cinq architectures :"
+    "excerpt": "Controller, Service, Repository : l'architecture en couches règne encore sur la majorité des projets Spring Boot. Mais est-elle toujours adaptée ? De l'hexagonale au modular monolith, tour d'horizon de cinq approches architecturales, de leurs forces, de leurs limites et de leurs cas d'usage."
   },
   {
     "slug": "la-taverne-graphql-aller-plus-loin-avec-le-client-quarkus",
@@ -479,7 +520,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "L'antenne de la guilde fonctionne désormais correctement. Elle interroge la taverne principale, récupère les aventuriers, envoie les nouveaux arrivants au registre, et le tout repose sur un client typesafe généré…"
+    "excerpt": "Le client typesafe couvre la plupart des besoins GraphQL avec Quarkus, mais il ne répond pas à tous les cas. Génération automatique depuis le schéma, client dynamique, requêtes construites à la volée : explorons les outils prévus pour aller plus loin."
   },
   {
     "slug": "dans-les-coulisses-de-the-falling-whale-securite-push-et-javascript",
@@ -498,7 +539,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans une taverne bien tenue, il ne suffit pas d’avoir une belle salle et une carte lisible. Il faut aussi contrôler l’accès au comptoir, prévenir le personnel quand la salle s’agite, et savoir accrocher au mur une carte…"
+    "excerpt": "Sécurité, temps réel, WebSocket et composants JavaScript : découvrez comment intégrer Vaadin dans Quarkus pour construire une interface vivante, sécurisée et extensible, sans abandonner le confort d’une architecture Java côté serveur."
   },
   {
     "slug": "comprendre-les-annotations-dans-quarkus-guide-et-exemples",
@@ -515,7 +556,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Quarkus met aussi les annotations au cœur de l'expérience développeur. Construit sur les standards Java (CDI, JAX-RS, MicroProfile), il permet de déclarer le comportement d'une application avec un minimum de…"
+    "excerpt": "Dans Quarkus, les annotations sont au cœur de la conception des applications. Basé sur CDI, JAX-RS et MicroProfile, le framework permet de structurer son code de manière claire et déclarative. Ce guide présente les annotations essentielles et leurs usages concrets."
   },
   {
     "slug": "les-skills-donner-un-vrai-metier-a-votre-agent-ia",
@@ -532,7 +573,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Il y a quelques temps, on a posé une distinction simple sur ce média : les tools, c'est la caisse à outils de l'agent IA, et les skills, c'est son savoir-faire. Le tournevis électrique d'un côté, la compétence \"réparer…"
+    "excerpt": "Les tools permettent à un agent IA d'agir. Les skills lui apprennent à bien agir. Découvrez comment structurer un véritable savoir-faire réutilisable, versionnable et activé au bon moment, bien au-delà d'un simple prompt."
   },
   {
     "slug": "4-fonctionnalites-openapi-que-tu-ignores-et-qui-tallegeraient-serieusement-la-vie",
@@ -550,7 +591,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Partons d'un constat, une situations que beaucoup d'entre nous avons sans doute rencontré :"
+    "excerpt": "Votre Swagger UI ressemble à une jungle d'endpoints ? Versions d'API qui cohabitent, routes techniques exposées, documentation difficile à parcourir… Découvrez quatre fonctionnalités OpenAPI qui rendent votre documentation plus claire et plus professionnelle."
   },
   {
     "slug": "stop-au-code-redondant-clean-architecture-ddd-et-genericite-appliques-au-crud",
@@ -568,7 +609,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans beaucoup de projets Java Spring Boot, une impression revient rapidement : on écrit toujours la même chose. Un controller par entité, un service presque identique, des DTOs qui se répètent, une couche repository qui…"
+    "excerpt": "Controllers CRUD dupliqués, services répétitifs, logique dispersée : beaucoup de projets Java finissent par écrire le même code en boucle. Voyons comment la Clean Architecture, le DDD et la généricité permettent de réduire cette répétition sans sacrifier le métier."
   },
   {
     "slug": "la-taverne-graphql-consommer-une-api-graphql-avec-quarkus",
@@ -586,7 +627,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Notre taverne GraphQL fonctionne désormais parfaitement. Les aventuriers consultent les quêtes disponibles, les nouveaux arrivants s'inscrivent au registre, et le schéma GraphQL est généré automatiquement par Quarkus à…"
+    "excerpt": "Après avoir ouvert son comptoir GraphQL, la taverne The Falling Whale apprend désormais à interroger les royaumes voisins. Avec SmallRye GraphQL Client et Quarkus, les guildes peuvent consommer Query et Mutation à distance sans écrire la moindre requête manuellement."
   },
   {
     "slug": "notebooklm-donne-une-nouvelle-dimension-a-vos-notes-et-idees",
@@ -605,7 +646,7 @@
       "ai-emerging",
       "product-practice"
     ],
-    "excerpt": "Qu'il s'agisse d'un wiki d'entreprise, d'un dossier rempli de fichiers Markdown ou d'une collection de documents PDF, nous passons souvent beaucoup de temps à produire de la connaissance... pour finalement la consulter…"
+    "excerpt": "NotebookLM transforme-t-il vraiment vos notes poussiéreuses en une ressource vivante et interactive ? J’ai testé l’outil avec l’ensemble de mes articles sur les Design Patterns en Java."
   },
   {
     "slug": "qute-le-scribe-du-donjon-pour-afficher-la-taverne-avec-quarkus",
@@ -622,7 +663,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans la salle commune, le feu crépite. Le tavernier déroule un parchemin : ce n’est pas la carte d’un donjon, mais la mise en page du menu. Chaque salle, chaque porte, chaque recoin doit s’afficher sans trembler… même…"
+    "excerpt": "Dans une taverne bien tenue, chaque parchemin compte. Avec Quarkus, Qute assemble les pages comme un scribe méticuleux : rapide, fiable et vérifié à la compilation. Découvrez comment structurer vos templates, éviter les pièges et servir des pages aussi propres qu’un registre de guilde."
   },
   {
     "slug": "decouvrir-les-tests-par-propriete-avec-java-et-jqwik",
@@ -641,7 +682,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Cependant, malgré leur puissance, les tests paramétrés possèdent la même limite que les tests unitaires classiques : les données utilisées sont toujours choisies par le développeur."
+    "excerpt": "Et si vos tests pouvaient eux-mêmes inventer de nouveaux scénarios ? Grâce aux tests par propriété, il devient possible de vérifier des règles métier sur des centaines de données générées automatiquement et de détecter des bugs que les tests classiques laissent parfois passer."
   },
   {
     "slug": "la-taverne-graphql-decouvrir-graphql-avec-quarkus",
@@ -659,7 +700,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans les auberges du royaume, les aventuriers ont tous des besoins différents."
+    "excerpt": "Dans la taverne The Falling Whale, chaque aventurier vient chercher des informations différentes. Avec GraphQL et Quarkus, découvrez comment construire une API flexible où chaque client commande exactement les données dont il a besoin."
   },
   {
     "slug": "tests-par-propriete-generateurs-custom-pour-des-donnees-realistes",
@@ -678,7 +719,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Cette approche est déjà très puissante, mais dans une application réelle nous manipulons rarement des entiers ou des chaînes isolées. Nous travaillons plutôt avec des adresses email, des dates, des utilisateurs ou…"
+    "excerpt": "Après avoir découvert les bases des tests par propriété avec jqwik, il est temps de passer à l'étape suivante : la génération de données réalistes. Emails, dates, objets métier ou utilisateurs complets, découvrez comment créer des générateurs personnalisés."
   },
   {
     "slug": "la-taverne-a-lepreuve-du-siege-tester-la-resilience-avec-gatling",
@@ -698,7 +739,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Dans l'article précédent, la taverne que nous avons développé en quarkus avait été équipée de ses premiers garde-fous : un comptoir sous contrôle, un tavernier qui retente sa chance dans les escaliers, une cuisine…"
+    "excerpt": "Quand la taverne est prise d’assaut, ce n’est plus la théorie qui parle, mais l’épreuve du feu. Avec Gatling, on mesure si elle tient vraiment : sous la pression, face au chaos, et malgré l’afflux, sans jamais rompre."
   },
   {
     "slug": "la-taverne-aux-grimoires-versionner-une-api-rest-avec-quarkus",
@@ -719,7 +760,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "À la taverne The Falling Whale, le menu a longtemps tenu sur une ardoise."
+    "excerpt": "À la Taverne “The Falling Whale”, faire évoluer le menu sans perdre les habitués devient un art. À travers une API REST Quarkus, découvrez comment versionner proprement vos contrats et servir plusieurs générations de clients sans rupture."
   },
   {
     "slug": "la-taverne-panache-persister-les-recettes-avec-quarkus",
@@ -737,7 +778,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans les caves de la taverne, tout finit toujours par se perdre si personne ne tient les registres."
+    "excerpt": "Dans la Taverne Panache, recettes et ingrédients finissent enfin rangés dans un vrai grimoire persistant. Découvrez comment utiliser Hibernate Panache avec Quarkus pour mapper des entités, écrire des repositories, gérer les transactions et exposer une API REST plus concise."
   },
   {
     "slug": "la-taverne-sous-controle-maitriser-les-flux-avec-quarkus",
@@ -756,7 +797,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Dans toute bonne taverne médiévale, il y a un moment où l’ordre vacille. Les aventuriers affluent, les chopes se tendent en rafale, la cave devient un lieu de chaos, et le pauvre tavernier tente de suivre la cadence…"
+    "excerpt": "Quand les aventuriers affluent et que les tournées s’enchaînent, même la meilleure des tavernes peut vaciller. Avec Quarkus et SmallRye Fault Tolerance, découvrez comment imposer discipline, absorber les échecs et maintenir un service digne, même sous pression."
   },
   {
     "slug": "quand-la-taverne-monte-en-charge-prometheus-grafana-et-alerting-avec-quarkus",
@@ -776,7 +817,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La taverne tourne. Les clients sont servis. Les traces racontent déjà l'histoire de chaque commande. Mais au fil de la soirée, une vérité s'impose :"
+    "excerpt": "Quand la taverne se remplit, observer ne suffit plus : il faut anticiper. Avec Prometheus, Grafana et Alertmanager, les métriques deviennent un véritable système de veille pour détecter les tensions, comprendre la charge et agir avant que le service ne vacille."
   },
   {
     "slug": "observer-la-taverne-en-pleine-effervescence-observabilite-avec-quarkus",
@@ -794,7 +835,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La taverne est pleine. Les commandes s'enchaînent. Les pièces tintent. Et pourtant, une question demeure :"
+    "excerpt": "Quand la taverne déborde d’activité, il devient vital de comprendre ce qui s’y passe sans quitter le comptoir. Métriques, traces et logs offrent une vision claire pour diagnostiquer, mesurer et garder le contrôle, même lorsque le tumulte s’installe."
   },
   {
     "slug": "cartographier-les-pieges-dun-donjon-industrialiser-la-gestion-des-erreurs-avec-quarkus",
@@ -813,7 +854,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La grande salle de la taverne est calme. Sur la table centrale, une carte du donjon est déployée."
+    "excerpt": "Dans Quarkus, la gestion des erreurs demande une approche structurée. Entre ExceptionMapper, standardisation des réponses et logique métier, découvrons comment passer d’une gestion dispersée à un système clair, robuste et véritablement industrialisé."
   },
   {
     "slug": "pourquoi-42-labsurde-reponse-a-la-grande-question-de-la-vie-de-lunivers-et-du-reste",
@@ -827,7 +868,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Douglas Adams n'est pas un auteur de science-fiction classique. Là où beaucoup de ses contemporains construisent des futurs crédibles, lui préfère démonter les mécanismes mêmes qui donnent du sens à ces récits."
+    "excerpt": "Derrière le célèbre chiffre 42 et l'absurdité de H2G2 se cache le génie de Douglas Adams. Des coulisses de Doctor Who à sa satire philosophique, découvrez comment ce maître du nonsense britannique a transformé une parodie cosmique en un code culte de la culture geek."
   },
   {
     "slug": "vulnerabilites-de-linfrastructure-dinternet-passe-present-et-futur",
@@ -843,7 +884,7 @@
       "resilience-testing",
       "computing-history"
     ],
-    "excerpt": "Internet n’est pas une abstraction : derrière les flux immatériels se cachent des câbles, des routeurs, des protocoles. C’est cette infrastructure qui, depuis les débuts d’ARPANET jusqu’aux constellations satellitaires…"
+    "excerpt": "Aujourd'hui, on célèbre les océans, leur biodiversité... et leurs 500 câbles de fibre optique. On l’oublie trop souvent, mais Internet est une créature marine : 99 % de notre trafic intercontinental transite sous l'eau, à la merci des ancres et des tensions géopolitiques..."
   },
   {
     "slug": "securiser-le-cellier-dune-taverne-avec-basic-auth-dans-quarkus",
@@ -862,7 +903,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La nuit tombe sur la taverne. Les tables se vident, les bougies vacillent, et il ne reste plus qu'un dernier problème a régler : protéger le cellier. Les roublards, voleurs et nains trop voraces rôdent. S'ils mettent la…"
+    "excerpt": "Protéger une API ne doit pas être complexe. Avec Quarkus, découvrez trois approches pour sécuriser vos endpoints en Basic Auth : utilisateurs embarqués, base JDBC ou modèle JPA. De la solution simple au système évolutif, posez les fondations d’une sécurité efficace."
   },
   {
     "slug": "skills-vs-tools-la-difference-fondamentale-dans-un-agent-ia",
@@ -881,7 +922,7 @@
       "ai-emerging",
       "definitions"
     ],
-    "excerpt": "Eh bien non Fred, justement ! Même si les deux termes sont souvent mélangés, ils ne désignent pas du tout la même chose."
+    "excerpt": "Dans le contexte des agents IA, les termes skills et tools sont souvent mélangés, mais ils désignent généralement deux niveaux différents de capacité. Venez comprendre la différence"
   },
   {
     "slug": "la-taverne-multilingue",
@@ -900,7 +941,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Ils veulent tous la même chose: être compris. Pourtant, la taverne répond toujours en français, comme si le monde entier partageait le même dialecte."
+    "excerpt": "Dans une taverne bondée, servir vite ne suffit plus : il faut comprendre chaque aventurier. À l'image d'une API moderne, notre comptoir doit parler le bon dialecte, garder des routes claires et tenir le choc. Découvrons comment allier i18n, lisibilité REST et résilience."
   },
   {
     "slug": "creer-votre-server-mcp-dans-spring-boot",
@@ -919,7 +960,7 @@
       "ai-emerging",
       "java-backend"
     ],
-    "excerpt": "Pour ceux qui lisent régulièrement notre super blog, vous êtes probablement déjà tombés sur la vignette d'un de mes très nombreux articles."
+    "excerpt": "Et si je discutait avec la référence des sites médias tech et IA sfeir.dev ? Découvrez comment mettre en place un server MCP avec Spring Boot, et à l'exploité dans des outils comme Claude desktop ou Codex."
   },
   {
     "slug": "mettre-en-place-la-documentation-openapi-dans-une-application-quarkus",
@@ -937,7 +978,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Dans cette première étape de la série sur Quarkus (qui se veut un reflet de celle sur Spring Boot, on met en place une documentation d’API REST propre et exploitable avec SmallRye OpenAPI et Swagger UI. On s’appuie sur…"
+    "excerpt": "Mettre en place une documentation d’API claire n’est plus une option. Avec Quarkus, SmallRye OpenAPI et Swagger UI, générez automatiquement une documentation exploitable et testable. Une base solide pour construire des APIs propres et durables."
   },
   {
     "slug": "syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception",
@@ -956,7 +997,7 @@
       "computing-history",
       "definitions"
     ],
-    "excerpt": "Dans les métiers intellectuels, techniques ou créatifs, la compétence ne suffit pas. Encore faut-il être capable de l’évaluer correctement. Or, cette capacité est loin d’être naturelle. Deux biais cognitifs majeurs…"
+    "excerpt": "Dans la tech comme ailleurs, la compétence et la perception de soi divergent fréquemment. Entre doute excessif et confiance mal placée, le syndrome de l’imposteur et l’effet Dunning-Kruger révèlent une même difficulté : se situer avec justesse dans des environnements complexes. Analyse."
   },
   {
     "slug": "la-taverne-nocturne-traiter-les-flux-avec-quarkus-batch",
@@ -974,7 +1015,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "La salle est pleine depuis midi. Les aventuriers ont bu, mangé, commandé des tournées entières de Dragon Stout et d'Elven IPA. Derrière le comptoir, le tavernier a encaissé les coups, servi ce qu'il pouvait, noté les…"
+    "excerpt": "Quand la taverne ferme, le vrai travail commence. À travers une analogie médiévale, découvrez comment structurer un traitement batch avec Quarkus : job, step, batchlet, scheduler… et comment séparer efficacement le temps réel du traitement différé."
   },
   {
     "slug": "meme-definition",
@@ -995,7 +1036,7 @@
       "computing-history",
       "definitions"
     ],
-    "excerpt": "Un mème (ou meme, en anglais) est un contenu culturel qui se propage rapidement sur Internet, souvent sous forme d'image, de vidéo, de phrase ou de format réutilisable. Le principe est simple : une idée reconnaissable…"
+    "excerpt": "Les mèmes sont un langage du web fondé sur l’humour et la culture partagée. Rapides et évolutifs, ils se propagent massivement et influencent désormais la communication des marques, qui cherchent à s’y intégrer sans en dénaturer les codes."
   },
   {
     "slug": "integration-de-kafka-dans-une-application-spring-boot",
@@ -1012,7 +1053,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le monde des architectures distribuées et des applications orientées événements, Apache Kafka s’est imposé comme l’une des technologies de messagerie les plus fiables et performantes. Il est particulièrement adapté…"
+    "excerpt": "Dans un monde où les applications doivent communiquer vite et bien, Kafka joue le rôle de chef d’orchestre silencieux, coordonnant des millions de messages chaque seconde. Voyons comment l’intégrer simplement avec Spring Boot"
   },
   {
     "slug": "integration-de-kafka-dans-une-application-spring-boot-allons-plus-loins",
@@ -1029,7 +1070,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans l'article précédent, nous avons vu comment intégré facilement Kafka dans une application spring boot."
+    "excerpt": "Allons plus loins dans l'exploration de Kafka en découvrant comment mettre en place un mécanisme de retry et en garantissant l'unicité des échanges."
   },
   {
     "slug": "transactional-outbox-la-piece-manquante-entre-votre-base-et-kafka",
@@ -1047,7 +1088,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans l'article précédent sur Kafka puis dans la version avancée, nous avons vu comment publier et consommer des messages de manière fiable."
+    "excerpt": "Entre base de données et Kafka, une panne suffit à créer des incohérences. Découvrez le pattern Transactional Outbox avec Spring Boot pour publier des événements fiables, éviter les messages fantômes et sécuriser vos flux en production."
   },
   {
     "slug": "frontmatter-pourquoi-lutiliser",
@@ -1065,7 +1106,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Le frontmatter est un bloc de métadonnées placé en tête d’un fichier texte (souvent Markdown), généralement encadré par des délimiteurs ---. Il sert à décrire le document : titre, dates, tags, statut, image, etc…"
+    "excerpt": "Discret mais essentiel, le frontmatter transforme un simple fichier Markdown en contenu structuré et exploitable. De la publication classique aux pipelines RAG, il organise, enrichit et rend vos données réellement utilisables par les outils modernes."
   },
   {
     "slug": "ameliorer-son-cache-spring-boot-avec-caffeine-partie-2",
@@ -1082,7 +1123,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un article précédent, nous avons vu comment mettre en place un cache en mémoire simple avec Spring Boot en utilisant uniquement le ConcurrentMapCacheManager. Cette approche est idéale pour comprendre le mécanisme…"
+    "excerpt": "Découvrez comment améliorer les performances de votre cache Spring Boot grâce à Caffeine. Gestion du TTL, limitation de taille et stratégie d’éviction LRU : passez d’un cache basique à une solution robuste et adaptée à la production."
   },
   {
     "slug": "mise-en-cache-avec-redis-dans-spring-boot-partie-3",
@@ -1099,7 +1140,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "La mise en cache est une pratique incontournable pour améliorer les performances d’une application en réduisant les accès coûteux à la base de données ou à une API externe. Dans un précédent article, nous avons exploré…"
+    "excerpt": "Redis est un cache distribué en mémoire, rapide et riche en fonctionnalités. Découvrez comment l’intégrer dans Spring Boot, ses avantages et limites, et comment l’exploiter efficacement grâce à RedisInsight."
   },
   {
     "slug": "mise-en-place-du-cache-dans-une-application-spring-boot",
@@ -1117,7 +1158,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans toute application moderne, la performance et la réactivité sont des enjeux majeurs. Les utilisateurs s’attendent à obtenir des réponses rapides, même lorsque les traitements sous-jacents sont coûteux. Le cache…"
+    "excerpt": "Découvrez comment Spring Boot permet de mettre en place un cache simple et efficace grâce aux annotations. Apprenez à accélérer vos applications, réduire les accès à la base et gérer automatiquement la mise à jour et l’invalidation des données."
   },
   {
     "slug": "agrandissons-lorchestre-avec-la-guitare",
@@ -1133,7 +1174,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans les précédents chapitres, nous avons exploré le monde du son numérique sous deux angles : d’abord l’écoute, en capturant les ondes à travers un microphone ; puis la création, en donnant forme à ces ondes grâce à un…"
+    "excerpt": "Plongeons dans l’univers de la guitare virtuelle : reliez clavier et cordes, jouez accords et notes, gérez capo, accordages et distorsion. Chaque touche devient un instrument, offrant un orchestre numérique riche et réaliste."
   },
   {
     "slug": "proteger-le-livre-de-comptes-et-le-coffre-fort-avec-jwt-dans-quarkus",
@@ -1152,7 +1193,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Les torches crépitent dans la salle du trésor. Le cellier est déjà sous clé, mais le livre de comptes et le coffre fort exigent mieux qu'une simple serrure. Ici, une clé ne suffit plus. Ce qu’il faut, c’est une preuve."
+    "excerpt": "Dans une taverne où chaque accès se mérite, la clé ne suffit plus. Avec JWT, l’identité s’efface au profit d’un jeton signé, vérifié à chaque passage. Une autre manière de penser la sécurité : plus fine, plus exigeante, et résolument moderne dans Quarkus."
   },
   {
     "slug": "gestion-des-taches-asynchrones-avec-spring-boot-et-project-reactor",
@@ -1169,7 +1210,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Cet article explore comment utiliser Spring Boot avec Project Reactor pour implémenter des traitements asynchrones et réactifs dans une application Java. Il montre comment configurer Reactor, utiliser les types Mono et…"
+    "excerpt": "Project Reactor est au cœur de la programmation réactive avec Spring Boot. Découvrez comment tirer parti de ce paradigme moderne pour gérer des flux de données asynchrones, optimiser vos appels API et manipuler les erreurs avec élégance, grâce à un exemple concret et annoté"
   },
   {
     "slug": "threads-virtuels-et-gestion-de-fichiers",
@@ -1186,7 +1227,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Depuis toujours, la gestion de la concurrence en Java repose sur les threads traditionnels du système d’exploitation. Ces derniers, bien que puissants, sont relativement coûteux en mémoire et en ressources lorsqu’il…"
+    "excerpt": "Découvrez comment exploiter les threads virtuels de Java (Project Loom) dans une application Spring Boot pour optimiser le transfert et l’organisation concurrente de fichiers via SFTP. Un guide pratique illustré, entre simplicité d’implémentation et gains en performance."
   },
   {
     "slug": "http-418-histoire-dune-blague",
@@ -1205,7 +1246,7 @@
       "computing-history",
       "product-practice"
     ],
-    "excerpt": "Certains codes HTTP signalent des erreurs. D’autres redirigent, authentifient ou confirment. Le 418, lui… raconte une blague."
+    "excerpt": "Le web a ses codes… et ses traditions. Né d’un RFC du 1er avril, le 418 “I’m a teapot” est devenu bien plus qu’une blague : un symbole de la culture ingénieur. Derrière l’absurde, une leçon sur l’élégance et l’esprit qui traversent les protocoles."
   },
   {
     "slug": "ludotheque-augmentee-un-rag-local-avec-spring-ai-ollama-et-chroma",
@@ -1225,7 +1266,7 @@
       "ai-emerging",
       "java-backend"
     ],
-    "excerpt": "J'adore les jeux de société, et la ludothèque commence à prendre une place très sérieuse à la maison."
+    "excerpt": "Et si votre ludothèque pouvait répondre aux questions de règles en langage naturel ? Dans cet article, nous construisons un pipeline RAG local avec Spring AI, Ollama et Chroma pour interroger un corpus de règles de jeux et obtenir des réponses rapides, sourcées et vérifiables."
   },
   {
     "slug": "application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience",
@@ -1245,7 +1286,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Microservices, API tierces, bases partagées, réseaux capricieux, cloud qui scale… les pannes ne sont plus l’exception. L’objectif n’est plus d’“éviter” l’incident, mais de maintenir un service acceptable même quand tout…"
+    "excerpt": "Transformez votre application Spring Boot en véritable forteresse : testez sa résilience avec Resilience4j, exposez ses failles avec Chaos Monkey et validez sa robustesse sous charge avec Gatling, pour qu’elle continue à servir même quand tout vacille."
   },
   {
     "slug": "de-la-question-naturelle-a-la-requete-jpa-tool-calling-avec-spring-ai",
@@ -1265,7 +1306,7 @@
       "ai-emerging",
       "java-backend"
     ],
-    "excerpt": "Dans Et si on intégrait LangChain dans Spring Boot ? Partie 1, nous avons branché un LLM. Dans Et si on intégrait LangChain dans Spring Boot ? Partie 2 nous avons commencé à parler de tools."
+    "excerpt": "Découvrez comment intégré un LLM dans votre application Spring Boot, et faite le interagir avec vos données"
   },
   {
     "slug": "et-si-on-integrait-langchain-dans-spring-boot-partie-1",
@@ -1286,7 +1327,7 @@
       "ai-emerging",
       "java-backend"
     ],
-    "excerpt": "Depuis l’apparition des modèles de langage de grande taille (LLM), le monde du développement logiciel vit une transformation profonde. Ces modèles — capables de comprendre et de générer du texte de manière cohérente…"
+    "excerpt": "Découvrez comment intégrer LangChain4j à une application Spring Boot pour exploiter la puissance du modèle Mistral, fleuron de l’IA française, et offrir à vos projets Java une touche d’intelligence sans renier la robustesse du framework."
   },
   {
     "slug": "et-si-on-integrait-langchain-dans-spring-boot-partie-2",
@@ -1306,7 +1347,7 @@
       "ai-emerging",
       "java-backend"
     ],
-    "excerpt": "Dans la première partie, nous avons découvert comment LangChain4j permet d’interagir avec les modèles de langage à travers une intégration manuelle et structurée dans une application Spring Boot. Aujourd’hui, nous…"
+    "excerpt": "Dans cette deuxième partie, nous allons voir comment donner de la personnalité à notre IA en lui définissant des rôles précis et comment l’enrichir avec des outils capables d’interagir avec notre logique métier, le tout avec LangChain4j et Spring Boot."
   },
   {
     "slug": "hommage-a-chuck-norris-le-dernier-commit",
@@ -1326,7 +1367,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Cette semaine, le monde de la tech ne vient pas de perdre un simple utilisateur… mais son admin root."
+    "excerpt": "Saviez-vous que Chuck Norris a écrit le noyau Linux en une seule ligne de code ? Et que c'était un commentaire ? Saluons le génie du développeur ultime, celui dont le clavier ne possède qu'une touche : victoire !"
   },
   {
     "slug": "gerer-des-requetes-dynamiques-avec-spring-boot-et-les-sealed-interfaces",
@@ -1342,7 +1383,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'API REST, il est courant de rencontrer des scénarios où un point d'entrée unique doit pouvoir accepter des charges utiles (payloads) JSON de structures différentes. Par exemple, un système de…"
+    "excerpt": "Dans cet article, nous abordons la manière de gérer plusieurs structures de requêtes au sein d’un même endpoint grâce au polymorphisme. Une approche claire et maîtrisée, fondée sur les sealed interfaces de Java et les capacités avancées de Jackson."
   },
   {
     "slug": "accelerer-son-application-spring-boot-grace-a-lasynchrone",
@@ -1359,7 +1400,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans les applications modernes, la réactivité est devenue essentielle. Qu’il s’agisse de lancer des calculs intensifs ou d’interroger des API externes, il est préférable de ne pas bloquer le fil principal. Spring Boot…"
+    "excerpt": "Rendez vos applications Spring Boot plus rapide grâce aux traitements asynchrones. Découvrez comment les mettre en place dans cet article."
   },
   {
     "slug": "integration-de-jms-dans-une-application-spring-boot",
@@ -1377,7 +1418,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le monde de l’entreprise, la communication asynchrone entre applications est essentielle pour garantir la résilience, la scalabilité et le découplage des systèmes. Les files de messages jouent ici un rôle…"
+    "excerpt": "Guide pratique pour intégrer JMS avec Spring Boot et ActiveMQ : envoyez et consommez des messages, configurez le rejeu et la Dead Letter Queue, et adoptez des pratiques fiables pour une communication asynchrone efficace."
   },
   {
     "slug": "spring-data-rest-creer-des-api-sans-controllers",
@@ -1395,7 +1436,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Créer une API REST en Spring Boot, c'est souvent une succession de contrôleurs, DTO, services, tests, documentation. C'est robuste, mais pas toujours nécessaire."
+    "excerpt": "Créer une API REST en Spring Boot implique souvent contrôleurs, services et DTO. Pourtant, Spring Data REST permet d’exposer directement les repositories sous forme d’API. Un gain de temps réel… à condition de comprendre ses forces, ses limites et les cas où l’utiliser."
   },
   {
     "slug": "touraine-tech-rencontre-avec-des-speakers",
@@ -1411,7 +1452,7 @@
     "categories": [
       "events"
     ],
-    "excerpt": "Estelle Landry est actuellement Product Manager chez Tutteo, et travaille sur l'outil Flat.io une application collaborative d’édition de partitions musicales, comparable à un Google Docs dédié à la musique."
+    "excerpt": "Rencontre avec des speakers passionnants et passionné lors de cette édition de Touraine Tech"
   },
   {
     "slug": "un-mur-de-lampes-a-lave-pour-la-securite",
@@ -1429,7 +1470,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "À la fin des années 1990, l’entreprise Silicon Graphics (SGI) imagina une approche aussi poétique qu’originale pour produire de l’aléatoire véritable : Lavarand. Plutôt que de s’appuyer uniquement sur des algorithmes…"
+    "excerpt": "Entre chaos et sécurité, cette lampe à lave virtuelle réinvente le hasard. Inspirée du mur de lave de Cloudflare, elle transforme le mouvement imprévisible de la cire numérique en source d’entropie — rappelant que le désordre, bien maîtrisé, est le plus sûr des gardiens."
   },
   {
     "slug": "elasticsearch-spring-boot-premiers-pas-partie-2",
@@ -1449,7 +1490,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le précédent article, nous avons découvert comment intégrer Elasticsearch avec Spring Boot pour profiter de ses capacités de recherche full-text. Mais dans les environnements professionnels, Elasticsearch prend…"
+    "excerpt": "Découvrez comment intégrer Spring Boot à la stack ELK pour centraliser, analyser et visualiser vos logs. De Logback à Elasticsearch, en passant par Logstash et Kibana, mettez en place une supervision complète et efficace de vos applications Java."
   },
   {
     "slug": "elasticsearch-spring-boot-premiers-pas-partie-1",
@@ -1466,7 +1507,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un monde où les utilisateurs exigent des recherches rapides et pertinentes, Elasticsearch se distingue comme une solution de choix pour la recherche full-text et l’analyse de données. Associé à Spring Boot, il…"
+    "excerpt": "Découvrez comment intégrer Elasticsearch à Spring Boot pour offrir des recherches full-text rapides et pertinentes. De la configuration aux requêtes, un guide clair pour exploiter la puissance d’Elasticsearch dans vos applications Java."
   },
   {
     "slug": "la-responsabilite-societale-des-entreprises-rse-un-role-majeur-dans-les-entreprises-modernes",
@@ -1483,7 +1524,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Dans un monde où les enjeux environnementaux, sociaux et éthiques occupent une place croissante, la Responsabilité Sociétale des Entreprises (RSE) s’impose comme un pilier incontournable pour les entreprises modernes…"
+    "excerpt": "La RSE, pilier des entreprises modernes, intègre durabilité et éthique au cœur des stratégies. Découvrez comment des initiatives comme Teamstarter, Treely et Ma Petite Planète renforcent l’engagement des collaborateurs chez SFEIR."
   },
   {
     "slug": "mise-en-place-de-querydsl-dans-une-application-spring-boot",
@@ -1501,7 +1542,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans une application d’entreprise, la gestion des données ne se limite pas à de simples opérations de création, lecture, mise à jour et suppression (CRUD). Les utilisateurs souhaitent souvent rechercher des informations…"
+    "excerpt": "Avec Spring Data JPA, chaque combinaison de filtres impose une nouvelle méthode dans le repository, menant à une explosion du code. QueryDSL apporte une alternative élégante : écrire des requêtes dynamiques, lisibles et maintenables, tout en profitant de la sécurité offerte par le typage."
   },
   {
     "slug": "integration-de-ldap-dans-une-application-spring-boot-avec-spring-security",
@@ -1519,7 +1560,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "De nombreuses applications modernes doivent gérer l’authentification des utilisateurs et leurs autorisations. Plutôt que de recréer un système interne, les entreprises centralisent souvent cette gestion via un annuaire…"
+    "excerpt": "Spring Security s’intègre naturellement avec LDAP, un standard pour la gestion des identités. Découvrez comment mettre en place une authentification LDAP dans une application Spring Boot, avec configuration, personnalisation et serveur embarqué pour les tests."
   },
   {
     "slug": "papa-dessine-moi-un-jeu-video",
@@ -1537,7 +1578,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Quand on parle de créer un jeu vidéo avec un enfant, on imagine parfois tout de suite des mondes immenses, des graphismes complexes, des moteurs sophistiqués."
+    "excerpt": "Créer un jeu vidéo peut sembler complexe. Pourtant, l’apprentissage passe par la simplicité. Avec Pong, jeu culte et intemporel, on découvre les bases du développement tout en partageant un moment entre générations. Un projet minimaliste, pédagogique et toujours efficace."
   },
   {
     "slug": "et-si-vos-prochaines-migrations-etaient-simples",
@@ -1557,7 +1598,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "La migration technique, c’est l’art de quitter le confort douillet de Java 11 pour partir à la chasse aux Virtual Threads de Java 21, en trébuchant sur chaque record de Java 17, tout en sachant pertinemment que Java 25…"
+    "excerpt": "Si pour vous, migration technique rime avec cauchemar, alors vous êtes au bon endroit pour les transformer en doux rêves."
   },
   {
     "slug": "implementation-dun-systeme-de-notifications-en-temps-reel-avec-spring-boot-et-server-sent-events",
@@ -1575,7 +1616,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Les applications modernes, qu’il s’agisse de tableaux de bord en entreprise, de plateformes e-commerce ou de systèmes de suivi en temps réel, nécessitent de fournir aux utilisateurs des informations instantanées…"
+    "excerpt": "Découvrez comment mettre en place des notifications en temps réel avec Spring Boot grâce à Server-Sent Events (SSE). Une solution simple, efficace et compatible navigateurs pour informer vos utilisateurs instantanément des changements de statut ou d’événements clés."
   },
   {
     "slug": "evolution-de-lintelligence-artificielle-un-reve-ancien-devenu-realite-technologique",
@@ -1591,7 +1632,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "L’intelligence artificielle est souvent présentée comme une révolution récente, née avec l’ordinateur moderne ou les grands modèles de langage."
+    "excerpt": "Depuis les mythes antiques jusqu’aux intelligences artificielles modernes, l’idée de créer une pensée artificielle traverse l’histoire humaine. Entre fiction, science et technologie, l’IA raconte autant notre évolution technique que notre rapport à l’intelligence et à la création."
   },
   {
     "slug": "developpement-dapplications-en-ligne-de-commande-avec-spring-shell-dans-spring-boot",
@@ -1609,7 +1650,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Les interfaces en ligne de commande (CLI) représentent depuis longtemps un outil privilégié pour piloter efficacement des applications. Dans le monde professionnel, elles servent aussi bien aux tâches d’administration…"
+    "excerpt": "Spring Shell, intégré à Spring Boot, permet de créer des applications en ligne de commande interactives, modernes et extensibles. Entre productivité, scripts automatisés et commandes enrichies, il offre un cadre robuste pour transformer une simple console en véritable outil métier."
   },
   {
     "slug": "les-profils-dans-spring-boot",
@@ -1625,7 +1666,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans toute application Spring Boot un tant soit peu sérieuse, une question finit toujours par se poser :"
+    "excerpt": "Les profils Spring Boot permettent d’adapter la configuration et le comportement d’une application selon l’environnement, sans modifier le code. Maîtriser application-xxx.properties est essentiel pour construire des applications claires, maintenables et fiables."
   },
   {
     "slug": "creons-un-synthetiseur-en-java",
@@ -1641,7 +1682,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un précédent article, nous avions exploré la capture et l’analyse du son dans un programme Java. Nous avions vu comment récupérer un signal audio via un microphone et l’afficher sous forme d’onde, ouvrant ainsi la…"
+    "excerpt": "Après avoir exploré comment traiter le son en entrée d'une application Java, il est maintenant l'heure de passer à la génération de son en sortie."
   },
   {
     "slug": "cloud-souverainete-et-droit-extraterritorial",
@@ -1657,7 +1698,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "⚠️ Avertissement Cet article a pour objectif d’éclairer les enjeux juridiques et techniques liés au cloud computing et au droit extraterritorial, notamment le CLOUD Act américain. Il ne constitue ni un avis juridique…"
+    "excerpt": "Le cloud est devenu une infrastructure centrale des économies modernes. Derrière les promesses de performance et de flexibilité, se posent des questions juridiques et stratégiques majeures, notamment autour du droit extraterritorial et du CLOUD Act."
   },
   {
     "slug": "integration-de-thymeleaf-dans-une-application-spring-boot",
@@ -1674,7 +1715,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Depuis les débuts du développement web avec Java, les développeurs se sont appuyés sur le modèle MVC (Model-View-Controller) pour structurer leurs applications. De JSP (Java Server Pages) à JSF (Java Server Faces), en…"
+    "excerpt": "Thymeleaf est un moteur de templates moderne et intuitif, parfaitement intégré à Spring Boot. Dans cet article, nous explorons son rôle dans l’architecture MVC, ses avantages, ses limites, et nous illustrons son usage par un exemple concret."
   },
   {
     "slug": "qui-est-responsable-quand-lia-contribue-le-cas-matplotlib-qui-bouscule-lopen-source",
@@ -1693,7 +1734,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Derrière cet épisode apparemment anecdotique se cache en réalité une question beaucoup plus large : comment l’open source doit-il s’adapter à l’arrivée d’agents capables de produire, défendre et diffuser du code sans…"
+    "excerpt": "Le refus d’une pull request générée par un agent IA sur Matplotlib a déclenché un échange inédit entre mainteneur humain et contributeur autonome."
   },
   {
     "slug": "gerer-les-erreurs-dans-spring-boot-ce-quil-faut-dire-et-ce-quil-faut-taire",
@@ -1710,7 +1751,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans les articles précédents, nous avons appris à ne plus mentir avec les codes HTTP, puis à structurer nos erreurs à l’aide d’un format standard grâce à la RFC 9457 et ProblemDetail."
+    "excerpt": "Structurer ses erreurs HTTP ne suffit pas. Une API mature sait expliquer les erreurs métier, taire les détails techniques et rester volontairement floue sur la sécurité. Car bien gérer les erreurs, c’est surtout savoir ce que l’on choisit de révéler… et ce qu’il vaut mieux garder pour soi."
   },
   {
     "slug": "java-26-quoi-de-neuf",
@@ -1725,7 +1766,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Java 26, dont la publication est attendue en mars 2026, continue la progression réfléchie et conservatrice du langage vers davantage de sécurité, de robustesse et de simplicité pour les développeurs."
+    "excerpt": "Java poursuit son évolution avec mesure. Cette version n’apporte pas de révolution, mais consolide des fondations essentielles : un pas de plus pour faire respecter l’immuabilité avec la JEP 500, et le nettoyage d’un héritage devenu inutile avec la JEP 504."
   },
   {
     "slug": "internationalisation-i18n-et-localisation-l10n-avec-spring-boot-comment-rendre-vos-applications-multilingues",
@@ -1744,7 +1785,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "La gestion du multilingue (ou internationalisation) est un aspect essentiel des applications modernes. Qu’il s’agisse d’une application web, d’un service backend ou d’un produit distribué à l’international, il est…"
+    "excerpt": "La gestion du multilingue est essentielle pour des applications globales. Découvrez comment Spring Boot facilite l’internationalisation et la localisation, en traduisant messages et formats de données selon la langue et la culture de chaque utilisateur."
   },
   {
     "slug": "mise-en-place-de-r2dbc-dans-une-application-spring-boot",
@@ -1761,7 +1802,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Les applications réactives gagnent du terrain : elles permettent de mieux utiliser les ressources, d’avoir un comportement plus prévisible sous forte charge et d’aligner la pile bout-à-bout (API / traitement / IO) sur…"
+    "excerpt": "Découvrez comment intégrer R2DBC dans une application Spring Boot réactive pour gérer vos données de manière fluide et non bloquante. Cet article explique les concepts, les dépendances nécessaires et un exemple concret de gestion d’entités."
   },
   {
     "slug": "resilience-applicative-avec-resilience4j-et-spring-boot",
@@ -1779,7 +1820,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Dans un monde où les applications sont de plus en plus distribuées et dépendantes de services externes, la résilience devient une qualité essentielle. Une API lente, un microservice indisponible ou une surcharge…"
+    "excerpt": "Découvrez comment rendre vos applications Spring Boot plus résilientes avec Resilience4j : circuit breaker, retry, rate limiter, bulkhead et time limiter, expliqués clairement avec des exemples concrets et des bonnes pratiques pour tolérer les pannes."
   },
   {
     "slug": "validation-spring-boot-du-standard-au-sur-mesure",
@@ -1796,7 +1837,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans l’univers Java — et plus particulièrement avec Spring Boot — la validation déclarative par annotations est une pratique ancrée dans les traditions des projets robustes et maintenables. Elle permet d’exprimer…"
+    "excerpt": "La validation des données est un pilier essentiel pour garantir la fiabilité d’une application. Avec Spring Boot, les annotations offrent un moyen simple et puissant d’assurer cette qualité. Découvrons ensemble comment les utiliser, les étendre et en tirer le meilleur parti."
   },
   {
     "slug": "vers-un-standard-des-erreurs-http",
@@ -1814,7 +1855,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un article précédent, nous avons vu comment éviter l’erreur la plus courante et la plus dangereuse : renvoyer un 200 OK accompagné d’un message d’erreur. Nous avons également mis en place une gestion d’erreurs…"
+    "excerpt": "Bien gérer les erreurs HTTP ne s’arrête pas au choix du bon code retour. Avec la RFC 9457 et ProblemDetail, Spring Boot propose aujourd’hui une approche standard, lisible et robuste pour décrire précisément les erreurs de vos API."
   },
   {
     "slug": "grokipedia-une-simple-encyclopedie",
@@ -1831,7 +1872,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "En octobre 2025 apparaît une nouvelle encyclopédie en ligne se présentant comme une alternative à Wikipedia : Grokipedia."
+    "excerpt": "Grokipedia est une encyclopédie en ligne apparue à la fin de l'années 2025, se présentant comme une alternative à Wikipedia. Elle se distingue par un fonctionnement entièrement automatisé : ses articles sont rédigés et mis à jour par une intelligence artificielle."
   },
   {
     "slug": "planifier-des-taches-avec-spring-boot-et-quartz-scheduler",
@@ -1848,7 +1889,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans les applications modernes, la gestion de tâches planifiées est une nécessité : génération de rapports quotidiens, suppression de données obsolètes, envoi de notifications régulières, etc. Spring Boot fournit une…"
+    "excerpt": "Dans une application moderne, planifier des tâches ne se limite plus à quelques annotations. Quand les besoins se complexifient, Quartz s’impose comme une solution robuste. Découvrez comment l’intégrer à Spring Boot, configurer un scheduler persistant et gérer concrètement vos jobs."
   },
   {
     "slug": "architecture-hexagonale-en-java-relier-ddd-design-patterns-et-code-concret",
@@ -1866,7 +1907,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Quand on parle de conception logicielle, on croise souvent deux mondes qui se regardent de loin :"
+    "excerpt": "Relier le métier au code sans le noyer dans la technique : voilà l’enjeu. Cet article montre comment l’architecture hexagonale en Java permet d’articuler DDD et design patterns pour construire un cœur métier clair, testable et durable."
   },
   {
     "slug": "creation-dun-systeme-de-gestion-daudit-avec-spring-boot-et-spring-data-envers",
@@ -1883,7 +1924,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un précédent article, nous avons exploré la gestion de l’évolution du schéma de base de données à l’aide d’outils tels que Flyway et Liquibase. Ce travail garantissait la cohérence et la reproductibilité des…"
+    "excerpt": "Assurez la traçabilité de vos données avec Spring Boot et Spring Data Envers. Découvrez comment auditer automatiquement vos entités, gérer l’historique des modifications et exposer une API REST pour consulter les révisions en toute simplicité."
   },
   {
     "slug": "decouverte-des-actuators-dans-spring-boot",
@@ -1899,7 +1940,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un contexte où les applications logicielles ne cessent de croître en complexité, la surveillance et la maintenance deviennent des enjeux majeurs. Déployer une application ne suffit pas : il faut pouvoir en vérifier…"
+    "excerpt": "Vous connaissez les actuators dans Spring Boot ? Si non, c'est article est fait pour vous afin de les découvrir; Si oui découvrez comment les personnaliser et créer les votre."
   },
   {
     "slug": "advent-of-code-2025",
@@ -1914,7 +1955,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Je ne vais pas revenir ici sur l'histoire de l'advent of code, un super article sur le sujet peut être trouvé juste ici :"
+    "excerpt": "L'Advent of Code, vient de se finir, il est temps de faire un tour des problèmes proposé cette année. Et pourquoi pas, mettre l'IA au défi pour voir si maintenant elle arrive à suivre ce genre de problème."
   },
   {
     "slug": "spring-modulith-du-monolith-aux-modules",
@@ -1930,7 +1971,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement Java, de nombreuses applications commencent comme des monolithes simples, mais deviennent rapidement difficiles à maintenir à mesure qu’elles grandissent. La modularisation est alors une étape clé…"
+    "excerpt": "Spring Modulith propose une approche structurée du développement monolithique, en organisant l’application en modules clairs et indépendants. Découvrons ses principes, ses avantages, et un exemple concret d’implémentation illustrant son lien naturel avec le DDD."
   },
   {
     "slug": "spring-boot-creer-votre-propre-starter",
@@ -1947,7 +1988,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Depuis son apparition en 2014, Spring Boot a changé la manière de développer des applications Java. Là où Spring Framework exigeait souvent de longues configurations XML ou Java, Spring Boot a proposé une approche «…"
+    "excerpt": "Découvrez comment créer votre propre starter Spring Boot, centraliser la configuration et fournir des services réutilisables. À travers un exemple concret, apprenez à rendre vos applications plus cohérentes, modulaires et faciles à maintenir."
   },
   {
     "slug": "spring-boot-multi-datasource",
@@ -1964,7 +2005,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Ah, Spring Boot et son autoconfiguration si pratique ! Quelques lignes dans un application.properties, une dépendance spring-boot-starter-data-jpa, et vous voilà connecté à une base de données, prêt à manipuler vos…"
+    "excerpt": "Ah, Spring Boot et son autoconfiguration magique pour une base unique… mais quand il faut gérer plusieurs bases ? Découvrez comment orchestrer plusieurs datasources, maintenir l’atomicité des transactions et structurer votre code proprement avec Spring Boot et JPA."
   },
   {
     "slug": "et-si-la-premiere-pandemie-moderne-avait-eu-lieu-dans-un-jeu-video",
@@ -1980,7 +2021,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "En 2005, un événement insoupçonné traversa les frontières du jeu vidéo pour entrer dans la littérature scientifique. Ce phénomène, connu sous le nom de Corrupted Blood Incident, mit à genoux l’un des mondes virtuels les…"
+    "excerpt": "Lorsque l’épidémie du “Corrupted Blood” frappa World of Warcraft, nul ne se doutait qu’un simple bug deviendrait un cas d’école. Entre chaos numérique, comportements imprévisibles et leçons pour la science, ce phénomène reste un jalon majeur de l’histoire du jeu."
   },
   {
     "slug": "le-product-owner-dont-vous-etes-le-heros-epopee-en-terre-corporate",
@@ -1998,7 +2039,7 @@
       "computing-history",
       "product-practice"
     ],
-    "excerpt": "Contexte : Tu es Product Owner chez MythicCorp, entreprise qui développe le produit phare FocusFish™ — une application qui permet de lancer un poisson virtuel en 3D dans l’écran de ses collègues pour attirer leur…"
+    "excerpt": "Plongez dans l’épopée la plus improbable du monde agile : un Product Owner en quête d’un MVP, d’un backlog dompté et d’un poisson virtuel lancé avec dignité. Une journée ordinaire, donc, mais version légendaire."
   },
   {
     "slug": "le-dev-dont-vous-etes-le-heros-devoxx-or-die",
@@ -2013,7 +2054,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Tu viens de poser ton sac dans le hall d’entrée du Palais des Congrès. Il est 8 h 12. Ton talk est demain à 14 h 10 en salle Rhône (1 200 places). Tu as 28 heures 58 minutes avant le jugement dernier."
+    "excerpt": "Plongez au cœur d’une aventure façon “livre dont vous êtes le héros”, mais vécue dans les couloirs de Devoxx. Entre conférences, bugs imprévus et choix cruciaux, chaque décision influence votre stress, votre énergie… et l’issue de votre journée."
   },
   {
     "slug": "boostez-votre-application-spring-boot-grace-aux-design-patterns",
@@ -2031,7 +2072,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Depuis ses débuts, Spring Boot s’est imposé comme une référence dans le monde Java pour sa capacité à simplifier la création d’applications robustes, maintenables et prêtes à l’emploi. Cependant, derrière cette…"
+    "excerpt": "Les design patterns ne sont pas des vestiges du passé : ils structurent toujours nos applications modernes. À travers un CRUD Spring Boot, découvrons comment Builder, Factory, Strategy et Proxy s’allient pour un code clair, extensible et respectueux des bonnes pratiques."
   },
   {
     "slug": "deboguer-lintuition-chronique-technique-dun-futur-ou-le-code-secrit-tout-seul",
@@ -2046,7 +2087,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "En 2030, le développement logiciel s’est transformé en profondeur. La majorité du code applicatif est désormais générée automatiquement par des modèles spécialisés, capables de produire en quelques secondes ce qui…"
+    "excerpt": "En 2030, la science-fiction sera le quotidien des équipes IT : l’IA générative aura colonisé les produits, les agents autonomes les back-offices, et on ne parlera plus de POC mais de scale. Reste une question : quel métier tech sera la rock star de 2030 ?"
   },
   {
     "slug": "le-developpement-dont-vous-etes-le-heros-chroniques-dune-journee-en-terre-agile",
@@ -2062,7 +2103,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Le réveil vibre doucement, comme un vieux gadget qui a déjà trop servi. Tu tends la main vers ton mug encore chaud : première gorgée, première étincelle."
+    "excerpt": "Plongez dans une journée en Terre Agile, où bugs imprévus, features stratégiques et dettes techniques rythment le quotidien d’un développeur. Entre choix rapides et décisions réfléchies, chaque action influence le stress, le backlog et l’état du build."
   },
   {
     "slug": "versioning-des-api-dans-spring-boot-guide-complet",
@@ -2081,7 +2122,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Le versioning des API est devenu un enjeu majeur dans l’évolution d’applications modernes. Les APIs REST assurent la communication entre services, applications front-end, mobiles ou tierces. Avec le temps, les besoins…"
+    "excerpt": "Découvrez comment mettre en place un versioning d’API propre, maintenable et évolutif avec Spring Boot. Nous explorerons les approches classiques (URL, query params, headers), les bonnes pratiques modernes ainsi que les nouveautés introduites avec Spring Framework 7 et Spring Boot 4."
   },
   {
     "slug": "junit-6-le-successeur-de-junit-5-est-la",
@@ -2098,7 +2139,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Après plus de sept ans de bons et loyaux services, JUnit 5 cède sa place à son successeur : JUnit 6, sorti officiellement le 30 septembre 2025. Une nouvelle ère s’ouvre pour le framework de test le plus utilisé dans…"
+    "excerpt": "Après huit ans de stabilité, JUnit 6 prend la relève du vénérable JUnit 5."
   },
   {
     "slug": "tutoriel-java-sound-transformer-le-son-du-microphone-en-images-temps-reel",
@@ -2114,7 +2155,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Le son dans une application n'est pas toujours qu'une simple lecture d'un fichier MP3. Et si on pouvait voir la musique ? Ou analyser les bruits ambiants captés par notre micro ? La bonne nouvelle, c'est que Java, via…"
+    "excerpt": "Vous savez capturer du son, mais savez-vous le montrer ? Plongez au cœur de l'API Java Sound et apprenez à convertir le flux de votre microphone en une visualisation graphique dynamique. Ne vous contentez plus d'entendre vos données, visualisez-les !"
   },
   {
     "slug": "les-propheties-cybernetiques-de-mary-shelley",
@@ -2137,7 +2178,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "En 1818, Mary Shelley, âgée de vingt ans à peine, publie Frankenstein ou le Prométhée moderne, roman qui allait marquer durablement l’imaginaire occidental. Derrière le mythe du savant fou et de son monstre se cache une…"
+    "excerpt": "Une lecture contemporaine de Frankenstein comme premier récit sur l’intelligence artificielle et la responsabilité de ses créateurs"
   },
   {
     "slug": "oubliez-le-vibe-coding-passez-au-sdd",
@@ -2155,7 +2196,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Dans le monde de James Bond, M définit la mission, Q fournit les gadgets, et Bond agit avec précision. Rien n’est laissé au hasard. En développement logiciel, le Specification Driven Development (SDD) suit la même…"
+    "excerpt": "M définit la mission, Q prépare les gadgets, Bond agit. En développement, le Specification Driven Development (SDD) fait pareil : tu spécifies, l’IA code. Avec des outils comme Spec Kit, les spécifications deviennent des logiciels opérationnels — rigueur de M, ingéniosité de Q, efficacité de Bond."
   },
   {
     "slug": "java-25-quelles-sont-les-nouveautes",
@@ -2171,7 +2212,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Java 25, récemment publié le 16 septembre 2025, marque une étape significative dans l’évolution du langage Java. En tant que version LTS (Long-Term Support), elle offre une stabilité et une pérennité accrues pour les…"
+    "excerpt": "Java 25 vient de sortir : découvrez les nouveautés et améliorations de cette version LTS"
   },
   {
     "slug": "spring-aop-comprendre-la-programmation-orientee-aspect-dans-spring",
@@ -2188,7 +2229,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Spring AOP (Aspect-Oriented Programming) est un module du framework Spring qui permet de modulariser des préoccupations transversales, telles que la gestion des transactions, la journalisation ou la sécurité, sans…"
+    "excerpt": "Découvrez comment Spring AOP simplifie l’intégration de fonctionnalités transversales telles que la sécurité, la journalisation ou les transactions. Un voyage au cœur d’une approche modulaire, parfaitement intégrée à l’écosystème Spring."
   },
   {
     "slug": "jug-summer-camp-2025-le-recap-complet-de-ledition-de-la-rochelle",
@@ -2210,7 +2251,7 @@
       "ai-emerging",
       "events"
     ],
-    "excerpt": "Chaque rentrée de septembre, la communauté Java se donne rendez-vous pour un moment unique : le JUG Summer Camp. L’édition 2025, qui s’est tenue ce vendredi à La Rochelle, a une fois de plus tenu ses promesses, alliant…"
+    "excerpt": "Vous avez manqué le JUG Summer Camp 2025 à La Rochelle ? sfeir.dev vous résume les conférences tech incontournables, les talks à ne pas rater, et les temps forts de l’événement. Une plongée éclairée dans l’univers Java, cloud et front-end de demain."
   },
   {
     "slug": "jodorowsky-prophete-de-lere-dataiste-la-vision-des-technoperes",
@@ -2229,7 +2270,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Le XXIᵉ siècle s’est trouvé une nouvelle religion — sans miracle, sans morale, mais avec des algorithmes : le dataïsme. Dans cette vision du monde, Laurent Darmon, directeur de l’innovation au Crédit Agricole décrit…"
+    "excerpt": "Le dataïsme érige les données en nouvelle foi. Face à cette religion sans âme, Jodorowsky, prophète visionnaire, dénonce l’oubli de l’humain dans Les Technopères et propose une révolte intérieure, entre alchimie, sagesse et refus de la machine froide."
   },
   {
     "slug": "il-etait-une-fois-spring-boot",
@@ -2246,7 +2287,7 @@
       "computing-history",
       "java-backend"
     ],
-    "excerpt": "Avant l’arrivée de Spring Boot, il y avait Spring, le framework incontournable qui a révolutionné le développement d’applications Java. Créé au début des années 2000, Spring avait une mission claire : rendre le code…"
+    "excerpt": "Salut, jeune explorateur du monde numérique ! Aujourd’hui, c’est moi, Spring Boot, qui viens te conter mon histoire, de mes débuts à aujourd’hui."
   },
   {
     "slug": "integration-deasy-rules-dans-une-application-spring-boot",
@@ -2263,7 +2304,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier est une tâche cruciale, surtout dans des domaines comme la finance où des conditions complexes doivent être validées dynamiquement. Les moteurs…"
+    "excerpt": "Découvrez comment intégrer Easy Rules dans une application Spring Boot pour gérer des règles métier avec simplicité."
   },
   {
     "slug": "demystifier-les-regex",
@@ -2281,7 +2322,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Les expressions régulières, ou regex, sont souvent perçues comme des formules cryptiques réservées aux programmeurs chevronnés. Pourtant, ces outils puissants permettent de rechercher, valider et manipuler du texte de…"
+    "excerpt": "Souvent jugées obscures, les expressions régulières sont pourtant des outils puissants pour manipuler le texte. Cet article vous propose une plongée claire et progressive dans leur histoire, leur logique et leurs usages, pour enfin dompter ces mystérieux motifs."
   },
   {
     "slug": "limiter-les-appels-a-son-api-rest-avec-bucket4j",
@@ -2301,7 +2342,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Une API REST bien conçue est comme une porte d’entrée : elle doit être accessible, mais pas grande ouverte. Trop d’appels, trop fréquents, peuvent nuire à la stabilité du service, qu’ils soient le fait d’un usage abusif…"
+    "excerpt": "Dans un monde où les API sont constamment sollicitées, savoir maîtriser le volume des requêtes devient une nécessité. Cet article propose un tour d’horizon des principales méthodes de rate limiting dans une application Spring Boot."
   },
   {
     "slug": "snake-un-classique-intemporel-a-redecouvrir-par-le-code",
@@ -2318,7 +2359,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans notre série estivale où l'on démonte les jeux de notre enfance pour les reconstruire pièce par pièce en explorant les frameworks modernes, on retrouve SNAKE !"
+    "excerpt": "Né sur les écrans monochromes des téléphones d’antan, Snake est bien plus qu’un simple jeu d’arcade : c’est une madeleine de Proust pour toute une génération. Cet article vous propose de plonger dans l’histoire fascinante du serpent numérique, puis d’explorer comment lui donner vie en Python."
   },
   {
     "slug": "tetris-un-classique-intemporel-a-redecouvrir-par-le-code",
@@ -2335,7 +2376,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans notre série estivale où l'on démonte les jeux de notre enfance pour les reconstruire pièce par pièce en explorant les frameworks modernes, on retrouve TETRIS !"
+    "excerpt": "Né en pleine Guerre froide, Tetris a su conquérir le monde grâce à la simplicité de ses mécaniques et la profondeur de son gameplay. Dans cet article, nous revenons sur son histoire fascinante et vous montrons comment lui donner vie en Java, bloc par bloc."
   },
   {
     "slug": "il-etait-une-fois-amazon",
@@ -2352,7 +2393,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Salut, jeune explorateur du monde numérique ! Aujourd’hui, c’est moi, Amazon, qui viens te conter mon histoire…"
+    "excerpt": "Du garage de Seattle à géant de la tech, découvrez l'histoire derrière l'un des A de GAFA."
   },
   {
     "slug": "gerer-et-superviser-ses-applications-avec-spring-boot-admin",
@@ -2369,7 +2410,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans un écosystème d'applications distribuées, la supervision et la gestion des services deviennent des enjeux critiques pour assurer leur performance et leur disponibilité. Spring Boot Admin est une solution…"
+    "excerpt": "La supervision des applications est cruciale dans un monde numérique. Spring Boot Admin offre une solution puissante pour gérer vos services Spring Boot. Découvrez ses atouts, ses limites et comment l’implémenter efficacement."
   },
   {
     "slug": "maitrisez-les-tests-de-charge-avec-gatling-pour-spring-boot",
@@ -2389,7 +2430,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Dans le développement d’applications web, la performance est un facteur clé pour garantir une expérience utilisateur optimale. Les applications développées avec Spring Boot, framework populaire pour sa simplicité et sa…"
+    "excerpt": "Les applications Spring Boot nécessitent des tests de performance rigoureux pour garantir leur robustesse sous charge. Découvrez comment Gatling permet de simuler des scénarios réalistes et d’optimiser vos APIs."
   },
   {
     "slug": "blocage-des-sites-pour-adultes-en-france-loi-bras-de-fer-et-explosion-des-vpn",
@@ -2408,7 +2449,7 @@
       "computing-history",
       "product-practice"
     ],
-    "excerpt": "Depuis le 4 juin 2025, la France connaît une situation inédite : trois des sites pour adultes les plus consultés du pays sont désormais inaccessibles aux internautes français."
+    "excerpt": "Depuis le 4 juin 2025, plusieurs sites pour adultes sont bloqués en France. En cause : la loi SREN sur la vérification d’âge. Entre protection des mineurs, vie privée et contournements via VPN, un nouveau front s’ouvre dans la régulation du numérique."
   },
   {
     "slug": "revolutionner-la-gestion-des-regles-metier-integrer-rulebook-dans-spring-boot",
@@ -2426,7 +2467,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier est une problématique clé pour garantir la robustesse et la flexibilité des systèmes. Les règles métier, telles que la validation des…"
+    "excerpt": "Découvrez comment intégrer RuleBook à Spring Boot pour gérer vos règles métier avec simplicité et modularité. Grâce à Spring AOP, appliquez des validations robustes dans une application de gestion de compte bancaire."
   },
   {
     "slug": "vous-revez-de-donner-un-talk-mais-nosez-pas-voici-mon-retour-dexperience",
@@ -2443,7 +2484,7 @@
       "computing-history",
       "product-practice"
     ],
-    "excerpt": "Il y a quelque temps, j'avais écrit un article sur pourquoi j'écris :"
+    "excerpt": "Donner une conférence, ce n’est pas rien — surtout la première fois. Du syndrome de l’imposteur aux répétitions, de la recherche du sujet à l’adrénaline sur scène… voici le récit de mon tout premier talk, vécu de l’intérieur."
   },
   {
     "slug": "maitrisez-vos-regles-metier-integrez-drools-dans-spring-boot",
@@ -2461,7 +2502,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'applications modernes, la gestion des règles métier complexes peut devenir un défi, surtout lorsqu'elles doivent être fréquemment mises à jour sans modifier le code source. Drools, un moteur de…"
+    "excerpt": "Découvrez comment intégrer Drools dans Spring Boot pour gérer vos règles métier avec flexibilité ! À travers un cas pratique bancaire, apprenez à configurer Drools, appliquer des règles dynamiques et booster la modularité de vos applications. Plongez dans ce guide complet pour devenir un pro !"
   },
   {
     "slug": "mise-en-place-de-hateoas-dans-spring-boot-un-guide-pratique",
@@ -2480,7 +2521,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "HATEOAS, acronyme de Hypermedia As The Engine Of Application State, est un principe clé des architectures RESTful."
+    "excerpt": "Découvrez comment HATEOAS révolutionne vos APIs REST avec Spring Boot ! Cet article vous guide pas à pas : principes, avantages, installation et exemple concret. Plongez dans le niveau 3 de Richardson et boostez la découvrabilité de vos services !"
   },
   {
     "slug": "maitrisez-votre-architecture-spring-boot-avec-archunit",
@@ -2501,7 +2542,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'applications modernes, maintenir une architecture logicielle claire et cohérente est un défi constant. Les applications Spring Boot, avec leur flexibilité et leur richesse fonctionnelle, peuvent…"
+    "excerpt": "Maîtrisez votre architecture Spring Boot avec ArchUnit ! Cette bibliothèque teste vos règles architecturales via des tests unitaires. Vérifiez que vos contrôleurs, services et repositories respectent les dépendances définies. Intégrez-la facilement et prévenez les dettes techniques dès aujourd'hui !"
   },
   {
     "slug": "generer-vos-client-dapi-a-partir-de-leur-specification-openapi",
@@ -2521,7 +2562,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Il y a de cela fort longtemps, j'avais écrit un article sur comment réussir sa migration de swagger 2 vers OpenAPI 3 :"
+    "excerpt": "Et si générer vos clients d’API devenait un jeu d’enfant ? Découvrez comment le plugin Maven openapi-generator-maven-plugin transforme vos spécifications OpenAPI en code prêt à l’emploi. Avantages, limites et cas pratique : plongez dans cet outil qui booste votre productivité !"
   },
   {
     "slug": "mapstruct-dites-adieu-au-code-repetitif",
@@ -2538,7 +2579,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'applications Java, la conversion d'objets d'un type à un autre est une tâche courante mais souvent fastidieuse. Que ce soit pour transformer des entités persistantes en objets de transfert de…"
+    "excerpt": "Marre d’écrire des mappers Java à la main ? Découvrez MapStruct, la bibliothèque qui automatise vos conversions d’objets avec élégance et performance. Plongez dans ce guide pour tout savoir : avantages, exemples pratiques et astuces pour simplifier vos projets !"
   },
   {
     "slug": "comment-personnaliser-la-banniere-dun-projet-quarkus",
@@ -2555,7 +2596,7 @@
       "quarkus-open-source",
       "java-backend"
     ],
-    "excerpt": "Il y a de cela quelque temps, nous avions pu voir comment personnaliser la bannière d'un projet Spring Boot. Ici, nous verrons comment arriver au même résultat, mais dans un projet Quarkus."
+    "excerpt": "Personnaliser son projet Quarkus dans les moindres détails, même la bannière, c'est possible ! On vous dit tout dans cet article."
   },
   {
     "slug": "votre-api-rest-est-elle-vraiment-restful",
@@ -2572,7 +2613,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Si je vous disais que la très grande majorité des API REST ne sont pas RESTful, seriez-vous surpris ?"
+    "excerpt": "Vos API ne sont pas totalement RESTful et je vous explique pourquoi. Découvrez comment passer d’une simple API sur HTTP à une véritable API RESTful, claire, efficace et conforme aux principes du web moderne."
   },
   {
     "slug": "quarkus-definition",
@@ -2590,7 +2631,7 @@
       "quarkus-open-source",
       "definitions"
     ],
-    "excerpt": "Quarkus est un framework open-source conçu pour exécuter des applications Java avec des performances optimales dans des environnements cloud et serverless. Développé par Red Hat en 2019, il se distingue par sa rapidité…"
+    "excerpt": "Mais au fait, c'est quoi Quarkus, ce petit nouveau dans l'écosystème java qui fait concurrence à Spring ? La réponse dans ce Késako !"
   },
   {
     "slug": "introduisez-du-chaos-dans-votre-application-spring-boot",
@@ -2609,7 +2650,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Mais pourquoi vouloir introduire du chaos volontairement dans mon application ? C'est sans doute la question qui vous a traversé l'esprit en lisant le titre de cet article. Et c'est ce que nous allons voir dans cet…"
+    "excerpt": "Le chaos n'est pas une menace, mais un révélateur : il expose les failles et forge la résilience. Découvrez comment Chaos Monkey met votre application Spring Boot à l'épreuve pour la rendre plus robuste que jamais."
   },
   {
     "slug": "armee-des-singes-du-chaos-definition",
@@ -2629,7 +2670,7 @@
       "resilience-testing",
       "definitions"
     ],
-    "excerpt": "Dans un monde où les systèmes informatiques sont de plus en plus distribués et complexes, garantir leur résilience est devenu un enjeu majeur. Une panne peut entraîner des pertes financières colossales, une dégradation…"
+    "excerpt": "Découvrez pourquoi introduire du chaos dans votre infrastructure, une pratique qui peut sembler contre-intuitive, peut finalement vous permettre d'être plus résilient."
   },
   {
     "slug": "securisez-vos-api-avec-spring-security-acces-par-role",
@@ -2647,7 +2688,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+    "excerpt": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et le contrôle d'accès par rôles."
   },
   {
     "slug": "migration-versioning-de-base-de-donnees-dans-une-application-spring-boot",
@@ -2665,7 +2706,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Qui n'est jamais arrivé en cours de route sur un projet et a découvert une base de données avec une quinzaine de tables, chacune avec un certain nombre de colonnes. Mais comment cette base de données en est-elle arrivée…"
+    "excerpt": "\\\"Mais comment ma base de données en-elle arrivé là ?\\\" C'est pour répondre à ce genre de question que des outils de migration et de versioning existent. Découvrez Flyway et Liquibase et comment les utiliser dans une application Spring Boot."
   },
   {
     "slug": "ddd-definition",
@@ -2683,7 +2724,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Dans le monde du développement, on entend souvent parler de DDD, mais cela peut prêter à confusion, car ce terme peut désigner deux concepts distincts :"
+    "excerpt": "DDD, deux sigles pour deux approches différentes ! L'une structure votre logiciel autour du métier, l'autre place l'expérience utilisateur au centre du développement. Découvrez leurs différences et comment les combiner pour créer des applications à la fois performantes et intuitives dans ce Késako !"
   },
   {
     "slug": "securisez-vos-api-avec-spring-security-jwt",
@@ -2701,7 +2742,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+    "excerpt": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et l'authentification par JSON Web Token."
   },
   {
     "slug": "securisez-vos-api-avec-spring-security-basic-auth",
@@ -2719,7 +2760,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Cette fois, nous allons aborder un aspect essentiel de toute API : sa sécurisation. En effet, sans mesures de sécurité adéquates, vos données peuvent être exposées à des accès non autorisés ou des attaques malveillantes."
+    "excerpt": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et l'authentification Basic Auth, une méthode simple et efficace pour débuter dans la sécurisation d'API."
   },
   {
     "slug": "il-etait-une-fois-microsoft",
@@ -2737,7 +2778,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Salut, jeune passionné d’innovation et d’algorithmes ! Aujourd’hui, c’est moi, Microsoft, qui prend le clavier. Firme légendaire, pionnière des révolutions informatiques et alchimiste des outils du quotidien, je suis là…"
+    "excerpt": "Découvrez comment Microsoft, pionnier de la tech, révolutionne le quotidien : de Windows à Xbox, en passant par l'IA avec OpenAI et GitHub Copilot. Entre innovations, gaming, et intelligence artificielle, l’entreprise façonne le futur tout en consolidant sa place de leader mondial."
   },
   {
     "slug": "elk-definition",
@@ -2753,7 +2794,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Dans le monde de l’informatique moderne, les entreprises produisent des volumes gigantesques de données log. Ces journaux, essentiels pour le suivi des systèmes, la résolution des problèmes et l’optimisation des…"
+    "excerpt": "Découvrez ce qui se cache derrière l'acronyme ELK, cette suite d'outils devenue incontournable pour analyser et visualiser vos logs applicatives."
   },
   {
     "slug": "spring-boot-graphql",
@@ -2769,7 +2810,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Apprenez à initialiser GraphQL dans une application Spring Boot. En quelques étapes, configurez votre projet avec les dépendances nécessaires et préparez-vous à explorer les avantages de GraphQL pour une gestion de…"
+    "excerpt": "Partez à l'aventure dans ce guide pas à pas dont l'objectif final est d'intégrer des API GraphQL dans des applications Spring Boot."
   },
   {
     "slug": "partie-1-mise-en-place",
@@ -2786,7 +2827,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Journal de bord du capitaine, jour 1 dans la mer des technologies modernes :"
+    "excerpt": "Apprenez à initialiser GraphQL dans une application Spring Boot. En quelques étapes, configurez votre projet avec les dépendances nécessaires et préparez-vous à explorer les avantages de GraphQL pour une gestion de données efficace et ciblée."
   },
   {
     "slug": "partie-2-le-schema",
@@ -2803,7 +2844,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Aujourd'hui, nous abordons une pierre angulaire de notre expédition : le schéma GraphQL. Cet artefact précieux établit les règles du jeu entre le client et le serveur, agissant tel un contrat qui fixe :"
+    "excerpt": "Plongez au cœur du schéma GraphQL et découvrez comment il définit la structure, les règles et la sécurité de vos données dans une API. Apprenez pourquoi ce contrat entre client et serveur est essentiel et préparez-vous à configurer votre propre schéma dans Spring Boot."
   },
   {
     "slug": "partie-3-controllers",
@@ -2820,7 +2861,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "L’heure est venue de bâtir les fondations de notre API GraphQL avec Spring Boot. Ce jour, nous allons forger nos entités Java, qui se dresseront fièrement en miroir des types définis dans notre schéma. Nous érigerons…"
+    "excerpt": "Dans cette section, nous allons donner vie à notre schéma GraphQL en créant les entités Java correspondantes. Nous mettrons en place des contrôleurs adaptés pour gérer les requêtes et mutations via les annotations de Spring for GraphQL."
   },
   {
     "slug": "partie-4-tests-unitaires",
@@ -2838,7 +2879,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Jour 4 : La mer commence à s'agiter à l'approche du Cap des bons Tests"
+    "excerpt": "Il est maintenant l'heure de tester notre API via des tests unitaires, mais comment les mettre en place dans Spring Boot ? C'est ce que nous allons voir dans cet article."
   },
   {
     "slug": "partie-5-documentation",
@@ -2856,7 +2897,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "our 5 : le vent souffle dans les voiles et nous arrivons en vue de l'île de la Documentation et de sa jumelle l'île de GraphiQL."
+    "excerpt": "Mais comment documenter mon API GraphQL ? Et surtout comment puis-je la tester via l'équivalent d'un swagger ? C'est ce que nous allons voir dans cet article."
   },
   {
     "slug": "partie-6-gestion-des-erreurs",
@@ -2873,7 +2914,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Jour 6 : bien que nous ayons tenté de le distancer, le cyclone Gestion des erreurs, est sur nous, espérons pouvoir en sortir indemne."
+    "excerpt": "Comment gérer efficacement les erreurs dans une API GraphQL avec Spring Boot ? En utilisant DataFetcherExceptionResolver, qui centralise la gestion des erreurs, et c'est ce que nous allons mettre en place dans cet article."
   },
   {
     "slug": "il-etait-une-fois-java",
@@ -2890,7 +2931,7 @@
       "computing-history",
       "java-backend"
     ],
-    "excerpt": "Bonjour, moi c’est Java : le langage, et non la danse, qui traverse les âges ! Eh oui, jeune développeur intrépide, aujourd’hui je prends la parole. Moi, Java, le vénérable mais toujours fringant langage de…"
+    "excerpt": "Java, un langage de programmation qui approche la trentaine. Vieux langage poussiéreux ou rock star qui en a encore sous le capot ?"
   },
   {
     "slug": "vidocq-un-hacker-entre-realite-et-mythe",
@@ -2907,7 +2948,7 @@
     "categories": [
       "computing-history"
     ],
-    "excerpt": "Dans le monde moderne, le terme « hacker » évoque des individus qui exploitent les systèmes informatiques pour en découvrir les failles. Mais qu’en est-il si l’on remonte dans le temps, avant même l’invention des…"
+    "excerpt": "Chaque jour de l'Avent, retrouvez une courte anecdote du monde de la tech ! Aujourd'hui, plongez dans la vie d'Eugène-François Vidocq, le criminel repenti devenu pionnier de la police moderne. Entre déguisements, manipulations et innovations, son histoire rappelle celle des hackers d’aujourd’hui !"
   },
   {
     "slug": "papa-je-veux-un-pokedex-partie-3",
@@ -2924,7 +2965,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Précédemment, nous avons vu comment créer un projet Springboot + Vaadin, et avoir notre première vue après démarrage de l'application, il est temps de voir ce que nous pouvons faire d'autre."
+    "excerpt": "Dernière ligne droite ! Notre Pokédex prend vie avec les dernières fonctionnalités. C’est l’heure de vérité pour cet outil de dresseur en herbe : sera-t-il à la hauteur des attentes d’un enfant de 5 ans ?"
   },
   {
     "slug": "mais-pourquoi-ecris-tu",
@@ -2941,7 +2982,7 @@
       "computing-history",
       "product-practice"
     ],
-    "excerpt": "Le \"tu\", c'est moi, LE TUTOUR Erwan, surnommé le \"tutouriel\" par certains au vu du type d'article que j'écris. Avec maintenant une dizaine d'années d'expérience professionnelle derrière moi, la question de pourquoi je…"
+    "excerpt": "Pourquoi se lancer dans l'écriture ? Simple besoin de se dépasser, envie de partager ou véritable vocation ? Petite introspection dans ma vie d'auteur."
   },
   {
     "slug": "papa-je-veux-un-pokedex-partie-2",
@@ -2958,7 +2999,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Après avoir tester différentes approches, qui se sont toutes retrouvées infructueuses, on continue de chercher comment réaliser le Pokédex parfait avec un autre solution."
+    "excerpt": "Continuons notre aventure à la recherche de solutions pour créer un Pokédex qui atteindra le niveau d'exigence fixé par un enfant de 5 ans à son papa codeur."
   },
   {
     "slug": "comprendre-les-annotations-dans-spring-boot",
@@ -2974,7 +3015,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Spring Boot, en tant que framework basé sur Spring, repose lourdement sur les annotations pour réduire la complexité de la configuration et simplifier le développement d'applications Java. Les annotations permettent de…"
+    "excerpt": "On peut rapidement se perdre dans la jungle des annotations Spring Boot, si vous souhaitez y trouver votre chemin, suivez le guide."
   },
   {
     "slug": "papa-je-veux-un-pokedex-partie-1",
@@ -2993,7 +3034,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Ah, nos chères petites têtes blondes ! Dès que le petit a compris que papa n'était pas créateur de bugs, mais bel et bien un créateur d'applications magiques, il a tout de suite cherché comment cela pouvait servir ses…"
+    "excerpt": "Qu'est ce qu'on ne ferait pas pour nos chères petites têtes blondes, surtout quand ils ont compris ce que l'on pouvait faire en codant. Suivez les pérégrinations d'un papa codeur qui cherche à faire plaisir à son fils en lui codant un Pokédex."
   },
   {
     "slug": "soap-definition",
@@ -3008,7 +3049,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Imaginez un service de messagerie sécurisé, où chaque message doit respecter une structure stricte pour garantir qu'il est bien compris par le destinataire, peu importe où il se trouve. C'est en partie l'idée derrière…"
+    "excerpt": "Plongez dans l'univers fascinant de SOAP, un protocole essentiel pour des échanges sécurisés sur le web. Découvrez ses origines, sa structure rigoureuse et ses avantages pour les entreprises."
   },
   {
     "slug": "ia-degenerative-quand-lalgorithme-est-malade-2",
@@ -3024,7 +3065,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Imaginez un jeu de téléphone arabe, où chaque personne répète ce qu'elle a entendu de la précédente. À mesure que le message est transmis, il devient de plus en plus déformé, jusqu'à n'avoir plus aucun sens. C'est un…"
+    "excerpt": "Saviez-vous que l'intelligence artificielle peut se dégrader à force de s'entraîner sur ses propres créations ? L'IA dégénérative, c'est ce phénomène où les erreurs s'accumulent et les réponses deviennent de plus en plus approximatives. Découvrez pourquoi et comment éviter ce cercle vicieux."
   },
   {
     "slug": "rest-definition",
@@ -3041,7 +3082,7 @@
       "architecture-design",
       "definitions"
     ],
-    "excerpt": "Imaginez que vous essayez de donner des directions à quelqu'un dans une ville. Pour chaque lieu, vous renseignez l'adresse, et à chaque étape, vous indiquez précisément comment s’y rendre. Avec l'architecture REST…"
+    "excerpt": "On entend souvent parler d'API REST mais quel concept se cache derrière cet acronyme ? C'est ce que je vous propose de découvrir à travers cet article."
   },
   {
     "slug": "histoire-des-bugs-informatiques-les-plus-celebres",
@@ -3058,7 +3099,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Que celui qui n'a jamais rencontré de bug me jette la première pierre. Les bugs informatiques, bien que souvent source de frustration et de remise en question de notre code, sont une partie intégrante de l'histoire de…"
+    "excerpt": "Les bugs informatiques font partie intégrante de l’histoire de l’informatique, certains ayant marqué les esprits par leurs conséquences inattendues. De l'insecte coincé dans un relais, à des incidents majeurs, cet article explore les erreurs les plus célèbres et leurs leçons."
   },
   {
     "slug": "planifier-des-taches-avec-spring-batch",
@@ -3074,7 +3115,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Spring Batch est une brique essentielle du framework Spring qui facilite la gestion des traitements par lots. Il permet de définir des processus en plusieurs étapes pour le traitement de grandes quantités de données…"
+    "excerpt": "Spring Batch est un module puissant du framework Spring, conçu pour automatiser le traitement de tâches répétitives et de grandes quantités de données. Découvrez comment implémenter un batch pour gérer les utilisateurs inactifs dans une application, en exploitant les outils Spring Boot et JPA."
   },
   {
     "slug": "graphql-definition",
@@ -3091,7 +3132,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Imaginez-vous dans une bibliothèque. Vous avez une liste précise d’informations que vous souhaitez obtenir, mais vous ne voulez pas parcourir tous les livres ni lire les chapitres entiers. C’est là qu’intervient…"
+    "excerpt": "Découvrez GraphQL, une révolution dans la manière d’interagir avec les données ! Plus flexible et puissant que les APIs REST, il permet d'obtenir exactement les informations souhaitées. Plongez dans cet article pour comprendre comment GraphQL redéfinit l'accès aux données."
   },
   {
     "slug": "superviser-votre-application-spring-boot",
@@ -3108,7 +3149,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Dans le développement d'une application, il ne suffit pas de la construire et de la sécuriser, il est également crucial de surveiller son état de santé en continu. La surveillance permet de réagir rapidement face à des…"
+    "excerpt": "Découvrez comment monitorer votre API REST avec Prometheus et Grafana pour garantir une visibilité totale sur les performances de votre application. De l'installation à la configuration, ce guide détaillé vous accompagne pas à pas dans la mise en place de tableaux de bord dynamiques."
   },
   {
     "slug": "les-avantages-de-la-methode-agile",
@@ -3126,7 +3167,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "La méthode agile est un ensemble de principes et de pratiques destinées à la gestion de projets, particulièrement efficace dans le développement logiciel. Elle privilégie une approche itérative et incrémentale qui met…"
+    "excerpt": "Découvrez comment la méthode agile révolutionne la gestion de projets en offrant flexibilité, transparence et livraisons rapides. Plongez dans ses nombreux avantages !"
   },
   {
     "slug": "easter-eggs-definition",
@@ -3142,7 +3183,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Les Easter eggs (ou « œufs de Pâques ») sont des surprises cachées intentionnellement par les développeurs dans des logiciels, systèmes d’exploitation ou jeux vidéo, souvent sous la forme de fonctionnalités cachées…"
+    "excerpt": "Nous autres développeur pouvons être de grands enfants, et ainsi caché des fonctions non prévue dans nos programmes. Découvrez ce que sont les easter eggs dans cet article."
   },
   {
     "slug": "hacktoberfest-et-toi-quest-ce-que-tu-code",
@@ -3157,7 +3198,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "L'hacktoberfest revient encore cette année, une nouvelle opportunité de participer à ce festival de l'open source !"
+    "excerpt": "Rejoignez la 11e édition de l'Hacktoberfest pour célébrer l'open source ! Un mois entier dédié à contribuer, collaborer et innover ensemble. #opensource #hacktoberfest"
   },
   {
     "slug": "vaadin-definition",
@@ -3174,7 +3215,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Vaadin est un framework open-source de développement d'applications web en Java, conçu pour simplifier la création d'interfaces utilisateur modernes et réactives. Contrairement à de nombreux autres frameworks basés sur…"
+    "excerpt": "Vous êtes un développeur back et souhaitez créer des interfaces pour vos applications sans mettre les mains dans le code front ? Découvrez Vaadin, un framework java pour créer des applications web."
   },
   {
     "slug": "markdown-definition",
@@ -3189,7 +3230,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "Écrire en Markdown, c'est un peu comme créer une recette de cuisine que tout le monde peut suivre facilement : on dispose les ingrédients et les étapes de manière claire et concise. Ainsi, ceux qui liront la recette…"
+    "excerpt": "Markdown, langage de balisage simple et efficace, s'est imposé comme un outil essentiel pour structurer du contenu en ligne. Découvrez pourquoi il est devenu incontournable."
   },
   {
     "slug": "avoir-un-profil-github-qui-claque",
@@ -3207,7 +3248,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Au commencement, il n'y avait rien... et ce n'est pas rien de le dire ! Quand vous démarrez sur GitHub, ou même si ça fait déjà un moment que vous êtes dessus, si vous n'avez jamais créé de \"README de profil\", il y a de…"
+    "excerpt": "Vous avez un GitHub mais votre page de profil est vide ? Suivez le guide pour créer un profil mettant en valeur vos compétences"
   },
   {
     "slug": "comment-bien-gerer-ses-erreur-dans-springboot",
@@ -3224,7 +3265,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Commençons simplement par une question : qui a déjà rencontré ce genre de cas de figure ?"
+    "excerpt": "Découvrez comment bien intercepter vos exceptions dans Spring Boot et remonter des messages d'erreur clairs à vos utilisateurs."
   },
   {
     "slug": "methode-agile-definition",
@@ -3241,7 +3282,7 @@
     "categories": [
       "definitions"
     ],
-    "excerpt": "La méthode agile est un ensemble de principes et de pratiques destinées à la gestion de projets, particulièrement efficace dans le développement logiciel. Elle privilégie une approche itérative et incrémentale qui met…"
+    "excerpt": "La méthode agile est souvent mentionnée et promue lors de nos missions, mais de quoi s'agit-il réellement ? Découvrez-en tous les aspects dans cet article."
   },
   {
     "slug": "les-design-patterns-structurels-proxy",
@@ -3258,7 +3299,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Le design pattern Proxy en Java contrôle l'accès, gère les ressources, et maintient la modularité du code. Il ajoute des fonctionnalités comme la journalisation et la gestion de cache, renforçant la flexibilité et l'efficacité du système."
   },
   {
     "slug": "les-design-patterns-structurels-pont",
@@ -3275,7 +3316,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Augmentez la flexibilité de votre code avec le design pattern Pont : une approche simple pour séparer les abstractions des implémentations et gérer la complexité de vos systèmes de manière efficace et évolutive."
   },
   {
     "slug": "les-design-patterns-structurels-facade",
@@ -3292,7 +3333,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Découvrez comment simplifier les interactions avec des systèmes complexes via des interfaces simples grâce au design pattern Façade."
   },
   {
     "slug": "les-design-patterns-structurels-decorateur",
@@ -3309,7 +3350,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Découvrez comment ajouter dynamiquement des comportements ou des responsabilités à un objet sans modifier son code, grace au design pattern Décorateur."
   },
   {
     "slug": "les-design-patterns-structurels-composite",
@@ -3326,7 +3367,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Découvrez le design pattern Composite, une solution élégante pour traiter des structures hiérarchiques complexes de manière uniforme."
   },
   {
     "slug": "les-design-patterns-structurel-adaptateur",
@@ -3343,7 +3384,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, se concentrent sur la manière dont les classes et les objets sont structurés pour former des architectures logicielles plus flexibles et plus faciles à maintenir. Ils facilitent la…"
+    "excerpt": "Découvrez comment simplifier l'intégration de composants hétérogènes dans un système logiciel. En fournissant une interface commune et en traduisant les appels entre différentes interfaces."
   },
   {
     "slug": "un-test-pour-les-gouverner-tous",
@@ -3361,7 +3402,7 @@
       "resilience-testing",
       "java-backend"
     ],
-    "excerpt": "Les tests paramétrés sont une fonctionnalité puissante de JUnit 5 qui permet d'exécuter un même test avec différentes valeurs d'entrée. Cela permet d'améliorer la couverture des tests en testant divers scénarios sans…"
+    "excerpt": "Découvrez une fonctionnalité puissante de JUnit 5 qui permet d'exécuter un même test avec différentes valeurs d'entrée."
   },
   {
     "slug": "les-design-patterns-comportementaux-interpreteur",
@@ -3378,7 +3419,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez le pouvoir du design pattern Interpréteur à travers des exemples pratiques : une calculatrice modulaire et un système de traduction polyglotte. Apprenez à interpréter et évaluer des expressions avec élégance et modularité."
   },
   {
     "slug": "les-design-patterns-comportementaux-visiteur",
@@ -3395,7 +3436,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez le design pattern Visiteur : un pattern qui permet de séparer l'algorithme des éléments sur lesquels il opère."
   },
   {
     "slug": "papa-dessine-moi-un-programme",
@@ -3409,7 +3450,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Dans un monde où la curiosité des enfants est aussi infinie que les possibilités offertes par la technologie, il est crucial d'explorer des moyens innovants pour stimuler leur apprentissage. Mais comment pouvons-nous…"
+    "excerpt": "Pourquoi et comment initier les enfants aux bases de l'algorithmie et de la programmation de manière ludique ? Les réponses dans cet article !"
   },
   {
     "slug": "draft-les-commande-git",
@@ -3425,7 +3466,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Et bien Fred, Git c'est comme un gros bouton \"annuler\" pour ton projet. Imagine que tu dessines un beau dessin et que tu veux essayer quelque chose de nouveau, mais que tu as peur de gâcher ce que tu as déjà fait. Avec…"
+    "excerpt": "Si git vous parait obscur et que vous souhaitez comprendre les différentes commandes à utiliser, ce guide est parfait pour vous."
   },
   {
     "slug": "design-patterns-comportementaux-etat",
@@ -3442,7 +3483,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez le design pattern État : une approche puissante pour gérer les états d'objets dans vos projets logiciels. Explorez ses avantages, inconvénients et son implémentation pratique dans cet article. Transformez votre manière de gérer les états et améliorez la modularité de votre code."
   },
   {
     "slug": "design-patterns-comportementaux-chaine-responsabilite",
@@ -3458,7 +3499,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Vous avez une série d'objets qui doivent traiter une requête, mais vous ne savez pas à l'avance lequel sera capable de la traiter ? Utilisez le design pattern Chaîne de responsabilité."
   },
   {
     "slug": "design-patterns-comportementaux-observateur",
@@ -3475,7 +3516,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Favoriser un couplage lâche entre les objets, permettant une communication efficace tout en gardant un code modulaire."
   },
   {
     "slug": "kesaco-designs-pattern",
@@ -3492,7 +3533,7 @@
       "architecture-design",
       "definitions"
     ],
-    "excerpt": "Les Design Patterns en programmation, représentent des bonnes pratiques de conception de code qui offrent des solutions réutilisables pour résoudre des problèmes communs. Ils permettent de structurer le code de manière…"
+    "excerpt": "Vous souhaitez en savoir plus sur les Design Patterns et leurs 3 grandes familles ? Pas de panique, notre Késaco est là pour vous aider !"
   },
   {
     "slug": "pourquoi-utiliser-design-pattern",
@@ -3509,7 +3550,7 @@
       "definitions",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns en programmation, représentent des bonnes pratiques de conception de code qui offrent des solutions réutilisables pour résoudre des problèmes communs. Si vous souhaitez en savoir plus sur ce que…"
+    "excerpt": "Pourquoi les Design Patterns sont dans les bonnes pratiques de programmation logiciel ?"
   },
   {
     "slug": "design-patterns-comportementaux-mediateur",
@@ -3526,7 +3567,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez le couplage lâche en définissant un objet qui encapsule la manière dont un ensemble d'objets interagit."
   },
   {
     "slug": "design-patterns-comportementaux-memento",
@@ -3543,7 +3584,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez l'implémentation Java du design pattern Memento pour gérer l'état des objets de manière flexible, permettant des fonctionnalités comme l'annulation d'actions et la sauvegarde de l'état."
   },
   {
     "slug": "design-patterns-comportementaux-commande",
@@ -3560,7 +3601,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Maîtrisez le Design Pattern Commande pour une gestion efficace des actions logicielles."
   },
   {
     "slug": "les-designs-pattern-comportementaux",
@@ -3577,7 +3618,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns comportementaux, en programmation, représentent des solutions éprouvées aux problèmes récurrents liés à la communication entre les objets et les responsabilités de ces objets. Ces design patterns se…"
+    "excerpt": "Découvrez le Design Pattern Stratégie pour rendre vos algorithmes interchangeables sans modifier la structure du code."
   },
   {
     "slug": "migrer-de-swagger-2-a-openapi-3",
@@ -3593,7 +3634,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "Un grand nombre d’API sont documentées en utilisant Swagger et c’est une bonne chose qu'elles le soient, pour nous autres développeurs, afin de comprendre comment elles fonctionnent et comment les appeler. Mais beaucoup…"
+    "excerpt": "Passez à la vitesse supérieure dans la gestion d'API et transformez Swagger 2 en OpenAPI 3 facilement avec ce guide express !"
   },
   {
     "slug": "ia-generative-vs-advent-of-code",
@@ -3609,7 +3650,7 @@
     "categories": [
       "ai-emerging"
     ],
-    "excerpt": "Le 1er décembre au matin, petits et grands ouvrent leurs calendriers de l'Avent. Si la plupart contiennent des friandises chocolatées, certains proposent un défi bien différent : se creuser la cervelle avec des…"
+    "excerpt": "L'Advent of Code, un défi de programmation quotidien en décembre, pose des énigmes à résoudre par les participants. Mais l'impact des IA génératives sur ses classements soulève des questions. Voici des conseils pour s'y préparer efficacement sans recourir à la triche."
   },
   {
     "slug": "hacktoberfest",
@@ -3627,7 +3668,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Hacktoberfest ? Mais ce n'est pas plutôt l'Oktoberfest, la célèbre fête de la bière que l'on célèbre en octobre ? Si, mais à la place de la bière, nous préférons célébrer l'open source !"
+    "excerpt": "Cette année marque la dixième édition de l'hacktoberfest, célébrons l'open source avec des contributions ! #opensource #hacktoberfest"
   },
   {
     "slug": "presentation-postman-flows",
@@ -3641,7 +3682,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "Postman est un outil grandement utilisé par la plupart des développeurs pour faciliter le développement et les tests des API."
+    "excerpt": "Vous vous demandez comment assembler vos requêtes Postman en workflows et visualiser les sorties de flux consolidées ?"
   },
   {
     "slug": "pourquoi-tester-son-code",
@@ -3655,7 +3696,7 @@
     "categories": [
       "product-practice"
     ],
-    "excerpt": "En développement logiciel il est important de tester pour garantir la fiabilité et la qualité de ce que nous produisons. Il est important de toujours nous remettre en question, car nous sommes humains et l'erreur est…"
+    "excerpt": "L'importance de tester son code : garantir la fiabilité et la qualité du développement logiciel"
   },
   {
     "slug": "design-pattern-singleton",
@@ -3672,7 +3713,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+    "excerpt": "Garantissez qu'une classe ne dispose que d'une instance unique grace au design pattern Singleton"
   },
   {
     "slug": "les-designs-patterns-de-creation-prototype",
@@ -3689,7 +3730,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+    "excerpt": "Introduction aux designs patterns de créations avec le design prototype."
   },
   {
     "slug": "comment-avoir-une-banniere-spring-personnalisee",
@@ -3705,7 +3746,7 @@
     "categories": [
       "java-backend"
     ],
-    "excerpt": "La bannière Spring Boot est un élément distinctif de Spring Boot, un framework Java populaire utilisé pour créer des applications web. La bannière est affichée au démarrage de chaque application Spring Boot et contient…"
+    "excerpt": "Personnaliser son projet spring dans les moindres détails, même la bannière."
   },
   {
     "slug": "les-designs-patterns-de-creation-builder",
@@ -3722,7 +3763,7 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+    "excerpt": "Introduction aux designs patterns de créations avec le design builder."
   },
   {
     "slug": "design-pattern-factory",
@@ -3739,6 +3780,6 @@
       "architecture-design",
       "java-backend"
     ],
-    "excerpt": "Les Design Patterns de Création sont un ensemble de design patterns qui permettent de créer des objets d'une manière qui soit flexible, modulaire et qui facilite leur réutilisation. Ils sont utilisés pour résoudre des…"
+    "excerpt": "Créez des objets flexibles et modulaires avec les Design Patterns de Création - la solution pour résoudre les problèmes de conception liés à la création d'objets par la design factory."
   }
 ]

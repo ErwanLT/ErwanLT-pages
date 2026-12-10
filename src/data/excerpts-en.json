@@ -1,0 +1,806 @@
+{
+  "la-voliere-aux-corbeaux-messagers-introduction-a-kafka-dans-quarkus": {
+    "fr": "Kafka débarque à la Taverne The Falling Whale ! Découvrez comment Quarkus permet de faire circuler des messages de façon asynchrone grâce aux producers, topics, partitions et consumers, avec une volière de corbeaux pour tout comprendre.",
+    "en": "Kafka lands at The Falling Whale Tavern! Discover how Quarkus makes it possible to circulate messages asynchronously thanks to producers, topics, partitions and consumers, with an aviary of ravens to help you understand it all."
+  },
+  "le-dernier-developpeur": {
+    "fr": "Si vous lisez ces lignes, c'est que quelqu'un sait encore lire le code. Les autres ont préféré demander aux machines de l'écrire. Ce document explique pourquoi il est déjà trop tard.",
+    "en": "If you're reading these lines, it means someone still knows how to read code. The others preferred to ask the machines to write it. This document explains why it's already too late."
+  },
+  "google-est-mort-vive-google": {
+    "fr": "Du SEO au GEO, quand les moteurs de recherche entrent sur le terrain de chasse des LLMs",
+    "en": "From SEO to GEO, when search engines enter the hunting grounds of LLMs"
+  },
+  "quarkus-la-forge-aux-extensions": {
+    "fr": "Jusqu’ici, la Taverne utilisait la magie de Quarkus. Cette fois, le tavernier descend dans la forge pour créer sa propre extension : runtime, deployment, BuildStep, Dev UI… et surtout les pièges silencieux qui peuvent transformer une relique parfaitement forgée en artefact muet.",
+    "en": "Until now, the Tavern relied on the magic of Quarkus. This time, the tavern keeper goes down into the forge to create his own extension: runtime, deployment, BuildStep, Dev UI… and above all the silent traps that can turn a perfectly forged relic into a mute artifact."
+  },
+  "la-taverne-graphql-maitriser-les-arts-avances-du-comptoir": {
+    "fr": "La taverne se remplit, et le comptoir doit apprendre à tenir la cadence. Pagination par offset ou curseur, directives et résolution du problème N+1 : trois techniques pour garder une API GraphQL rapide, lisible et prête à accueillir toujours plus d’aventuriers.",
+    "en": "The tavern is filling up, and the counter must learn to keep up the pace. Offset or cursor pagination, directives and solving the N+1 problem: three techniques to keep a GraphQL API fast, readable and ready to welcome ever more adventurers."
+  },
+  "la-taverne-graphql-un-royaume-de-tavernes": {
+    "fr": "Dans cette nouvelle escale à The Falling Whale, la taverne s'agrandit en un véritable royaume. Découvrez comment la fédération GraphQL permet à plusieurs services indépendants de parler d'une seule voix, sans révéler les frontières qui les séparent.",
+    "en": "In this new stopover at The Falling Whale, the tavern expands into a veritable kingdom. Discover how GraphQL federation allows several independent services to speak with a single voice, without revealing the borders that separate them."
+  },
+  "donnez-vie-a-vos-cli-avec-quarkus": {
+    "fr": "Le commis rend toujours son rapport instantanément. Dans la vraie vie, certaines courses prennent du temps, et le tavernier mérite de savoir où il en est. C'est pourquoi il donne vie à ses CLI avec Quarkus !",
+    "en": "The errand boy always delivers his report instantly. In real life, some errands take time, and the tavern keeper deserves to know where things stand. That's why he brings his CLIs to life with Quarkus!"
+  },
+  "lardoise-magique-au-dessus-du-comptoir-utilisation-du-cache-dans-quarkus": {
+    "fr": "À \\\"The Falling Whale\\\", le tavernier descend à la cave à chaque demande du menu du jour. Jusqu'à l'arrivée d'une ardoise magique. À travers cette histoire, découvrez comment Quarkus simplifie la mise en cache avec quelques annotations et améliore instantanément les performances.",
+    "en": "At \"The Falling Whale\", the tavern keeper goes down to the cellar for every request from the menu of the day. Until a magic slate arrives. Through this story, discover how Quarkus simplifies caching with a few annotations and instantly improves performance."
+  },
+  "le-commis-de-course-creer-une-cli-interactive-avec-quarkus": {
+    "fr": "Découvrez comment créer des applications en ligne de commande avec Quarkus et Picoli.",
+    "en": "Discover how to create command-line applications with Quarkus and Picoli."
+  },
+  "le-tableau-daffichage-de-la-salle-commune-sse-avec-quarkus": {
+    "fr": "Pourquoi demander sans cesse au tavernier s’il y a du nouveau quand le panneau peut vous prévenir lui-même ? Avec SSE, RESTEasy Reactive et Mutiny, découvrons comment diffuser des informations en temps réel dans Quarkus… et pourquoi les accents ne sont pas toujours coupables.",
+    "en": "Why keep asking the tavern keeper whether there's anything new when the board can notify you itself? With SSE, RESTEasy Reactive and Mutiny, let's discover how to broadcast information in real time in Quarkus… and why accents aren't always to blame."
+  },
+  "le-tavernier-aux-huit-bras-la-programmation-reactive-vue-depuis-le-comptoir": {
+    "fr": "Dans cet article, nous allons découvrir les bases de Mutiny en utilisant une métaphore simple : celle d'un tavernier capable de servir plusieurs clients sans rester bloqué devant une seule chope.",
+    "en": "In this article, we'll discover the basics of Mutiny using a simple metaphor: that of a tavern keeper able to serve several customers without getting stuck in front of a single mug."
+  },
+  "spring-boot-quarkus-et-struts-2-benchmark-comparatif-de-trois-frameworks-backend-java": {
+    "fr": "Spring Boot, Quarkus et Struts 2 racontent chacun une époque du backend Java. Pour comparer leurs approches, j’ai reproduit la même API sur les trois frameworks et mesuré démarrage, temps de réponse, dépendances et packaging. Résultats à l’appui.",
+    "en": "Spring Boot, Quarkus and Struts 2 each tell the story of an era of Java backend. To compare their approaches, I reproduced the same API on all three frameworks and measured startup, response time, dependencies and packaging. Results to back it up."
+  },
+  "devlille-retour-sur-ledition-2026": {
+    "fr": "2 jours de conférences dans le nord, DevLille c'est l'occasion de croiser des speaker de talent et d'assister à plusieurs talks de qualité. Retour sur l'édition de 2026.",
+    "en": "Two days of conferences in the north, DevLille is the opportunity to meet talented speakers and attend several quality talks. A look back at the 2026 edition."
+  },
+  "architectures-spring-boot-tour-dhorizon": {
+    "fr": "Controller, Service, Repository : l'architecture en couches règne encore sur la majorité des projets Spring Boot. Mais est-elle toujours adaptée ? De l'hexagonale au modular monolith, tour d'horizon de cinq approches architecturales, de leurs forces, de leurs limites et de leurs cas d'usage.",
+    "en": "Controller, Service, Repository: layered architecture still reigns over the majority of Spring Boot projects. But is it still suitable? From hexagonal to modular monolith, a tour of five architectural approaches, their strengths, their limits and their use cases."
+  },
+  "la-taverne-graphql-aller-plus-loin-avec-le-client-quarkus": {
+    "fr": "Le client typesafe couvre la plupart des besoins GraphQL avec Quarkus, mais il ne répond pas à tous les cas. Génération automatique depuis le schéma, client dynamique, requêtes construites à la volée : explorons les outils prévus pour aller plus loin.",
+    "en": "The typesafe client covers most GraphQL needs with Quarkus, but it doesn't answer every case. Automatic generation from the schema, dynamic client, queries built on the fly: let's explore the tools designed to go further."
+  },
+  "dans-les-coulisses-de-the-falling-whale-securite-push-et-javascript": {
+    "fr": "Sécurité, temps réel, WebSocket et composants JavaScript : découvrez comment intégrer Vaadin dans Quarkus pour construire une interface vivante, sécurisée et extensible, sans abandonner le confort d’une architecture Java côté serveur.",
+    "en": "Security, real time, WebSocket and JavaScript components: discover how to integrate Vaadin into Quarkus to build a living, secure and extensible interface, without giving up the comfort of a Java server-side architecture."
+  },
+  "comprendre-les-annotations-dans-quarkus-guide-et-exemples": {
+    "fr": "Dans Quarkus, les annotations sont au cœur de la conception des applications. Basé sur CDI, JAX-RS et MicroProfile, le framework permet de structurer son code de manière claire et déclarative. Ce guide présente les annotations essentielles et leurs usages concrets.",
+    "en": "In Quarkus, annotations are at the heart of application design. Based on CDI, JAX-RS and MicroProfile, the framework lets you structure your code in a clear and declarative way. This guide presents the essential annotations and their concrete uses."
+  },
+  "les-skills-donner-un-vrai-metier-a-votre-agent-ia": {
+    "fr": "Les tools permettent à un agent IA d'agir. Les skills lui apprennent à bien agir. Découvrez comment structurer un véritable savoir-faire réutilisable, versionnable et activé au bon moment, bien au-delà d'un simple prompt.",
+    "en": "Tools allow an AI agent to act. Skills teach it to act well. Discover how to structure genuine, reusable, versionable know-how that is activated at the right moment, far beyond a simple prompt."
+  },
+  "4-fonctionnalites-openapi-que-tu-ignores-et-qui-tallegeraient-serieusement-la-vie": {
+    "fr": "Votre Swagger UI ressemble à une jungle d'endpoints ? Versions d'API qui cohabitent, routes techniques exposées, documentation difficile à parcourir… Découvrez quatre fonctionnalités OpenAPI qui rendent votre documentation plus claire et plus professionnelle.",
+    "en": "Does your Swagger UI look like a jungle of endpoints? API versions coexisting, technical routes exposed, documentation hard to browse… Discover four OpenAPI features that make your documentation clearer and more professional."
+  },
+  "stop-au-code-redondant-clean-architecture-ddd-et-genericite-appliques-au-crud": {
+    "fr": "Controllers CRUD dupliqués, services répétitifs, logique dispersée : beaucoup de projets Java finissent par écrire le même code en boucle. Voyons comment la Clean Architecture, le DDD et la généricité permettent de réduire cette répétition sans sacrifier le métier.",
+    "en": "Duplicated CRUD controllers, repetitive services, scattered logic: many Java projects end up writing the same code over and over. Let's see how Clean Architecture, DDD and genericity can reduce this repetition without sacrificing the business logic."
+  },
+  "la-taverne-graphql-consommer-une-api-graphql-avec-quarkus": {
+    "fr": "Après avoir ouvert son comptoir GraphQL, la taverne The Falling Whale apprend désormais à interroger les royaumes voisins. Avec SmallRye GraphQL Client et Quarkus, les guildes peuvent consommer Query et Mutation à distance sans écrire la moindre requête manuellement.",
+    "en": "After opening its GraphQL counter, the tavern The Falling Whale now learns to query the neighbouring kingdoms. With SmallRye GraphQL Client and Quarkus, the guilds can consume Query and Mutation remotely without writing a single request by hand."
+  },
+  "notebooklm-donne-une-nouvelle-dimension-a-vos-notes-et-idees": {
+    "fr": "NotebookLM transforme-t-il vraiment vos notes poussiéreuses en une ressource vivante et interactive ? J’ai testé l’outil avec l’ensemble de mes articles sur les Design Patterns en Java.",
+    "en": "Does NotebookLM really turn your dusty notes into a living, interactive resource? I tested the tool with all of my articles on Design Patterns in Java."
+  },
+  "qute-le-scribe-du-donjon-pour-afficher-la-taverne-avec-quarkus": {
+    "fr": "Dans une taverne bien tenue, chaque parchemin compte. Avec Quarkus, Qute assemble les pages comme un scribe méticuleux : rapide, fiable et vérifié à la compilation. Découvrez comment structurer vos templates, éviter les pièges et servir des pages aussi propres qu’un registre de guilde.",
+    "en": "In a well-kept tavern, every parchment counts. With Quarkus, Qute assembles pages like a meticulous scribe: fast, reliable and verified at compile time. Discover how to structure your templates, avoid the pitfalls and serve pages as clean as a guild registry."
+  },
+  "decouvrir-les-tests-par-propriete-avec-java-et-jqwik": {
+    "fr": "Et si vos tests pouvaient eux-mêmes inventer de nouveaux scénarios ? Grâce aux tests par propriété, il devient possible de vérifier des règles métier sur des centaines de données générées automatiquement et de détecter des bugs que les tests classiques laissent parfois passer.",
+    "en": "What if your tests could invent new scenarios themselves? Thanks to property-based testing, it becomes possible to verify business rules against hundreds of automatically generated data sets and to catch bugs that classic tests sometimes let through."
+  },
+  "la-taverne-graphql-decouvrir-graphql-avec-quarkus": {
+    "fr": "Dans la taverne The Falling Whale, chaque aventurier vient chercher des informations différentes. Avec GraphQL et Quarkus, découvrez comment construire une API flexible où chaque client commande exactement les données dont il a besoin.",
+    "en": "In the tavern The Falling Whale, every adventurer comes looking for different information. With GraphQL and Quarkus, discover how to build a flexible API where each client orders exactly the data it needs."
+  },
+  "tests-par-propriete-generateurs-custom-pour-des-donnees-realistes": {
+    "fr": "Après avoir découvert les bases des tests par propriété avec jqwik, il est temps de passer à l'étape suivante : la génération de données réalistes. Emails, dates, objets métier ou utilisateurs complets, découvrez comment créer des générateurs personnalisés.",
+    "en": "After discovering the basics of property-based testing with jqwik, it's time to move on to the next step: generating realistic data. Emails, dates, business objects or complete users, discover how to create custom generators."
+  },
+  "la-taverne-a-lepreuve-du-siege-tester-la-resilience-avec-gatling": {
+    "fr": "Quand la taverne est prise d’assaut, ce n’est plus la théorie qui parle, mais l’épreuve du feu. Avec Gatling, on mesure si elle tient vraiment : sous la pression, face au chaos, et malgré l’afflux, sans jamais rompre.",
+    "en": "When the tavern is stormed, it's no longer theory that speaks, but the trial by fire. With Gatling, we measure whether it truly holds up: under pressure, in the face of chaos, and despite the influx, without ever breaking."
+  },
+  "la-taverne-aux-grimoires-versionner-une-api-rest-avec-quarkus": {
+    "fr": "À la Taverne “The Falling Whale”, faire évoluer le menu sans perdre les habitués devient un art. À travers une API REST Quarkus, découvrez comment versionner proprement vos contrats et servir plusieurs générations de clients sans rupture.",
+    "en": "At \"The Falling Whale\" Tavern, evolving the menu without losing the regulars becomes an art. Through a Quarkus REST API, discover how to version your contracts cleanly and serve several generations of clients without disruption."
+  },
+  "la-taverne-panache-persister-les-recettes-avec-quarkus": {
+    "fr": "Dans la Taverne Panache, recettes et ingrédients finissent enfin rangés dans un vrai grimoire persistant. Découvrez comment utiliser Hibernate Panache avec Quarkus pour mapper des entités, écrire des repositories, gérer les transactions et exposer une API REST plus concise.",
+    "en": "In the Panache Tavern, recipes and ingredients finally end up stored in a real persistent grimoire. Discover how to use Hibernate Panache with Quarkus to map entities, write repositories, manage transactions and expose a more concise REST API."
+  },
+  "la-taverne-sous-controle-maitriser-les-flux-avec-quarkus": {
+    "fr": "Quand les aventuriers affluent et que les tournées s’enchaînent, même la meilleure des tavernes peut vaciller. Avec Quarkus et SmallRye Fault Tolerance, découvrez comment imposer discipline, absorber les échecs et maintenir un service digne, même sous pression.",
+    "en": "When adventurers flock in and rounds follow one another, even the best of taverns can waver. With Quarkus and SmallRye Fault Tolerance, discover how to impose discipline, absorb failures and maintain a service worthy of the name, even under pressure."
+  },
+  "quand-la-taverne-monte-en-charge-prometheus-grafana-et-alerting-avec-quarkus": {
+    "fr": "Quand la taverne se remplit, observer ne suffit plus : il faut anticiper. Avec Prometheus, Grafana et Alertmanager, les métriques deviennent un véritable système de veille pour détecter les tensions, comprendre la charge et agir avant que le service ne vacille.",
+    "en": "When the tavern fills up, observing is no longer enough: you have to anticipate. With Prometheus, Grafana and Alertmanager, metrics become a genuine monitoring system to detect tensions, understand the load and act before the service wavers."
+  },
+  "observer-la-taverne-en-pleine-effervescence-observabilite-avec-quarkus": {
+    "fr": "Quand la taverne déborde d’activité, il devient vital de comprendre ce qui s’y passe sans quitter le comptoir. Métriques, traces et logs offrent une vision claire pour diagnostiquer, mesurer et garder le contrôle, même lorsque le tumulte s’installe.",
+    "en": "When the tavern overflows with activity, it becomes vital to understand what's happening there without leaving the counter. Metrics, traces and logs offer a clear vision to diagnose, measure and stay in control, even when turmoil sets in."
+  },
+  "cartographier-les-pieges-dun-donjon-industrialiser-la-gestion-des-erreurs-avec-quarkus": {
+    "fr": "Dans Quarkus, la gestion des erreurs demande une approche structurée. Entre ExceptionMapper, standardisation des réponses et logique métier, découvrons comment passer d’une gestion dispersée à un système clair, robuste et véritablement industrialisé.",
+    "en": "In Quarkus, error handling requires a structured approach. Between ExceptionMapper, standardising responses and business logic, let's discover how to move from scattered handling to a clear, robust and truly industrialised system."
+  },
+  "pourquoi-42-labsurde-reponse-a-la-grande-question-de-la-vie-de-lunivers-et-du-reste": {
+    "fr": "Derrière le célèbre chiffre 42 et l'absurdité de H2G2 se cache le génie de Douglas Adams. Des coulisses de Doctor Who à sa satire philosophique, découvrez comment ce maître du nonsense britannique a transformé une parodie cosmique en un code culte de la culture geek.",
+    "en": "Behind the famous number 42 and the absurdity of H2G2 lies the genius of Douglas Adams. From behind the scenes of Doctor Who to his philosophical satire, discover how this master of British nonsense turned a cosmic parody into a cult code of geek culture."
+  },
+  "vulnerabilites-de-linfrastructure-dinternet-passe-present-et-futur": {
+    "fr": "Aujourd'hui, on célèbre les océans, leur biodiversité... et leurs 500 câbles de fibre optique. On l’oublie trop souvent, mais Internet est une créature marine : 99 % de notre trafic intercontinental transite sous l'eau, à la merci des ancres et des tensions géopolitiques...",
+    "en": "Today, we celebrate the oceans, their biodiversity... and their 500 fiber-optic cables. We too often forget it, but the Internet is a marine creature: 99% of our intercontinental traffic travels underwater, at the mercy of anchors and geopolitical tensions..."
+  },
+  "securiser-le-cellier-dune-taverne-avec-basic-auth-dans-quarkus": {
+    "fr": "Protéger une API ne doit pas être complexe. Avec Quarkus, découvrez trois approches pour sécuriser vos endpoints en Basic Auth : utilisateurs embarqués, base JDBC ou modèle JPA. De la solution simple au système évolutif, posez les fondations d’une sécurité efficace.",
+    "en": "Protecting an API shouldn't be complex. With Quarkus, discover three approaches to secure your endpoints with Basic Auth: embedded users, a JDBC database or a JPA model. From the simple solution to the scalable system, lay the foundations of effective security."
+  },
+  "skills-vs-tools-la-difference-fondamentale-dans-un-agent-ia": {
+    "fr": "Dans le contexte des agents IA, les termes skills et tools sont souvent mélangés, mais ils désignent généralement deux niveaux différents de capacité. Venez comprendre la différence",
+    "en": "In the context of AI agents, the terms skills and tools are often mixed up, but they generally refer to two different levels of capability. Come and understand the difference"
+  },
+  "la-taverne-multilingue": {
+    "fr": "Dans une taverne bondée, servir vite ne suffit plus : il faut comprendre chaque aventurier. À l'image d'une API moderne, notre comptoir doit parler le bon dialecte, garder des routes claires et tenir le choc. Découvrons comment allier i18n, lisibilité REST et résilience.",
+    "en": "In a crowded tavern, serving fast is no longer enough: you have to understand every adventurer. Like a modern API, our counter must speak the right dialect, keep clear routes and withstand the shock. Let's discover how to combine i18n, REST readability and resilience."
+  },
+  "creer-votre-server-mcp-dans-spring-boot": {
+    "fr": "Et si je discutait avec la référence des sites médias tech et IA sfeir.dev ? Découvrez comment mettre en place un server MCP avec Spring Boot, et à l'exploité dans des outils comme Claude desktop ou Codex.",
+    "en": "What if I chatted with the reference for tech and AI media sites, sfeir.dev? Discover how to set up an MCP server with Spring Boot, and how to use it in tools like Claude desktop or Codex."
+  },
+  "mettre-en-place-la-documentation-openapi-dans-une-application-quarkus": {
+    "fr": "Mettre en place une documentation d’API claire n’est plus une option. Avec Quarkus, SmallRye OpenAPI et Swagger UI, générez automatiquement une documentation exploitable et testable. Une base solide pour construire des APIs propres et durables.",
+    "en": "Setting up clear API documentation is no longer an option. With Quarkus, SmallRye OpenAPI and Swagger UI, automatically generate usable and testable documentation. A solid foundation for building clean and durable APIs."
+  },
+  "syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception": {
+    "fr": "Dans la tech comme ailleurs, la compétence et la perception de soi divergent fréquemment. Entre doute excessif et confiance mal placée, le syndrome de l’imposteur et l’effet Dunning-Kruger révèlent une même difficulté : se situer avec justesse dans des environnements complexes. Analyse.",
+    "en": "In tech as elsewhere, competence and self-perception frequently diverge. Between excessive doubt and misplaced confidence, imposter syndrome and the Dunning-Kruger effect reveal the same difficulty: positioning yourself accurately in complex environments. An analysis."
+  },
+  "la-taverne-nocturne-traiter-les-flux-avec-quarkus-batch": {
+    "fr": "Quand la taverne ferme, le vrai travail commence. À travers une analogie médiévale, découvrez comment structurer un traitement batch avec Quarkus : job, step, batchlet, scheduler… et comment séparer efficacement le temps réel du traitement différé.",
+    "en": "When the tavern closes, the real work begins. Through a medieval analogy, discover how to structure batch processing with Quarkus: job, step, batchlet, scheduler… and how to effectively separate real time from deferred processing."
+  },
+  "meme-definition": {
+    "fr": "Les mèmes sont un langage du web fondé sur l’humour et la culture partagée. Rapides et évolutifs, ils se propagent massivement et influencent désormais la communication des marques, qui cherchent à s’y intégrer sans en dénaturer les codes.",
+    "en": "Memes are a language of the web based on humour and shared culture. Fast and evolving, they spread massively and now influence how brands communicate, as they try to fit in without distorting the codes."
+  },
+  "integration-de-kafka-dans-une-application-spring-boot": {
+    "fr": "Dans un monde où les applications doivent communiquer vite et bien, Kafka joue le rôle de chef d’orchestre silencieux, coordonnant des millions de messages chaque seconde. Voyons comment l’intégrer simplement avec Spring Boot",
+    "en": "In a world where applications must communicate quickly and well, Kafka plays the role of a silent conductor, coordinating millions of messages every second. Let's see how to integrate it simply with Spring Boot"
+  },
+  "integration-de-kafka-dans-une-application-spring-boot-allons-plus-loins": {
+    "fr": "Allons plus loins dans l'exploration de Kafka en découvrant comment mettre en place un mécanisme de retry et en garantissant l'unicité des échanges.",
+    "en": "Let's go further in exploring Kafka by discovering how to set up a retry mechanism and guarantee the uniqueness of exchanges."
+  },
+  "transactional-outbox-la-piece-manquante-entre-votre-base-et-kafka": {
+    "fr": "Entre base de données et Kafka, une panne suffit à créer des incohérences. Découvrez le pattern Transactional Outbox avec Spring Boot pour publier des événements fiables, éviter les messages fantômes et sécuriser vos flux en production.",
+    "en": "Between the database and Kafka, a single failure is enough to create inconsistencies. Discover the Transactional Outbox pattern with Spring Boot to publish reliable events, avoid phantom messages and secure your flows in production."
+  },
+  "frontmatter-pourquoi-lutiliser": {
+    "fr": "Discret mais essentiel, le frontmatter transforme un simple fichier Markdown en contenu structuré et exploitable. De la publication classique aux pipelines RAG, il organise, enrichit et rend vos données réellement utilisables par les outils modernes.",
+    "en": "Discreet but essential, frontmatter turns a simple Markdown file into structured, usable content. From classic publishing to RAG pipelines, it organises, enriches and makes your data truly usable by modern tools."
+  },
+  "ameliorer-son-cache-spring-boot-avec-caffeine-partie-2": {
+    "fr": "Découvrez comment améliorer les performances de votre cache Spring Boot grâce à Caffeine. Gestion du TTL, limitation de taille et stratégie d’éviction LRU : passez d’un cache basique à une solution robuste et adaptée à la production.",
+    "en": "Discover how to improve the performance of your Spring Boot cache thanks to Caffeine. TTL management, size limits and LRU eviction strategy: move from a basic cache to a robust solution suited to production."
+  },
+  "mise-en-cache-avec-redis-dans-spring-boot-partie-3": {
+    "fr": "Redis est un cache distribué en mémoire, rapide et riche en fonctionnalités. Découvrez comment l’intégrer dans Spring Boot, ses avantages et limites, et comment l’exploiter efficacement grâce à RedisInsight.",
+    "en": "Redis is a fast, feature-rich in-memory distributed cache. Discover how to integrate it into Spring Boot, its advantages and limits, and how to use it effectively with RedisInsight."
+  },
+  "mise-en-place-du-cache-dans-une-application-spring-boot": {
+    "fr": "Découvrez comment Spring Boot permet de mettre en place un cache simple et efficace grâce aux annotations. Apprenez à accélérer vos applications, réduire les accès à la base et gérer automatiquement la mise à jour et l’invalidation des données.",
+    "en": "Discover how Spring Boot lets you set up a simple and effective cache thanks to annotations. Learn to speed up your applications, reduce database access and automatically manage data updates and invalidation."
+  },
+  "agrandissons-lorchestre-avec-la-guitare": {
+    "fr": "Plongeons dans l’univers de la guitare virtuelle : reliez clavier et cordes, jouez accords et notes, gérez capo, accordages et distorsion. Chaque touche devient un instrument, offrant un orchestre numérique riche et réaliste.",
+    "en": "Let's dive into the world of the virtual guitar: connect keyboard and strings, play chords and notes, manage capo, tunings and distortion. Every key becomes an instrument, offering a rich and realistic digital orchestra."
+  },
+  "proteger-le-livre-de-comptes-et-le-coffre-fort-avec-jwt-dans-quarkus": {
+    "fr": "Dans une taverne où chaque accès se mérite, la clé ne suffit plus. Avec JWT, l’identité s’efface au profit d’un jeton signé, vérifié à chaque passage. Une autre manière de penser la sécurité : plus fine, plus exigeante, et résolument moderne dans Quarkus.",
+    "en": "In a tavern where every access must be earned, the key is no longer enough. With JWT, identity fades in favor of a signed token, checked on every passage. Another way of thinking about security: finer, more demanding, and resolutely modern in Quarkus."
+  },
+  "gestion-des-taches-asynchrones-avec-spring-boot-et-project-reactor": {
+    "fr": "Project Reactor est au cœur de la programmation réactive avec Spring Boot. Découvrez comment tirer parti de ce paradigme moderne pour gérer des flux de données asynchrones, optimiser vos appels API et manipuler les erreurs avec élégance, grâce à un exemple concret et annoté",
+    "en": "Project Reactor is at the heart of reactive programming with Spring Boot. Discover how to leverage this modern paradigm to handle asynchronous data streams, optimize your API calls and handle errors with elegance, thanks to a concrete, annotated example"
+  },
+  "threads-virtuels-et-gestion-de-fichiers": {
+    "fr": "Découvrez comment exploiter les threads virtuels de Java (Project Loom) dans une application Spring Boot pour optimiser le transfert et l’organisation concurrente de fichiers via SFTP. Un guide pratique illustré, entre simplicité d’implémentation et gains en performance.",
+    "en": "Discover how to make use of Java virtual threads (Project Loom) in a Spring Boot application to optimize the concurrent transfer and organization of files via SFTP. An illustrated practical guide, balancing simplicity of implementation with performance gains."
+  },
+  "http-418-histoire-dune-blague": {
+    "fr": "Le web a ses codes… et ses traditions. Né d’un RFC du 1er avril, le 418 “I’m a teapot” est devenu bien plus qu’une blague : un symbole de la culture ingénieur. Derrière l’absurde, une leçon sur l’élégance et l’esprit qui traversent les protocoles.",
+    "en": "The web has its codes… and its traditions. Born from an April 1st RFC, the 418 “I'm a teapot” has become much more than a joke: a symbol of engineer culture. Behind the absurdity, a lesson in elegance and wit that runs through protocols."
+  },
+  "ludotheque-augmentee-un-rag-local-avec-spring-ai-ollama-et-chroma": {
+    "fr": "Et si votre ludothèque pouvait répondre aux questions de règles en langage naturel ? Dans cet article, nous construisons un pipeline RAG local avec Spring AI, Ollama et Chroma pour interroger un corpus de règles de jeux et obtenir des réponses rapides, sourcées et vérifiables.",
+    "en": "What if your board game library could answer rules questions in natural language? In this article, we build a local RAG pipeline with Spring AI, Ollama and Chroma to query a corpus of game rules and get fast, sourced and verifiable answers."
+  },
+  "application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience": {
+    "fr": "Transformez votre application Spring Boot en véritable forteresse : testez sa résilience avec Resilience4j, exposez ses failles avec Chaos Monkey et validez sa robustesse sous charge avec Gatling, pour qu’elle continue à servir même quand tout vacille.",
+    "en": "Turn your Spring Boot application into a true fortress: test its resilience with Resilience4j, expose its weaknesses with Chaos Monkey and validate its robustness under load with Gatling, so it keeps serving even when everything wavers."
+  },
+  "de-la-question-naturelle-a-la-requete-jpa-tool-calling-avec-spring-ai": {
+    "fr": "Découvrez comment intégré un LLM dans votre application Spring Boot, et faite le interagir avec vos données",
+    "en": "Discover how to integrate an LLM into your Spring Boot application, and make it interact with your data"
+  },
+  "et-si-on-integrait-langchain-dans-spring-boot-partie-1": {
+    "fr": "Découvrez comment intégrer LangChain4j à une application Spring Boot pour exploiter la puissance du modèle Mistral, fleuron de l’IA française, et offrir à vos projets Java une touche d’intelligence sans renier la robustesse du framework.",
+    "en": "Discover how to integrate LangChain4j into a Spring Boot application to harness the power of the Mistral model, a flagship of French AI, and give your Java projects a touch of intelligence without renouncing the framework's robustness."
+  },
+  "et-si-on-integrait-langchain-dans-spring-boot-partie-2": {
+    "fr": "Dans cette deuxième partie, nous allons voir comment donner de la personnalité à notre IA en lui définissant des rôles précis et comment l’enrichir avec des outils capables d’interagir avec notre logique métier, le tout avec LangChain4j et Spring Boot.",
+    "en": "In this second part, we'll see how to give our AI personality by defining precise roles for it, and how to enrich it with tools capable of interacting with our business logic, all with LangChain4j and Spring Boot."
+  },
+  "hommage-a-chuck-norris-le-dernier-commit": {
+    "fr": "Saviez-vous que Chuck Norris a écrit le noyau Linux en une seule ligne de code ? Et que c'était un commentaire ? Saluons le génie du développeur ultime, celui dont le clavier ne possède qu'une touche : victoire !",
+    "en": "Did you know that Chuck Norris wrote the Linux kernel in a single line of code? And that it was a comment? Let's salute the genius of the ultimate developer, the one whose keyboard has only one key: victory!"
+  },
+  "gerer-des-requetes-dynamiques-avec-spring-boot-et-les-sealed-interfaces": {
+    "fr": "Dans cet article, nous abordons la manière de gérer plusieurs structures de requêtes au sein d’un même endpoint grâce au polymorphisme. Une approche claire et maîtrisée, fondée sur les sealed interfaces de Java et les capacités avancées de Jackson.",
+    "en": "In this article, we look at how to handle several request structures within a single endpoint through polymorphism. A clear and controlled approach, based on Java's sealed interfaces and Jackson's advanced capabilities."
+  },
+  "accelerer-son-application-spring-boot-grace-a-lasynchrone": {
+    "fr": "Rendez vos applications Spring Boot plus rapide grâce aux traitements asynchrones. Découvrez comment les mettre en place dans cet article.",
+    "en": "Make your Spring Boot applications faster with asynchronous processing. Discover how to set them up in this article."
+  },
+  "integration-de-jms-dans-une-application-spring-boot": {
+    "fr": "Guide pratique pour intégrer JMS avec Spring Boot et ActiveMQ : envoyez et consommez des messages, configurez le rejeu et la Dead Letter Queue, et adoptez des pratiques fiables pour une communication asynchrone efficace.",
+    "en": "A practical guide to integrating JMS with Spring Boot and ActiveMQ: send and consume messages, configure replay and the Dead Letter Queue, and adopt reliable practices for effective asynchronous communication."
+  },
+  "spring-data-rest-creer-des-api-sans-controllers": {
+    "fr": "Créer une API REST en Spring Boot implique souvent contrôleurs, services et DTO. Pourtant, Spring Data REST permet d’exposer directement les repositories sous forme d’API. Un gain de temps réel… à condition de comprendre ses forces, ses limites et les cas où l’utiliser.",
+    "en": "Building a REST API in Spring Boot often involves controllers, services and DTOs. Yet Spring Data REST lets you expose repositories directly as an API. A real time-saver… provided you understand its strengths, its limits and the cases where to use it."
+  },
+  "touraine-tech-rencontre-avec-des-speakers": {
+    "fr": "Rencontre avec des speakers passionnants et passionné lors de cette édition de Touraine Tech",
+    "en": "Encounters with fascinating and passionate speakers at this edition of Touraine Tech"
+  },
+  "un-mur-de-lampes-a-lave-pour-la-securite": {
+    "fr": "Entre chaos et sécurité, cette lampe à lave virtuelle réinvente le hasard. Inspirée du mur de lave de Cloudflare, elle transforme le mouvement imprévisible de la cire numérique en source d’entropie — rappelant que le désordre, bien maîtrisé, est le plus sûr des gardiens.",
+    "en": "Between chaos and security, this virtual lava lamp reinvents randomness. Inspired by Cloudflare's lava wall, it turns the unpredictable movement of digital wax into a source of entropy — a reminder that disorder, when well tamed, is the safest of guardians."
+  },
+  "elasticsearch-spring-boot-premiers-pas-partie-2": {
+    "fr": "Découvrez comment intégrer Spring Boot à la stack ELK pour centraliser, analyser et visualiser vos logs. De Logback à Elasticsearch, en passant par Logstash et Kibana, mettez en place une supervision complète et efficace de vos applications Java.",
+    "en": "Discover how to integrate Spring Boot with the ELK stack to centralize, analyze and visualize your logs. From Logback to Elasticsearch, via Logstash and Kibana, set up complete and effective monitoring for your Java applications."
+  },
+  "elasticsearch-spring-boot-premiers-pas-partie-1": {
+    "fr": "Découvrez comment intégrer Elasticsearch à Spring Boot pour offrir des recherches full-text rapides et pertinentes. De la configuration aux requêtes, un guide clair pour exploiter la puissance d’Elasticsearch dans vos applications Java.",
+    "en": "Discover how to integrate Elasticsearch with Spring Boot to deliver fast, relevant full-text search. From configuration to queries, a clear guide to harnessing the power of Elasticsearch in your Java applications."
+  },
+  "la-responsabilite-societale-des-entreprises-rse-un-role-majeur-dans-les-entreprises-modernes": {
+    "fr": "La RSE, pilier des entreprises modernes, intègre durabilité et éthique au cœur des stratégies. Découvrez comment des initiatives comme Teamstarter, Treely et Ma Petite Planète renforcent l’engagement des collaborateurs chez SFEIR.",
+    "en": "CSR, a pillar of modern companies, puts sustainability and ethics at the heart of strategies. Discover how initiatives like Teamstarter, Treely and Ma Petite Planète strengthen employee engagement at SFEIR."
+  },
+  "mise-en-place-de-querydsl-dans-une-application-spring-boot": {
+    "fr": "Avec Spring Data JPA, chaque combinaison de filtres impose une nouvelle méthode dans le repository, menant à une explosion du code. QueryDSL apporte une alternative élégante : écrire des requêtes dynamiques, lisibles et maintenables, tout en profitant de la sécurité offerte par le typage.",
+    "en": "With Spring Data JPA, every combination of filters requires a new method in the repository, leading to an explosion of code. QueryDSL offers an elegant alternative: write dynamic, readable and maintainable queries while benefiting from the safety that typing provides."
+  },
+  "integration-de-ldap-dans-une-application-spring-boot-avec-spring-security": {
+    "fr": "Spring Security s’intègre naturellement avec LDAP, un standard pour la gestion des identités. Découvrez comment mettre en place une authentification LDAP dans une application Spring Boot, avec configuration, personnalisation et serveur embarqué pour les tests.",
+    "en": "Spring Security integrates naturally with LDAP, a standard for identity management. Discover how to set up LDAP authentication in a Spring Boot application, with configuration, customization and an embedded server for testing."
+  },
+  "papa-dessine-moi-un-jeu-video": {
+    "fr": "Créer un jeu vidéo peut sembler complexe. Pourtant, l’apprentissage passe par la simplicité. Avec Pong, jeu culte et intemporel, on découvre les bases du développement tout en partageant un moment entre générations. Un projet minimaliste, pédagogique et toujours efficace.",
+    "en": "Creating a video game can seem complex. Yet learning comes through simplicity. With Pong, a cult and timeless game, you discover the basics of development while sharing a moment between generations. A minimalist, educational project that is still effective."
+  },
+  "et-si-vos-prochaines-migrations-etaient-simples": {
+    "fr": "Si pour vous, migration technique rime avec cauchemar, alors vous êtes au bon endroit pour les transformer en doux rêves.",
+    "en": "If technical migration means nightmare to you, then you're in the right place to turn them into sweet dreams."
+  },
+  "implementation-dun-systeme-de-notifications-en-temps-reel-avec-spring-boot-et-server-sent-events": {
+    "fr": "Découvrez comment mettre en place des notifications en temps réel avec Spring Boot grâce à Server-Sent Events (SSE). Une solution simple, efficace et compatible navigateurs pour informer vos utilisateurs instantanément des changements de statut ou d’événements clés.",
+    "en": "Discover how to set up real-time notifications with Spring Boot thanks to Server-Sent Events (SSE). A simple, effective, browser-compatible solution to instantly inform your users of status changes or key events."
+  },
+  "evolution-de-lintelligence-artificielle-un-reve-ancien-devenu-realite-technologique": {
+    "fr": "Depuis les mythes antiques jusqu’aux intelligences artificielles modernes, l’idée de créer une pensée artificielle traverse l’histoire humaine. Entre fiction, science et technologie, l’IA raconte autant notre évolution technique que notre rapport à l’intelligence et à la création.",
+    "en": "From ancient myths to modern artificial intelligences, the idea of creating artificial thought runs through human history. Between fiction, science and technology, AI tells as much about our technical evolution as about our relationship to intelligence and creation."
+  },
+  "developpement-dapplications-en-ligne-de-commande-avec-spring-shell-dans-spring-boot": {
+    "fr": "Spring Shell, intégré à Spring Boot, permet de créer des applications en ligne de commande interactives, modernes et extensibles. Entre productivité, scripts automatisés et commandes enrichies, il offre un cadre robuste pour transformer une simple console en véritable outil métier.",
+    "en": "Spring Shell, integrated into Spring Boot, lets you create interactive, modern and extensible command-line applications. Between productivity, automated scripts and enriched commands, it offers a robust framework for turning a simple console into a genuine business tool."
+  },
+  "les-profils-dans-spring-boot": {
+    "fr": "Les profils Spring Boot permettent d’adapter la configuration et le comportement d’une application selon l’environnement, sans modifier le code. Maîtriser application-xxx.properties est essentiel pour construire des applications claires, maintenables et fiables.",
+    "en": "Spring Boot profiles let you adapt an application's configuration and behavior to the environment without changing the code. Mastering application-xxx.properties is essential for building clear, maintainable and reliable applications."
+  },
+  "creons-un-synthetiseur-en-java": {
+    "fr": "Après avoir exploré comment traiter le son en entrée d'une application Java, il est maintenant l'heure de passer à la génération de son en sortie.",
+    "en": "After exploring how to process sound as input to a Java application, it's now time to move on to generating sound as output."
+  },
+  "cloud-souverainete-et-droit-extraterritorial": {
+    "fr": "Le cloud est devenu une infrastructure centrale des économies modernes. Derrière les promesses de performance et de flexibilité, se posent des questions juridiques et stratégiques majeures, notamment autour du droit extraterritorial et du CLOUD Act.",
+    "en": "The cloud has become a central infrastructure of modern economies. Behind the promises of performance and flexibility lie major legal and strategic questions, particularly around extraterritorial law and the CLOUD Act."
+  },
+  "integration-de-thymeleaf-dans-une-application-spring-boot": {
+    "fr": "Thymeleaf est un moteur de templates moderne et intuitif, parfaitement intégré à Spring Boot. Dans cet article, nous explorons son rôle dans l’architecture MVC, ses avantages, ses limites, et nous illustrons son usage par un exemple concret.",
+    "en": "Thymeleaf is a modern, intuitive template engine, perfectly integrated with Spring Boot. In this article, we explore its role in MVC architecture, its advantages, its limits, and illustrate its use with a concrete example."
+  },
+  "qui-est-responsable-quand-lia-contribue-le-cas-matplotlib-qui-bouscule-lopen-source": {
+    "fr": "Le refus d’une pull request générée par un agent IA sur Matplotlib a déclenché un échange inédit entre mainteneur humain et contributeur autonome.",
+    "en": "The rejection of a pull request generated by an AI agent on Matplotlib triggered an unprecedented exchange between a human maintainer and an autonomous contributor."
+  },
+  "gerer-les-erreurs-dans-spring-boot-ce-quil-faut-dire-et-ce-quil-faut-taire": {
+    "fr": "Structurer ses erreurs HTTP ne suffit pas. Une API mature sait expliquer les erreurs métier, taire les détails techniques et rester volontairement floue sur la sécurité. Car bien gérer les erreurs, c’est surtout savoir ce que l’on choisit de révéler… et ce qu’il vaut mieux garder pour soi.",
+    "en": "Structuring your HTTP errors is not enough. A mature API knows how to explain business errors, keep technical details quiet and remain deliberately vague on security. Because handling errors well is above all knowing what you choose to reveal… and what is better kept to yourself."
+  },
+  "java-26-quoi-de-neuf": {
+    "fr": "Java poursuit son évolution avec mesure. Cette version n’apporte pas de révolution, mais consolide des fondations essentielles : un pas de plus pour faire respecter l’immuabilité avec la JEP 500, et le nettoyage d’un héritage devenu inutile avec la JEP 504.",
+    "en": "Java continues to evolve with restraint. This release brings no revolution, but consolidates essential foundations: one more step toward enforcing immutability with JEP 500, and the cleanup of a legacy that has become useless with JEP 504."
+  },
+  "internationalisation-i18n-et-localisation-l10n-avec-spring-boot-comment-rendre-vos-applications-multilingues": {
+    "fr": "La gestion du multilingue est essentielle pour des applications globales. Découvrez comment Spring Boot facilite l’internationalisation et la localisation, en traduisant messages et formats de données selon la langue et la culture de chaque utilisateur.",
+    "en": "Managing multiple languages is essential for global applications. Discover how Spring Boot facilitates internationalization and localization, translating messages and data formats according to each user's language and culture."
+  },
+  "mise-en-place-de-r2dbc-dans-une-application-spring-boot": {
+    "fr": "Découvrez comment intégrer R2DBC dans une application Spring Boot réactive pour gérer vos données de manière fluide et non bloquante. Cet article explique les concepts, les dépendances nécessaires et un exemple concret de gestion d’entités.",
+    "en": "Discover how to integrate R2DBC into a reactive Spring Boot application to manage your data in a smooth, non-blocking way. This article explains the concepts, the necessary dependencies and a concrete example of entity management."
+  },
+  "resilience-applicative-avec-resilience4j-et-spring-boot": {
+    "fr": "Découvrez comment rendre vos applications Spring Boot plus résilientes avec Resilience4j : circuit breaker, retry, rate limiter, bulkhead et time limiter, expliqués clairement avec des exemples concrets et des bonnes pratiques pour tolérer les pannes.",
+    "en": "Discover how to make your Spring Boot applications more resilient with Resilience4j: circuit breaker, retry, rate limiter, bulkhead and time limiter, explained clearly with concrete examples and best practices for tolerating failures."
+  },
+  "validation-spring-boot-du-standard-au-sur-mesure": {
+    "fr": "La validation des données est un pilier essentiel pour garantir la fiabilité d’une application. Avec Spring Boot, les annotations offrent un moyen simple et puissant d’assurer cette qualité. Découvrons ensemble comment les utiliser, les étendre et en tirer le meilleur parti.",
+    "en": "Data validation is an essential pillar for guaranteeing an application's reliability. With Spring Boot, annotations offer a simple and powerful way to ensure this quality. Let's discover together how to use them, extend them and get the most out of them."
+  },
+  "vers-un-standard-des-erreurs-http": {
+    "fr": "Bien gérer les erreurs HTTP ne s’arrête pas au choix du bon code retour. Avec la RFC 9457 et ProblemDetail, Spring Boot propose aujourd’hui une approche standard, lisible et robuste pour décrire précisément les erreurs de vos API.",
+    "en": "Handling HTTP errors well doesn't stop at choosing the right return code. With RFC 9457 and ProblemDetail, Spring Boot now offers a standard, readable and robust approach to describe your API errors precisely."
+  },
+  "grokipedia-une-simple-encyclopedie": {
+    "fr": "Grokipedia est une encyclopédie en ligne apparue à la fin de l'années 2025, se présentant comme une alternative à Wikipedia. Elle se distingue par un fonctionnement entièrement automatisé : ses articles sont rédigés et mis à jour par une intelligence artificielle.",
+    "en": "Grokipedia is an online encyclopedia that appeared at the end of 2025, presenting itself as an alternative to Wikipedia. It stands out for its fully automated operation: its articles are written and updated by an artificial intelligence."
+  },
+  "planifier-des-taches-avec-spring-boot-et-quartz-scheduler": {
+    "fr": "Dans une application moderne, planifier des tâches ne se limite plus à quelques annotations. Quand les besoins se complexifient, Quartz s’impose comme une solution robuste. Découvrez comment l’intégrer à Spring Boot, configurer un scheduler persistant et gérer concrètement vos jobs.",
+    "en": "In a modern application, scheduling tasks is no longer limited to a few annotations. When requirements become more complex, Quartz stands out as a robust solution. Discover how to integrate it with Spring Boot, configure a persistent scheduler and concretely manage your jobs."
+  },
+  "architecture-hexagonale-en-java-relier-ddd-design-patterns-et-code-concret": {
+    "fr": "Relier le métier au code sans le noyer dans la technique : voilà l’enjeu. Cet article montre comment l’architecture hexagonale en Java permet d’articuler DDD et design patterns pour construire un cœur métier clair, testable et durable.",
+    "en": "Connecting the business to the code without drowning it in technology: that's the challenge. This article shows how hexagonal architecture in Java makes it possible to combine DDD and design patterns to build a clear, testable and durable business core."
+  },
+  "creation-dun-systeme-de-gestion-daudit-avec-spring-boot-et-spring-data-envers": {
+    "fr": "Assurez la traçabilité de vos données avec Spring Boot et Spring Data Envers. Découvrez comment auditer automatiquement vos entités, gérer l’historique des modifications et exposer une API REST pour consulter les révisions en toute simplicité.",
+    "en": "Ensure the traceability of your data with Spring Boot and Spring Data Envers. Discover how to automatically audit your entities, manage modification history and expose a REST API to consult revisions with ease."
+  },
+  "decouverte-des-actuators-dans-spring-boot": {
+    "fr": "Vous connaissez les actuators dans Spring Boot ? Si non, c'est article est fait pour vous afin de les découvrir; Si oui découvrez comment les personnaliser et créer les votre.",
+    "en": "Do you know about actuators in Spring Boot? If not, this article is for you to discover them; if so, find out how to customize them and create your own."
+  },
+  "advent-of-code-2025": {
+    "fr": "L'Advent of Code, vient de se finir, il est temps de faire un tour des problèmes proposé cette année. Et pourquoi pas, mettre l'IA au défi pour voir si maintenant elle arrive à suivre ce genre de problème.",
+    "en": "Advent of Code has just ended, it's time to take a look at the problems proposed this year. And why not, challenge AI to see if it can now keep up with this kind of problem."
+  },
+  "spring-modulith-du-monolith-aux-modules": {
+    "fr": "Spring Modulith propose une approche structurée du développement monolithique, en organisant l’application en modules clairs et indépendants. Découvrons ses principes, ses avantages, et un exemple concret d’implémentation illustrant son lien naturel avec le DDD.",
+    "en": "Spring Modulith offers a structured approach to monolithic development, organizing the application into clear, independent modules. Let's discover its principles, its advantages, and a concrete implementation example illustrating its natural link with DDD."
+  },
+  "spring-boot-creer-votre-propre-starter": {
+    "fr": "Découvrez comment créer votre propre starter Spring Boot, centraliser la configuration et fournir des services réutilisables. À travers un exemple concret, apprenez à rendre vos applications plus cohérentes, modulaires et faciles à maintenir.",
+    "en": "Discover how to create your own Spring Boot starter, centralize configuration and provide reusable services. Through a concrete example, learn how to make your applications more consistent, modular and easy to maintain."
+  },
+  "spring-boot-multi-datasource": {
+    "fr": "Ah, Spring Boot et son autoconfiguration magique pour une base unique… mais quand il faut gérer plusieurs bases ? Découvrez comment orchestrer plusieurs datasources, maintenir l’atomicité des transactions et structurer votre code proprement avec Spring Boot et JPA.",
+    "en": "Ah, Spring Boot and its magic autoconfiguration for a single database… but what about managing several databases? Discover how to orchestrate multiple datasources, maintain transaction atomicity and structure your code cleanly with Spring Boot and JPA."
+  },
+  "et-si-la-premiere-pandemie-moderne-avait-eu-lieu-dans-un-jeu-video": {
+    "fr": "Lorsque l’épidémie du “Corrupted Blood” frappa World of Warcraft, nul ne se doutait qu’un simple bug deviendrait un cas d’école. Entre chaos numérique, comportements imprévisibles et leçons pour la science, ce phénomène reste un jalon majeur de l’histoire du jeu.",
+    "en": "When the “Corrupted Blood” epidemic struck World of Warcraft, no one suspected that a simple bug would become a textbook case. Between digital chaos, unpredictable behaviors and lessons for science, this phenomenon remains a major milestone in gaming history."
+  },
+  "le-product-owner-dont-vous-etes-le-heros-epopee-en-terre-corporate": {
+    "fr": "Plongez dans l’épopée la plus improbable du monde agile : un Product Owner en quête d’un MVP, d’un backlog dompté et d’un poisson virtuel lancé avec dignité. Une journée ordinaire, donc, mais version légendaire.",
+    "en": "Dive into the most improbable epic of the agile world: a Product Owner in search of an MVP, a tamed backlog and a virtual fish launched with dignity. An ordinary day, then, but legendary edition."
+  },
+  "le-dev-dont-vous-etes-le-heros-devoxx-or-die": {
+    "fr": "Plongez au cœur d’une aventure façon “livre dont vous êtes le héros”, mais vécue dans les couloirs de Devoxx. Entre conférences, bugs imprévus et choix cruciaux, chaque décision influence votre stress, votre énergie… et l’issue de votre journée.",
+    "en": "Dive into the heart of an adventure in the style of a “choose your own adventure” book, but lived in the corridors of Devoxx. Between talks, unexpected bugs and crucial choices, every decision influences your stress, your energy… and the outcome of your day."
+  },
+  "boostez-votre-application-spring-boot-grace-aux-design-patterns": {
+    "fr": "Les design patterns ne sont pas des vestiges du passé : ils structurent toujours nos applications modernes. À travers un CRUD Spring Boot, découvrons comment Builder, Factory, Strategy et Proxy s’allient pour un code clair, extensible et respectueux des bonnes pratiques.",
+    "en": "Design patterns are not relics of the past: they still structure our modern applications. Through a Spring Boot CRUD, let's discover how Builder, Factory, Strategy and Proxy combine for clear, extensible code that respects best practices."
+  },
+  "deboguer-lintuition-chronique-technique-dun-futur-ou-le-code-secrit-tout-seul": {
+    "fr": "En 2030, la science-fiction sera le quotidien des équipes IT : l’IA générative aura colonisé les produits, les agents autonomes les back-offices, et on ne parlera plus de POC mais de scale. Reste une question : quel métier tech sera la rock star de 2030 ?",
+    "en": "In 2030, science fiction will be the daily reality of IT teams: generative AI will have taken over products, autonomous agents the back offices, and we will no longer talk about POCs but about scale. One question remains: which tech job will be the rock star of 2030?"
+  },
+  "le-developpement-dont-vous-etes-le-heros-chroniques-dune-journee-en-terre-agile": {
+    "fr": "Plongez dans une journée en Terre Agile, où bugs imprévus, features stratégiques et dettes techniques rythment le quotidien d’un développeur. Entre choix rapides et décisions réfléchies, chaque action influence le stress, le backlog et l’état du build.",
+    "en": "Dive into a day in Agile Land, where unexpected bugs, strategic features, and technical debt set the pace of a developer's daily life. Between quick choices and well-thought-out decisions, every action affects stress, the backlog, and the state of the build."
+  },
+  "versioning-des-api-dans-spring-boot-guide-complet": {
+    "fr": "Découvrez comment mettre en place un versioning d’API propre, maintenable et évolutif avec Spring Boot. Nous explorerons les approches classiques (URL, query params, headers), les bonnes pratiques modernes ainsi que les nouveautés introduites avec Spring Framework 7 et Spring Boot 4.",
+    "en": "Find out how to set up clean, maintainable, and scalable API versioning with Spring Boot. We will explore the classic approaches (URL, query params, headers), modern best practices, and the new features introduced with Spring Framework 7 and Spring Boot 4."
+  },
+  "junit-6-le-successeur-de-junit-5-est-la": {
+    "fr": "Après huit ans de stabilité, JUnit 6 prend la relève du vénérable JUnit 5.",
+    "en": "After eight years of stability, JUnit 6 takes over from the venerable JUnit 5."
+  },
+  "tutoriel-java-sound-transformer-le-son-du-microphone-en-images-temps-reel": {
+    "fr": "Vous savez capturer du son, mais savez-vous le montrer ? Plongez au cœur de l'API Java Sound et apprenez à convertir le flux de votre microphone en une visualisation graphique dynamique. Ne vous contentez plus d'entendre vos données, visualisez-les !",
+    "en": "You know how to capture sound, but do you know how to show it? Dive into the heart of the Java Sound API and learn how to turn your microphone's stream into a dynamic graphic visualization. Don't just listen to your data, visualize it!"
+  },
+  "les-propheties-cybernetiques-de-mary-shelley": {
+    "fr": "Une lecture contemporaine de Frankenstein comme premier récit sur l’intelligence artificielle et la responsabilité de ses créateurs",
+    "en": "A contemporary reading of Frankenstein as the first story about artificial intelligence and the responsibility of its creators"
+  },
+  "oubliez-le-vibe-coding-passez-au-sdd": {
+    "fr": "M définit la mission, Q prépare les gadgets, Bond agit. En développement, le Specification Driven Development (SDD) fait pareil : tu spécifies, l’IA code. Avec des outils comme Spec Kit, les spécifications deviennent des logiciels opérationnels — rigueur de M, ingéniosité de Q, efficacité de Bond.",
+    "en": "M defines the mission, Q prepares the gadgets, Bond acts. In development, Specification Driven Development (SDD) does the same: you specify, the AI codes. With tools like Spec Kit, specifications become working software - the rigor of M, the ingenuity of Q, the efficiency of Bond."
+  },
+  "java-25-quelles-sont-les-nouveautes": {
+    "fr": "Java 25 vient de sortir : découvrez les nouveautés et améliorations de cette version LTS",
+    "en": "Java 25 has just been released: discover what's new and improved in this LTS version"
+  },
+  "spring-aop-comprendre-la-programmation-orientee-aspect-dans-spring": {
+    "fr": "Découvrez comment Spring AOP simplifie l’intégration de fonctionnalités transversales telles que la sécurité, la journalisation ou les transactions. Un voyage au cœur d’une approche modulaire, parfaitement intégrée à l’écosystème Spring.",
+    "en": "Discover how Spring AOP simplifies the integration of cross-cutting concerns such as security, logging, or transactions. A journey into the heart of a modular approach, perfectly integrated into the Spring ecosystem."
+  },
+  "jug-summer-camp-2025-le-recap-complet-de-ledition-de-la-rochelle": {
+    "fr": "Vous avez manqué le JUG Summer Camp 2025 à La Rochelle ? sfeir.dev vous résume les conférences tech incontournables, les talks à ne pas rater, et les temps forts de l’événement. Une plongée éclairée dans l’univers Java, cloud et front-end de demain.",
+    "en": "Missed the JUG Summer Camp 2025 in La Rochelle? sfeir.dev rounds up the must-see tech talks, the sessions you shouldn't miss, and the highlights of the event. An insightful dive into the Java, cloud, and front-end world of tomorrow."
+  },
+  "jodorowsky-prophete-de-lere-dataiste-la-vision-des-technoperes": {
+    "fr": "Le dataïsme érige les données en nouvelle foi. Face à cette religion sans âme, Jodorowsky, prophète visionnaire, dénonce l’oubli de l’humain dans Les Technopères et propose une révolte intérieure, entre alchimie, sagesse et refus de la machine froide.",
+    "en": "Dataism elevates data to a new faith. Faced with this soulless religion, Jodorowsky, a visionary prophet, denounces the forgetting of the human in The Technopriests and calls for an inner revolt, somewhere between alchemy, wisdom, and rejection of the cold machine."
+  },
+  "il-etait-une-fois-spring-boot": {
+    "fr": "Salut, jeune explorateur du monde numérique ! Aujourd’hui, c’est moi, Spring Boot, qui viens te conter mon histoire, de mes débuts à aujourd’hui.",
+    "en": "Hi there, young explorer of the digital world! Today, it's me, Spring Boot, here to tell you my story, from my beginnings to today."
+  },
+  "integration-deasy-rules-dans-une-application-spring-boot": {
+    "fr": "Découvrez comment intégrer Easy Rules dans une application Spring Boot pour gérer des règles métier avec simplicité.",
+    "en": "Discover how to integrate Easy Rules into a Spring Boot application to manage business rules with ease."
+  },
+  "demystifier-les-regex": {
+    "fr": "Souvent jugées obscures, les expressions régulières sont pourtant des outils puissants pour manipuler le texte. Cet article vous propose une plongée claire et progressive dans leur histoire, leur logique et leurs usages, pour enfin dompter ces mystérieux motifs.",
+    "en": "Often seen as obscure, regular expressions are actually powerful tools for manipulating text. This article offers a clear, step-by-step dive into their history, their logic, and their uses, so you can finally tame these mysterious patterns."
+  },
+  "limiter-les-appels-a-son-api-rest-avec-bucket4j": {
+    "fr": "Dans un monde où les API sont constamment sollicitées, savoir maîtriser le volume des requêtes devient une nécessité. Cet article propose un tour d’horizon des principales méthodes de rate limiting dans une application Spring Boot.",
+    "en": "In a world where APIs are constantly being hit with requests, knowing how to control request volume becomes a necessity. This article offers an overview of the main rate-limiting methods in a Spring Boot application."
+  },
+  "snake-un-classique-intemporel-a-redecouvrir-par-le-code": {
+    "fr": "Né sur les écrans monochromes des téléphones d’antan, Snake est bien plus qu’un simple jeu d’arcade : c’est une madeleine de Proust pour toute une génération. Cet article vous propose de plonger dans l’histoire fascinante du serpent numérique, puis d’explorer comment lui donner vie en Python.",
+    "en": "Born on the monochrome screens of old-school phones, Snake is much more than a simple arcade game: it's a madeleine de Proust for an entire generation. This article invites you to dive into the fascinating history of the digital snake, then explore how to bring it to life in Python."
+  },
+  "tetris-un-classique-intemporel-a-redecouvrir-par-le-code": {
+    "fr": "Né en pleine Guerre froide, Tetris a su conquérir le monde grâce à la simplicité de ses mécaniques et la profondeur de son gameplay. Dans cet article, nous revenons sur son histoire fascinante et vous montrons comment lui donner vie en Java, bloc par bloc.",
+    "en": "Born in the middle of the Cold War, Tetris conquered the world thanks to the simplicity of its mechanics and the depth of its gameplay. In this article, we look back at its fascinating history and show you how to bring it to life in Java, block by block."
+  },
+  "il-etait-une-fois-amazon": {
+    "fr": "Du garage de Seattle à géant de la tech, découvrez l'histoire derrière l'un des A de GAFA.",
+    "en": "From a Seattle garage to a tech giant, discover the story behind one of the A's in GAFA."
+  },
+  "gerer-et-superviser-ses-applications-avec-spring-boot-admin": {
+    "fr": "La supervision des applications est cruciale dans un monde numérique. Spring Boot Admin offre une solution puissante pour gérer vos services Spring Boot. Découvrez ses atouts, ses limites et comment l’implémenter efficacement.",
+    "en": "Application monitoring is crucial in a digital world. Spring Boot Admin offers a powerful solution for managing your Spring Boot services. Discover its strengths, its limitations, and how to implement it effectively."
+  },
+  "maitrisez-les-tests-de-charge-avec-gatling-pour-spring-boot": {
+    "fr": "Les applications Spring Boot nécessitent des tests de performance rigoureux pour garantir leur robustesse sous charge. Découvrez comment Gatling permet de simuler des scénarios réalistes et d’optimiser vos APIs.",
+    "en": "Spring Boot applications require rigorous performance testing to ensure they remain robust under load. Discover how Gatling lets you simulate realistic scenarios and optimize your APIs."
+  },
+  "blocage-des-sites-pour-adultes-en-france-loi-bras-de-fer-et-explosion-des-vpn": {
+    "fr": "Depuis le 4 juin 2025, plusieurs sites pour adultes sont bloqués en France. En cause : la loi SREN sur la vérification d’âge. Entre protection des mineurs, vie privée et contournements via VPN, un nouveau front s’ouvre dans la régulation du numérique.",
+    "en": "Since June 4, 2025, several adult websites have been blocked in France. The reason: the SREN law on age verification. Between protecting minors, privacy, and VPN workarounds, a new front is opening in digital regulation."
+  },
+  "revolutionner-la-gestion-des-regles-metier-integrer-rulebook-dans-spring-boot": {
+    "fr": "Découvrez comment intégrer RuleBook à Spring Boot pour gérer vos règles métier avec simplicité et modularité. Grâce à Spring AOP, appliquez des validations robustes dans une application de gestion de compte bancaire.",
+    "en": "Discover how to integrate RuleBook with Spring Boot to manage your business rules with simplicity and modularity. Thanks to Spring AOP, apply robust validations in a bank account management application."
+  },
+  "vous-revez-de-donner-un-talk-mais-nosez-pas-voici-mon-retour-dexperience": {
+    "fr": "Donner une conférence, ce n’est pas rien — surtout la première fois. Du syndrome de l’imposteur aux répétitions, de la recherche du sujet à l’adrénaline sur scène… voici le récit de mon tout premier talk, vécu de l’intérieur.",
+    "en": "Giving a talk is no small thing - especially the first time. From impostor syndrome to rehearsals, from finding the right topic to the adrenaline on stage... here is the story of my very first talk, lived from the inside."
+  },
+  "maitrisez-vos-regles-metier-integrez-drools-dans-spring-boot": {
+    "fr": "Découvrez comment intégrer Drools dans Spring Boot pour gérer vos règles métier avec flexibilité ! À travers un cas pratique bancaire, apprenez à configurer Drools, appliquer des règles dynamiques et booster la modularité de vos applications. Plongez dans ce guide complet pour devenir un pro !",
+    "en": "Discover how to integrate Drools into Spring Boot to manage your business rules with flexibility! Through a practical banking use case, learn how to configure Drools, apply dynamic rules, and boost the modularity of your applications. Dive into this complete guide to become a pro!"
+  },
+  "mise-en-place-de-hateoas-dans-spring-boot-un-guide-pratique": {
+    "fr": "Découvrez comment HATEOAS révolutionne vos APIs REST avec Spring Boot ! Cet article vous guide pas à pas : principes, avantages, installation et exemple concret. Plongez dans le niveau 3 de Richardson et boostez la découvrabilité de vos services !",
+    "en": "Discover how HATEOAS revolutionizes your REST APIs with Spring Boot! This article guides you step by step: principles, benefits, setup, and a concrete example. Dive into level 3 of the Richardson maturity model and boost the discoverability of your services!"
+  },
+  "maitrisez-votre-architecture-spring-boot-avec-archunit": {
+    "fr": "Maîtrisez votre architecture Spring Boot avec ArchUnit ! Cette bibliothèque teste vos règles architecturales via des tests unitaires. Vérifiez que vos contrôleurs, services et repositories respectent les dépendances définies. Intégrez-la facilement et prévenez les dettes techniques dès aujourd'hui !",
+    "en": "Master your Spring Boot architecture with ArchUnit! This library tests your architectural rules through unit tests. Check that your controllers, services, and repositories respect the dependencies you have defined. Integrate it easily and prevent technical debt today!"
+  },
+  "generer-vos-client-dapi-a-partir-de-leur-specification-openapi": {
+    "fr": "Et si générer vos clients d’API devenait un jeu d’enfant ? Découvrez comment le plugin Maven openapi-generator-maven-plugin transforme vos spécifications OpenAPI en code prêt à l’emploi. Avantages, limites et cas pratique : plongez dans cet outil qui booste votre productivité !",
+    "en": "What if generating your API clients became child's play? Discover how the openapi-generator-maven-plugin turns your OpenAPI specifications into ready-to-use code. Benefits, limitations, and a practical example: dive into this tool that boosts your productivity!"
+  },
+  "mapstruct-dites-adieu-au-code-repetitif": {
+    "fr": "Marre d’écrire des mappers Java à la main ? Découvrez MapStruct, la bibliothèque qui automatise vos conversions d’objets avec élégance et performance. Plongez dans ce guide pour tout savoir : avantages, exemples pratiques et astuces pour simplifier vos projets !",
+    "en": "Tired of writing Java mappers by hand? Discover MapStruct, the library that automates your object conversions with elegance and performance. Dive into this guide to learn everything: benefits, practical examples, and tips to simplify your projects!"
+  },
+  "comment-personnaliser-la-banniere-dun-projet-quarkus": {
+    "fr": "Personnaliser son projet Quarkus dans les moindres détails, même la bannière, c'est possible ! On vous dit tout dans cet article.",
+    "en": "Customizing your Quarkus project down to the smallest detail, even the banner, is possible! We'll tell you everything in this article."
+  },
+  "votre-api-rest-est-elle-vraiment-restful": {
+    "fr": "Vos API ne sont pas totalement RESTful et je vous explique pourquoi. Découvrez comment passer d’une simple API sur HTTP à une véritable API RESTful, claire, efficace et conforme aux principes du web moderne.",
+    "en": "Your APIs aren't fully RESTful, and I'll explain why. Find out how to go from a simple HTTP API to a truly RESTful API that is clear, efficient, and aligned with the principles of the modern web."
+  },
+  "quarkus-definition": {
+    "fr": "Mais au fait, c'est quoi Quarkus, ce petit nouveau dans l'écosystème java qui fait concurrence à Spring ? La réponse dans ce Késako !",
+    "en": "But what exactly is Quarkus, this newcomer in the Java ecosystem giving Spring a run for its money? The answer in this explainer!"
+  },
+  "introduisez-du-chaos-dans-votre-application-spring-boot": {
+    "fr": "Le chaos n'est pas une menace, mais un révélateur : il expose les failles et forge la résilience. Découvrez comment Chaos Monkey met votre application Spring Boot à l'épreuve pour la rendre plus robuste que jamais.",
+    "en": "Chaos isn't a threat, but a revealer: it exposes weaknesses and forges resilience. Discover how Chaos Monkey puts your Spring Boot application to the test to make it more robust than ever."
+  },
+  "armee-des-singes-du-chaos-definition": {
+    "fr": "Découvrez pourquoi introduire du chaos dans votre infrastructure, une pratique qui peut sembler contre-intuitive, peut finalement vous permettre d'être plus résilient.",
+    "en": "Discover why introducing chaos into your infrastructure, a practice that may seem counterintuitive, can ultimately make you more resilient."
+  },
+  "securisez-vos-api-avec-spring-security-acces-par-role": {
+    "fr": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et le contrôle d'accès par rôles.",
+    "en": "Protecting an API is essential to keep data safe and prevent unauthorized access. In this article, find out how to secure your endpoints with Spring Security and role-based access control."
+  },
+  "migration-versioning-de-base-de-donnees-dans-une-application-spring-boot": {
+    "fr": "\\\"Mais comment ma base de données en-elle arrivé là ?\\\" C'est pour répondre à ce genre de question que des outils de migration et de versioning existent. Découvrez Flyway et Liquibase et comment les utiliser dans une application Spring Boot.",
+    "en": "\"But how did my database end up like this?\" That's the kind of question database migration and versioning tools are meant to answer. Discover Flyway and Liquibase and how to use them in a Spring Boot application."
+  },
+  "ddd-definition": {
+    "fr": "DDD, deux sigles pour deux approches différentes ! L'une structure votre logiciel autour du métier, l'autre place l'expérience utilisateur au centre du développement. Découvrez leurs différences et comment les combiner pour créer des applications à la fois performantes et intuitives dans ce Késako !",
+    "en": "DDD, two acronyms for two different approaches! One structures your software around the business domain, the other puts the user experience at the center of development. Discover their differences and how to combine them to create applications that are both high-performing and intuitive in this explainer!"
+  },
+  "securisez-vos-api-avec-spring-security-jwt": {
+    "fr": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et l'authentification par JSON Web Token.",
+    "en": "Protecting an API is essential to keep data safe and prevent unauthorized access. In this article, find out how to secure your endpoints with Spring Security and JSON Web Token authentication."
+  },
+  "securisez-vos-api-avec-spring-security-basic-auth": {
+    "fr": "Protéger une API est essentiel pour garantir la sécurité des données et prévenir les accès non autorisés. Dans cet article, découvrez comment sécuriser vos endpoints avec Spring Security et l'authentification Basic Auth, une méthode simple et efficace pour débuter dans la sécurisation d'API.",
+    "en": "Protecting an API is essential to keep data safe and prevent unauthorized access. In this article, find out how to secure your endpoints with Spring Security and Basic Auth, a simple and effective way to get started with API security."
+  },
+  "il-etait-une-fois-microsoft": {
+    "fr": "Découvrez comment Microsoft, pionnier de la tech, révolutionne le quotidien : de Windows à Xbox, en passant par l'IA avec OpenAI et GitHub Copilot. Entre innovations, gaming, et intelligence artificielle, l’entreprise façonne le futur tout en consolidant sa place de leader mondial.",
+    "en": "Discover how Microsoft, a tech pioneer, is transforming everyday life: from Windows to Xbox, and on to AI with OpenAI and GitHub Copilot. Between innovations, gaming, and artificial intelligence, the company is shaping the future while strengthening its position as a global leader."
+  },
+  "elk-definition": {
+    "fr": "Découvrez ce qui se cache derrière l'acronyme ELK, cette suite d'outils devenue incontournable pour analyser et visualiser vos logs applicatives.",
+    "en": "Discover what's behind the ELK acronym, this suite of tools that has become essential for analyzing and visualizing your application logs."
+  },
+  "spring-boot-graphql": {
+    "fr": "Partez à l'aventure dans ce guide pas à pas dont l'objectif final est d'intégrer des API GraphQL dans des applications Spring Boot.",
+    "en": "Set off on an adventure in this step-by-step guide whose end goal is to integrate GraphQL APIs into Spring Boot applications."
+  },
+  "partie-1-mise-en-place": {
+    "fr": "Apprenez à initialiser GraphQL dans une application Spring Boot. En quelques étapes, configurez votre projet avec les dépendances nécessaires et préparez-vous à explorer les avantages de GraphQL pour une gestion de données efficace et ciblée.",
+    "en": "Learn how to set up GraphQL in a Spring Boot application. In just a few steps, configure your project with the necessary dependencies and get ready to explore the benefits of GraphQL for efficient, targeted data management."
+  },
+  "partie-2-le-schema": {
+    "fr": "Plongez au cœur du schéma GraphQL et découvrez comment il définit la structure, les règles et la sécurité de vos données dans une API. Apprenez pourquoi ce contrat entre client et serveur est essentiel et préparez-vous à configurer votre propre schéma dans Spring Boot.",
+    "en": "Dive into the heart of the GraphQL schema and discover how it defines the structure, rules, and security of your data in an API. Learn why this contract between client and server is essential and get ready to configure your own schema in Spring Boot."
+  },
+  "partie-3-controllers": {
+    "fr": "Dans cette section, nous allons donner vie à notre schéma GraphQL en créant les entités Java correspondantes. Nous mettrons en place des contrôleurs adaptés pour gérer les requêtes et mutations via les annotations de Spring for GraphQL.",
+    "en": "In this section, we will bring our GraphQL schema to life by creating the corresponding Java entities. We will set up the right controllers to handle queries and mutations through Spring for GraphQL annotations."
+  },
+  "partie-4-tests-unitaires": {
+    "fr": "Il est maintenant l'heure de tester notre API via des tests unitaires, mais comment les mettre en place dans Spring Boot ? C'est ce que nous allons voir dans cet article.",
+    "en": "Now it's time to test our API with unit tests, but how do you set them up in Spring Boot? That's what we'll see in this article."
+  },
+  "partie-5-documentation": {
+    "fr": "Mais comment documenter mon API GraphQL ? Et surtout comment puis-je la tester via l'équivalent d'un swagger ? C'est ce que nous allons voir dans cet article.",
+    "en": "But how do you document your GraphQL API? And above all, how can you test it through the equivalent of Swagger? That's what we'll see in this article."
+  },
+  "partie-6-gestion-des-erreurs": {
+    "fr": "Comment gérer efficacement les erreurs dans une API GraphQL avec Spring Boot ? En utilisant DataFetcherExceptionResolver, qui centralise la gestion des erreurs, et c'est ce que nous allons mettre en place dans cet article.",
+    "en": "How do you handle errors effectively in a GraphQL API with Spring Boot? By using DataFetcherExceptionResolver, which centralizes error handling, and that's what we'll set up in this article."
+  },
+  "il-etait-une-fois-java": {
+    "fr": "Java, un langage de programmation qui approche la trentaine. Vieux langage poussiéreux ou rock star qui en a encore sous le capot ?",
+    "en": "Java, a programming language approaching its thirties. A dusty old language, or a rock star that still has plenty under the hood?"
+  },
+  "vidocq-un-hacker-entre-realite-et-mythe": {
+    "fr": "Chaque jour de l'Avent, retrouvez une courte anecdote du monde de la tech ! Aujourd'hui, plongez dans la vie d'Eugène-François Vidocq, le criminel repenti devenu pionnier de la police moderne. Entre déguisements, manipulations et innovations, son histoire rappelle celle des hackers d’aujourd’hui !",
+    "en": "Each day of Advent, discover a short story from the world of tech! Today, dive into the life of Eugene-Francois Vidocq, the reformed criminal turned pioneer of modern policing. Between disguises, manipulation, and innovation, his story echoes that of today's hackers!"
+  },
+  "papa-je-veux-un-pokedex-partie-3": {
+    "fr": "Dernière ligne droite ! Notre Pokédex prend vie avec les dernières fonctionnalités. C’est l’heure de vérité pour cet outil de dresseur en herbe : sera-t-il à la hauteur des attentes d’un enfant de 5 ans ?",
+    "en": "The home stretch! Our Pokedex comes to life with the final features. It's the moment of truth for this budding trainer's tool: will it live up to a 5-year-old's expectations?"
+  },
+  "mais-pourquoi-ecris-tu": {
+    "fr": "Pourquoi se lancer dans l'écriture ? Simple besoin de se dépasser, envie de partager ou véritable vocation ? Petite introspection dans ma vie d'auteur.",
+    "en": "Why start writing? A simple need to push yourself, a desire to share, or a true calling? A bit of introspection into my life as an author."
+  },
+  "papa-je-veux-un-pokedex-partie-2": {
+    "fr": "Continuons notre aventure à la recherche de solutions pour créer un Pokédex qui atteindra le niveau d'exigence fixé par un enfant de 5 ans à son papa codeur.",
+    "en": "Let's continue our adventure in search of solutions to build a Pokedex that will meet the bar set by a 5-year-old for his developer dad."
+  },
+  "comprendre-les-annotations-dans-spring-boot": {
+    "fr": "On peut rapidement se perdre dans la jungle des annotations Spring Boot, si vous souhaitez y trouver votre chemin, suivez le guide.",
+    "en": "It's easy to get lost in the jungle of Spring Boot annotations, so if you want to find your way, follow the guide."
+  },
+  "papa-je-veux-un-pokedex-partie-1": {
+    "fr": "Qu'est ce qu'on ne ferait pas pour nos chères petites têtes blondes, surtout quand ils ont compris ce que l'on pouvait faire en codant. Suivez les pérégrinations d'un papa codeur qui cherche à faire plaisir à son fils en lui codant un Pokédex.",
+    "en": "What wouldn't we do for our little ones, especially when they've figured out what you can do with code. Follow the journey of a developer dad trying to make his son happy by building him a Pokedex."
+  },
+  "soap-definition": {
+    "fr": "Plongez dans l'univers fascinant de SOAP, un protocole essentiel pour des échanges sécurisés sur le web. Découvrez ses origines, sa structure rigoureuse et ses avantages pour les entreprises.",
+    "en": "Dive into the fascinating world of SOAP, an essential protocol for secure exchanges on the web. Discover its origins, its strict structure, and its benefits for businesses."
+  },
+  "ia-degenerative-quand-lalgorithme-est-malade-2": {
+    "fr": "Saviez-vous que l'intelligence artificielle peut se dégrader à force de s'entraîner sur ses propres créations ? L'IA dégénérative, c'est ce phénomène où les erreurs s'accumulent et les réponses deviennent de plus en plus approximatives. Découvrez pourquoi et comment éviter ce cercle vicieux.",
+    "en": "Did you know that artificial intelligence can degrade by training on its own creations? Degenerative AI is the phenomenon where errors pile up and answers become more and more approximate. Find out why and how to avoid this vicious cycle."
+  },
+  "rest-definition": {
+    "fr": "On entend souvent parler d'API REST mais quel concept se cache derrière cet acronyme ? C'est ce que je vous propose de découvrir à travers cet article.",
+    "en": "We often hear about REST APIs, but what concept lies behind this acronym? That's what I invite you to discover in this article."
+  },
+  "histoire-des-bugs-informatiques-les-plus-celebres": {
+    "fr": "Les bugs informatiques font partie intégrante de l’histoire de l’informatique, certains ayant marqué les esprits par leurs conséquences inattendues. De l'insecte coincé dans un relais, à des incidents majeurs, cet article explore les erreurs les plus célèbres et leurs leçons.",
+    "en": "Software bugs are an integral part of computing history, and some have left a lasting mark because of their unexpected consequences. From an insect stuck in a relay to major incidents, this article explores the most famous errors and the lessons they taught us."
+  },
+  "planifier-des-taches-avec-spring-batch": {
+    "fr": "Spring Batch est un module puissant du framework Spring, conçu pour automatiser le traitement de tâches répétitives et de grandes quantités de données. Découvrez comment implémenter un batch pour gérer les utilisateurs inactifs dans une application, en exploitant les outils Spring Boot et JPA.",
+    "en": "Spring Batch is a powerful module of the Spring framework, designed to automate the processing of repetitive tasks and large volumes of data. Discover how to implement a batch to manage inactive users in an application, using Spring Boot and JPA tools."
+  },
+  "graphql-definition": {
+    "fr": "Découvrez GraphQL, une révolution dans la manière d’interagir avec les données ! Plus flexible et puissant que les APIs REST, il permet d'obtenir exactement les informations souhaitées. Plongez dans cet article pour comprendre comment GraphQL redéfinit l'accès aux données.",
+    "en": "Discover GraphQL, a revolution in the way we interact with data! More flexible and powerful than REST APIs, it lets you get exactly the information you want. Dive into this article to understand how GraphQL is redefining data access."
+  },
+  "superviser-votre-application-spring-boot": {
+    "fr": "Découvrez comment monitorer votre API REST avec Prometheus et Grafana pour garantir une visibilité totale sur les performances de votre application. De l'installation à la configuration, ce guide détaillé vous accompagne pas à pas dans la mise en place de tableaux de bord dynamiques.",
+    "en": "Discover how to monitor your REST API with Prometheus and Grafana to get full visibility into your application's performance. From installation to configuration, this detailed guide walks you step by step through setting up dynamic dashboards."
+  },
+  "les-avantages-de-la-methode-agile": {
+    "fr": "Découvrez comment la méthode agile révolutionne la gestion de projets en offrant flexibilité, transparence et livraisons rapides. Plongez dans ses nombreux avantages !",
+    "en": "Discover how the agile method is revolutionizing project management by offering flexibility, transparency, and fast delivery. Dive into its many advantages!"
+  },
+  "easter-eggs-definition": {
+    "fr": "Nous autres développeur pouvons être de grands enfants, et ainsi caché des fonctions non prévue dans nos programmes. Découvrez ce que sont les easter eggs dans cet article.",
+    "en": "We developers can be big kids at heart, and sometimes we hide unexpected features in our programs. Discover what easter eggs are in this article."
+  },
+  "hacktoberfest-et-toi-quest-ce-que-tu-code": {
+    "fr": "Rejoignez la 11e édition de l'Hacktoberfest pour célébrer l'open source ! Un mois entier dédié à contribuer, collaborer et innover ensemble. #opensource #hacktoberfest",
+    "en": "Join the 11th edition of Hacktoberfest to celebrate open source! A whole month dedicated to contributing, collaborating, and innovating together. #opensource #hacktoberfest"
+  },
+  "vaadin-definition": {
+    "fr": "Vous êtes un développeur back et souhaitez créer des interfaces pour vos applications sans mettre les mains dans le code front ? Découvrez Vaadin, un framework java pour créer des applications web.",
+    "en": "Are you a backend developer who wants to create interfaces for your applications without touching frontend code? Discover Vaadin, a Java framework for building web applications."
+  },
+  "markdown-definition": {
+    "fr": "Markdown, langage de balisage simple et efficace, s'est imposé comme un outil essentiel pour structurer du contenu en ligne. Découvrez pourquoi il est devenu incontournable.",
+    "en": "Markdown, a simple and effective markup language, has established itself as an essential tool for structuring content online. Discover why it has become a must-have."
+  },
+  "avoir-un-profil-github-qui-claque": {
+    "fr": "Vous avez un GitHub mais votre page de profil est vide ? Suivez le guide pour créer un profil mettant en valeur vos compétences",
+    "en": "Do you have a GitHub account but an empty profile page? Follow the guide to create a profile that showcases your skills."
+  },
+  "comment-bien-gerer-ses-erreur-dans-springboot": {
+    "fr": "Découvrez comment bien intercepter vos exceptions dans Spring Boot et remonter des messages d'erreur clairs à vos utilisateurs.",
+    "en": "Discover how to properly intercept exceptions in Spring Boot and return clear error messages to your users."
+  },
+  "methode-agile-definition": {
+    "fr": "La méthode agile est souvent mentionnée et promue lors de nos missions, mais de quoi s'agit-il réellement ? Découvrez-en tous les aspects dans cet article.",
+    "en": "The agile method is often mentioned and promoted on our projects, but what is it really about? Discover every aspect of it in this article."
+  },
+  "les-design-patterns-structurels-proxy": {
+    "fr": "Le design pattern Proxy en Java contrôle l'accès, gère les ressources, et maintient la modularité du code. Il ajoute des fonctionnalités comme la journalisation et la gestion de cache, renforçant la flexibilité et l'efficacité du système.",
+    "en": "The Proxy design pattern in Java controls access, manages resources, and keeps code modular. It adds features like logging and cache management, strengthening the system's flexibility and efficiency."
+  },
+  "les-design-patterns-structurels-pont": {
+    "fr": "Augmentez la flexibilité de votre code avec le design pattern Pont : une approche simple pour séparer les abstractions des implémentations et gérer la complexité de vos systèmes de manière efficace et évolutive.",
+    "en": "Boost your code's flexibility with the Bridge design pattern: a simple approach to separate abstractions from implementations and manage the complexity of your systems in an efficient, scalable way."
+  },
+  "les-design-patterns-structurels-facade": {
+    "fr": "Découvrez comment simplifier les interactions avec des systèmes complexes via des interfaces simples grâce au design pattern Façade.",
+    "en": "Discover how to simplify interactions with complex systems through simple interfaces thanks to the Facade design pattern."
+  },
+  "les-design-patterns-structurels-decorateur": {
+    "fr": "Découvrez comment ajouter dynamiquement des comportements ou des responsabilités à un objet sans modifier son code, grace au design pattern Décorateur.",
+    "en": "Discover how to dynamically add behaviors or responsibilities to an object without modifying its code, thanks to the Decorator design pattern."
+  },
+  "les-design-patterns-structurels-composite": {
+    "fr": "Découvrez le design pattern Composite, une solution élégante pour traiter des structures hiérarchiques complexes de manière uniforme.",
+    "en": "Discover the Composite design pattern, an elegant solution for handling complex hierarchical structures in a uniform way."
+  },
+  "les-design-patterns-structurel-adaptateur": {
+    "fr": "Découvrez comment simplifier l'intégration de composants hétérogènes dans un système logiciel. En fournissant une interface commune et en traduisant les appels entre différentes interfaces.",
+    "en": "Discover how to simplify the integration of heterogeneous components into a software system by providing a common interface and translating calls between different interfaces."
+  },
+  "un-test-pour-les-gouverner-tous": {
+    "fr": "Découvrez une fonctionnalité puissante de JUnit 5 qui permet d'exécuter un même test avec différentes valeurs d'entrée.",
+    "en": "Discover a powerful JUnit 5 feature that lets you run the same test with different input values."
+  },
+  "les-design-patterns-comportementaux-interpreteur": {
+    "fr": "Découvrez le pouvoir du design pattern Interpréteur à travers des exemples pratiques : une calculatrice modulaire et un système de traduction polyglotte. Apprenez à interpréter et évaluer des expressions avec élégance et modularité.",
+    "en": "Discover the power of the Interpreter design pattern through practical examples: a modular calculator and a multilingual translation system. Learn how to interpret and evaluate expressions with elegance and modularity."
+  },
+  "les-design-patterns-comportementaux-visiteur": {
+    "fr": "Découvrez le design pattern Visiteur : un pattern qui permet de séparer l'algorithme des éléments sur lesquels il opère.",
+    "en": "Discover the Visitor design pattern: a pattern that separates an algorithm from the elements it operates on."
+  },
+  "papa-dessine-moi-un-programme": {
+    "fr": "Pourquoi et comment initier les enfants aux bases de l'algorithmie et de la programmation de manière ludique ? Les réponses dans cet article !",
+    "en": "Why and how should we introduce children to the basics of algorithms and programming in a fun way? Find the answers in this article!"
+  },
+  "draft-les-commande-git": {
+    "fr": "Si git vous parait obscur et que vous souhaitez comprendre les différentes commandes à utiliser, ce guide est parfait pour vous.",
+    "en": "If Git seems obscure to you and you want to understand the different commands to use, this guide is perfect for you."
+  },
+  "design-patterns-comportementaux-etat": {
+    "fr": "Découvrez le design pattern État : une approche puissante pour gérer les états d'objets dans vos projets logiciels. Explorez ses avantages, inconvénients et son implémentation pratique dans cet article. Transformez votre manière de gérer les états et améliorez la modularité de votre code.",
+    "en": "Discover the State design pattern: a powerful approach for managing object states in your software projects. Explore its advantages, drawbacks, and a practical implementation in this article. Transform the way you manage states and improve the modularity of your code."
+  },
+  "design-patterns-comportementaux-chaine-responsabilite": {
+    "fr": "Vous avez une série d'objets qui doivent traiter une requête, mais vous ne savez pas à l'avance lequel sera capable de la traiter ? Utilisez le design pattern Chaîne de responsabilité.",
+    "en": "Do you have a series of objects that need to handle a request, but you don't know in advance which one will be able to handle it? Use the Chain of Responsibility design pattern."
+  },
+  "design-patterns-comportementaux-observateur": {
+    "fr": "Favoriser un couplage lâche entre les objets, permettant une communication efficace tout en gardant un code modulaire.",
+    "en": "Encourage loose coupling between objects, enabling effective communication while keeping code modular."
+  },
+  "kesaco-designs-pattern": {
+    "fr": "Vous souhaitez en savoir plus sur les Design Patterns et leurs 3 grandes familles ? Pas de panique, notre Késaco est là pour vous aider !",
+    "en": "Want to learn more about Design Patterns and their three main families? Don't worry, our “What is it?” guide is here to help!"
+  },
+  "pourquoi-utiliser-design-pattern": {
+    "fr": "Pourquoi les Design Patterns sont dans les bonnes pratiques de programmation logiciel ?",
+    "en": "Why are Design Patterns considered a software programming best practice?"
+  },
+  "design-patterns-comportementaux-mediateur": {
+    "fr": "Découvrez le couplage lâche en définissant un objet qui encapsule la manière dont un ensemble d'objets interagit.",
+    "en": "Discover loose coupling by defining an object that encapsulates how a set of objects interact."
+  },
+  "design-patterns-comportementaux-memento": {
+    "fr": "Découvrez l'implémentation Java du design pattern Memento pour gérer l'état des objets de manière flexible, permettant des fonctionnalités comme l'annulation d'actions et la sauvegarde de l'état.",
+    "en": "Discover a Java implementation of the Memento design pattern for managing object state flexibly, enabling features like undoing actions and saving state."
+  },
+  "design-patterns-comportementaux-commande": {
+    "fr": "Maîtrisez le Design Pattern Commande pour une gestion efficace des actions logicielles.",
+    "en": "Master the Command design pattern for effective management of software actions."
+  },
+  "les-designs-pattern-comportementaux": {
+    "fr": "Découvrez le Design Pattern Stratégie pour rendre vos algorithmes interchangeables sans modifier la structure du code.",
+    "en": "Discover the Strategy design pattern to make your algorithms interchangeable without changing the structure of your code."
+  },
+  "migrer-de-swagger-2-a-openapi-3": {
+    "fr": "Passez à la vitesse supérieure dans la gestion d'API et transformez Swagger 2 en OpenAPI 3 facilement avec ce guide express !",
+    "en": "Take your API management to the next level and turn Swagger 2 into OpenAPI 3 easily with this quick guide!"
+  },
+  "ia-generative-vs-advent-of-code": {
+    "fr": "L'Advent of Code, un défi de programmation quotidien en décembre, pose des énigmes à résoudre par les participants. Mais l'impact des IA génératives sur ses classements soulève des questions. Voici des conseils pour s'y préparer efficacement sans recourir à la triche.",
+    "en": "Advent of Code, a daily programming challenge in December, gives participants puzzles to solve. But the impact of generative AI on its leaderboards raises questions. Here are some tips to prepare effectively without resorting to cheating."
+  },
+  "hacktoberfest": {
+    "fr": "Cette année marque la dixième édition de l'hacktoberfest, célébrons l'open source avec des contributions ! #opensource #hacktoberfest",
+    "en": "This year marks the tenth edition of Hacktoberfest, so let's celebrate open source with contributions! #opensource #hacktoberfest"
+  },
+  "presentation-postman-flows": {
+    "fr": "Vous vous demandez comment assembler vos requêtes Postman en workflows et visualiser les sorties de flux consolidées ?",
+    "en": "Wondering how to assemble your Postman requests into workflows and visualize consolidated flow outputs?"
+  },
+  "pourquoi-tester-son-code": {
+    "fr": "L'importance de tester son code : garantir la fiabilité et la qualité du développement logiciel",
+    "en": "The importance of testing your code: ensuring the reliability and quality of software development."
+  },
+  "design-pattern-singleton": {
+    "fr": "Garantissez qu'une classe ne dispose que d'une instance unique grace au design pattern Singleton",
+    "en": "Ensure that a class has only one unique instance thanks to the Singleton design pattern."
+  },
+  "les-designs-patterns-de-creation-prototype": {
+    "fr": "Introduction aux designs patterns de créations avec le design prototype.",
+    "en": "An introduction to creational design patterns with the Prototype pattern."
+  },
+  "comment-avoir-une-banniere-spring-personnalisee": {
+    "fr": "Personnaliser son projet spring dans les moindres détails, même la bannière.",
+    "en": "Customize your Spring project down to the smallest detail, even the banner."
+  },
+  "les-designs-patterns-de-creation-builder": {
+    "fr": "Introduction aux designs patterns de créations avec le design builder.",
+    "en": "An introduction to creational design patterns with the Builder pattern."
+  },
+  "design-pattern-factory": {
+    "fr": "Créez des objets flexibles et modulaires avec les Design Patterns de Création - la solution pour résoudre les problèmes de conception liés à la création d'objets par la design factory.",
+    "en": "Create flexible and modular objects with Creational Design Patterns, the solution to design problems related to object creation through the Factory pattern."
+  }
+}
