@@ -260,6 +260,57 @@ export const projects: Project[] = [
         },
       },
     ],
+    stats: [
+      { value: '35+', label: { en: 'independent Quarkus apps', fr: 'apps Quarkus indépendantes' } },
+      { value: '5', label: { en: 'domains, built in parallel in CI', fr: 'domaines, buildés en parallèle en CI' } },
+      { value: '1 port', label: { en: 'per tutorial, all runnable together', fr: 'par tutoriel, tous lançables ensemble' } },
+      { value: 'MIT', label: { en: 'licence, Postman collection included', fr: 'licence, collection Postman incluse' } },
+    ],
+    repoMap: {
+      root: 'quarkus-demo/',
+      nodes: [
+        {
+          name: 'core-concept',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/core-concept',
+          count: '10',
+          description: { en: 'banner, cache, OpenAPI, exceptions, validation, security, native', fr: 'bannière, cache, OpenAPI, exceptions, validation, sécurité, natif' },
+        },
+        {
+          name: 'web-concept',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/web-concept',
+          count: '11',
+          description: { en: 'Qute, GraphQL (server, clients, federation), Vaadin, i18n, versioning, reactive', fr: 'Qute, GraphQL (serveur, clients, fédération), Vaadin, i18n, versioning, réactif' },
+        },
+        {
+          name: 'operations',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/operations',
+          count: '8',
+          description: { en: 'observability ×2, Gatling, batch, scheduler, CLI, extension, resilience', fr: 'observabilité ×2, Gatling, batch, scheduler, CLI, extension, résilience' },
+        },
+        {
+          name: 'database-access',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/database-access',
+          count: '3',
+          description: { en: 'Panache, Flyway & Liquibase, MongoDB', fr: 'Panache, Flyway & Liquibase, MongoDB' },
+        },
+        {
+          name: 'integration',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/integration',
+          count: '5',
+          description: { en: 'REST Client, FitNesse, Kafka, SSE, LangChain4j', fr: 'REST Client, FitNesse, Kafka, SSE, LangChain4j' },
+        },
+        {
+          name: 'quarkus-taverne-extension',
+          url: 'https://github.com/ErwanLT/quarkus-demo/tree/main/operations/quarkus-taverne-extension',
+          description: { en: 'detached from the root POM', fr: 'détachée du POM racine' },
+          detached: true,
+        },
+      ],
+      legend: {
+        en: 'Each module is an independent Quarkus application with its own dedicated port.',
+        fr: 'Chaque module est une application Quarkus indépendante avec son port dédié.',
+      },
+    },
     technologies: [
       'Java',
       'Quarkus',
@@ -377,6 +428,21 @@ export const projects: Project[] = [
       fr: 'Moins un classement qu’une expérience pour rendre les comparaisons de frameworks reproductibles et honnêtes.',
     },
     repository: 'https://github.com/ErwanLT/java-benchmark',
+    stats: [
+      { value: '3', label: { en: 'implementations, same application', fr: 'implémentations, même application' } },
+      { value: '4', label: { en: 'criteria: startup, response, deps, memory', fr: 'critères : démarrage, réponse, deps, mémoire' } },
+      { value: '10', label: { en: 'iterations, cold then warm JVM', fr: 'itérations, JVM froide puis chaude' } },
+      { value: 'JVM', label: { en: 'JVM mode only, same JDK 21', fr: 'mode JVM uniquement, même JDK 21' } },
+    ],
+    benchmark: {
+      caption: { en: 'Key results — Spring Boot vs Quarkus vs Struts 2', fr: 'Résultats clés — Spring Boot vs Quarkus vs Struts 2' },
+      rows: [
+        { framework: 'Spring Boot', startup: '1.52 s', response: '14.88 ms', p95: '20 ms', artifact: '56.3 MB' },
+        { framework: 'Quarkus', startup: '1.01 s', response: '14.55 ms', p95: '19 ms', artifact: '42 MB', best: ['startup', 'response'] },
+        { framework: 'Struts 2', startup: '3.32 s', response: '14.66 ms', p95: '18 ms', artifact: '33.1 MB', best: ['p95', 'artifact'] },
+      ],
+      measuredAt: '2026-06',
+    },
     technologies: ['Java', 'Spring Boot', 'Quarkus', 'Struts 2', 'JVM'],
     sections: [
       {

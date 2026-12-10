@@ -63,6 +63,46 @@ export interface ProjectMention {
   summary: Localized;
 }
 
+/** A small headline number shown on the project page. */
+export interface ProjectStat {
+  value: string;
+  label: Localized;
+}
+
+/** One row in a benchmark results table. */
+export interface ProjectBenchmarkRow {
+  framework: string;
+  startup: string;
+  response: string;
+  p95: string;
+  artifact: string;
+  best?: Array<'startup' | 'response' | 'p95' | 'artifact'>;
+}
+
+/** A compact benchmark table (values are the source of truth in data). */
+export interface ProjectBenchmark {
+  caption: Localized;
+  rows: ProjectBenchmarkRow[];
+  /** Display date for the measurement (e.g. "2026-06"). */
+  measuredAt: string;
+}
+
+/** One node in a repository/domain map. */
+export interface ProjectRepoNode {
+  name: string;
+  url: string;
+  count?: string;
+  description: Localized;
+  detached?: boolean;
+}
+
+/** A compact map of a repository's structure. */
+export interface ProjectRepoMap {
+  root: string;
+  nodes: ProjectRepoNode[];
+  legend: Localized;
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -81,6 +121,12 @@ export interface Project {
   /** The first image is shown large; the others as a grid. */
   gallery?: ProjectImage[];
   mentions?: ProjectMention[];
+  /** Headline numbers shown above the project overview. */
+  stats?: ProjectStat[];
+  /** Benchmark results table (e.g. Java Benchmark). */
+  benchmark?: ProjectBenchmark;
+  /** Repository/domain map (e.g. The Falling Whale). */
+  repoMap?: ProjectRepoMap;
   technologies: string[];
   sections: ProjectSection[];
   links: ProjectLink[];
