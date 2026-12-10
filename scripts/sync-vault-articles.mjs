@@ -23,7 +23,7 @@ const EXCERPT_MAX = 220;
 function plainText(value) {
   return value
     .replace(/\\n/g, ' ')
-    .replace(/<[^>]*>?/g, ' ')
+    .replace(/<\/?(?:a|b|i|p|br|em|hr|li|ol|ul|h[1-6]|div|img|code|span|strong|blockquote|figure|figcaption)\b[^<>]*>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }

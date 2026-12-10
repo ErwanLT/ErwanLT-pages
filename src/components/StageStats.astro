@@ -1,0 +1,32 @@
+---
+import { stageStats } from '../data/talks';
+import type { Lang } from '../data/types';
+
+interface Props {
+  lang: Lang;
+  class?: string;
+}
+
+const { lang, class: className } = Astro.props;
+const stats = stageStats();
+const fr = lang === 'fr';
+const plural = (n: number, one: string, many: string) => (n > 1 ? many : one);
+---
+
+<p class={className}>
+  <strong>{stats.events}</strong> {fr ? plural(stats.events, 'événement', 'événements') : plural(stats.events, 'event', 'events')}
+  <span class="talk-photos__sep" aria-hidden="true">·</span>
+  <strong>{stats.talks}</strong> {plural(stats.talks, 'talk', 'talks')} {fr ? plural(stats.talks, 'donné', 'donnés') : 'delivered'}
+  {stats.since && (
+    <>
+      <span class="talk-photos__sep" aria-hidden="true">·</span>
+      <strong>{fr ? `depuis ${stats.since}` : `since ${stats.since}`}</strong>
+    </>
+  )}
+  {stats.upcoming > 0 && (
+    <>
+      <span class="talk-photos__sep" aria-hidden="true">·</span>
+      {stats.upcoming} {fr ? 'à venir' : 'upcoming'}
+    </>
+  )}
+</p>

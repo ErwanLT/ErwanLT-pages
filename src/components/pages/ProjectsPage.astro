@@ -1,5 +1,5 @@
 ---
-import { withBase } from '../../consts';
+import { withBase, withRef } from '../../consts';
 import { projectPath, ui } from '../../data/i18n';
 import { projects } from '../../data/projects';
 import type { Lang } from '../../data/types';
@@ -59,7 +59,7 @@ const kindLabel = (slug: string) =>
   <div class="project-list__items">
     {
       projects.map((project, index) => {
-        const cover = project.gallery?.[0];
+        const cover = project.cover;
         const why = project.sections[0]?.paragraphs[lang][0];
         const mention = project.mentions?.[0];
         return (
@@ -86,7 +86,7 @@ const kindLabel = (slug: string) =>
             )}
             {mention && (
               <p class="project-row__mention">
-                {lang === 'en' ? 'Featured by' : 'Présenté par'} <strong>{mention.author}</strong> ({mention.authorRole[lang]}) — <a href={mention.url} target="_blank" rel="noopener">{mention.publication} <Icon name="arrow-up-right" size={12} /></a>
+                {lang === 'en' ? 'Featured by' : 'Présenté par'} <strong>{mention.author}</strong> ({mention.authorRole[lang]}) — <a href={withRef(mention.url)} target="_blank" rel="noopener">{mention.publication} <Icon name="arrow-up-right" size={12} /></a>
               </p>
             )}
             <ul class="tag-list" aria-label={strings.technologies}>

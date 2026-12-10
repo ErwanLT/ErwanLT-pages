@@ -118,6 +118,8 @@ export interface Project {
   quickStart?: string;
   legacyRepository?: string;
   videos?: ProjectVideo[];
+  /** Thumbnail for the projects list; decorative, so no alt text. */
+  cover?: { src: string; width: number; height: number };
   /** The first image is shown large; the others as a grid. */
   gallery?: ProjectImage[];
   mentions?: ProjectMention[];

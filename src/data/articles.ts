@@ -9,7 +9,7 @@ const englishExcerpts = englishExcerptsJson as Record<string, { fr: string; en: 
 const plainExcerpt = (value: string) =>
   value
     .replace(/\\n/g, ' ')
-    .replace(/<[^>]*>?/g, ' ')
+    .replace(/<\/?(?:a|b|i|p|br|em|hr|li|ol|ul|h[1-6]|div|img|code|span|strong|blockquote|figure|figcaption)\b[^<>]*>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -241,8 +241,8 @@ const curatedArticles: Article[] = [
     featured: true,
     englishUrl: MEDIUM_GOBLIN,
     summary: {
-      en: 'So what is this brand-new Quarkus extension, only just released and still in preview?',
-      fr: "Mais c'est quoi cette nouvelle extension Quarkus tout juste sortie et encore en phase de preview ?",
+      en: 'The launch of Quarkus Goblin: why I built a chaos engineering extension for Quarkus, the failures it injects (latency, exceptions, HTTP errors) and its one firm rule: development mode only, never production.',
+      fr: "Le lancement de Quarkus Goblin : pourquoi j'ai créé une extension de chaos engineering pour Quarkus, les pannes qu'elle injecte (latence, exceptions, erreurs HTTP) et sa règle d'or : le mode développement uniquement, jamais la production.",
     },
   },
   {

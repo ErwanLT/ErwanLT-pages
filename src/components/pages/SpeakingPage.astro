@@ -5,6 +5,7 @@ import { talks } from '../../data/talks';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
 import PageHeader from '../PageHeader.astro';
+import StageStats from '../StageStats.astro';
 import StageStrip from '../StageStrip.astro';
 
 interface Props {
@@ -85,20 +86,14 @@ const talkPhotos = appearances.filter((ref) => ref.photo);
   <section class="wrap talk-photos" aria-label={lang === 'en' ? 'On stage photos' : 'Photos sur scène'}>
     <div class="talk-photos__head">
       <p class="mono-label">{lang === 'en' ? 'On stage' : 'Sur scène'}</p>
-      <p class="talk-photos__stats">
-        <strong>{appearances.length}</strong> {lang === 'en' ? 'events' : 'événements'}
-        <span class="talk-photos__sep" aria-hidden="true">·</span>
-        <strong>{talks.length}</strong> {lang === 'en' ? (talks.length > 1 ? 'talks' : 'talk') : (talks.length > 1 ? 'talks' : 'talk')}
-        <span class="talk-photos__sep" aria-hidden="true">·</span>
-        <strong>{lang === 'en' ? 'since 2025' : 'depuis 2025'}</strong>
-      </p>
+      <StageStats lang={lang} class="talk-photos__stats" />
     </div>
     <div class="talk-photos__grid">
       {talkPhotos.map((photo, index) => (
         <figure class:list={['talk-photo', `talk-photo--${(index % 5) + 1}`]}>
           <div class="talk-photo__frame">
             <div class="talk-photo__paper" aria-hidden="true"></div>
-            <img src={withBase(photo.photo!)} alt={`${photo.talkTitle} — ${photo.label}`} loading="lazy" decoding="async" />
+            <img src={withBase(photo.photo!)} width="1000" height="750" alt={`${photo.talkTitle} — ${photo.label}`} loading="lazy" decoding="async" />
           </div>
           <figcaption>
             <span class="talk-photo__event">{photo.label}</span>

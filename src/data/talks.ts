@@ -29,12 +29,12 @@ export const talks: Talk[] = [
       }
     ],
     references: [
-      { label: 'Tremplin devQuest', url: 'https://www.youtube.com/watch?v=u3J6q4bj9Zc', date: '2025-05-14', photo: '/images/talks/tremplin.png' },
-      { label: 'JUG Summer Camp 2025', url: 'https://youtu.be/KoZB4NWN7_c?si=6iVyb53oApqTiL0J', date: '2025-09-05', photo: '/images/talks/jug-summer-camp.png' },
+      { label: 'Tremplin devQuest', url: 'https://www.youtube.com/watch?v=u3J6q4bj9Zc', date: '2025-05-14', photo: '/images/talks/tremplin.webp' },
+      { label: 'JUG Summer Camp 2025', url: 'https://youtu.be/KoZB4NWN7_c?si=6iVyb53oApqTiL0J', date: '2025-09-05', photo: '/images/talks/jug-summer-camp.webp' },
       { label: 'Codeurs en Seine 2025', date: '2025-11-20' },
       { label: 'DevFest Lyon 2025', date: '2025-11-28' },
       { label: 'Touraine Tech 2026', url: 'https://www.youtube.com/watch?v=bjDRvj5V4dU&list=PLLh1aYCogl4eIU0IabERKBrdvjbtapzhh&index=4', date: '2026-02-13' },
-      { label: 'DevLille 2026', url: 'https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s', date: '2026-06-12', photo: '/images/talks/dev-lille.png' },
+      { label: 'DevLille 2026', url: 'https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s', date: '2026-06-12', photo: '/images/talks/dev-lille.webp' },
       { label: 'Snowcamp 2027 (Grenoble)', url: 'https://snowcamp.io/', date: '2027-01-15' },
     ],
   },
@@ -97,3 +97,21 @@ export interface StageAppearance {
 export const stageAppearances: StageAppearance[] = talks.flatMap((talk) =>
   (talk.references ?? []).map((ref) => ({ event: ref.label, talk, url: ref.url, date: ref.date })),
 );
+
+/**
+ * Headline numbers for the stage proof lines. Only counts what already
+ * happened: events dated before the build, talks actually delivered.
+ * Upcoming dates are counted apart so they are not passed off as done.
+ */
+export function stageStats(now = new Date()) {
+  const today = now.toISOString().slice(0, 10);
+  const dated = stageAppearances.filter((appearance) => appearance.date);
+  const past = dated.filter((appearance) => appearance.date! <= today);
+  const years = past.map((appearance) => appearance.date!.slice(0, 4)).sort();
+  return {
+    events: past.length,
+    upcoming: dated.length - past.length,
+    talks: talks.filter((talk) => talk.status === 'delivered').length,
+    since: years[0],
+  };
+}

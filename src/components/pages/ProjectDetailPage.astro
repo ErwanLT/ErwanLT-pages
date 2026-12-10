@@ -23,7 +23,8 @@ const sameLang = allVideos.filter((video) => video.lang === lang);
 const videos = sameLang.length > 0 ? sameLang : allVideos;
 const otherVideos = sameLang.length > 0 ? allVideos.filter((video) => video.lang !== lang) : [];
 const mentions = project.mentions ?? [];
-const detailImage = project.gallery?.find((image) => image.src.endsWith('.webp') || image.src.endsWith('.gif')) ?? project.gallery?.[0];
+const [leadImage, ...otherImages] = project.gallery ?? [];
+const mediumLink = project.links.find((link) => link.url.includes('medium.com'));
 
 const copy = {
   en: {
@@ -186,7 +187,7 @@ const jsonLd = {
             <caption>{project.benchmark.caption[lang]}</caption>
             <thead>
               <tr>
-                <th scope="col">{lang === 'en' ? 'Framework' : 'Framework'}</th>
+                <th scope="col">Framework</th>
                 <th scope="col">{lang === 'en' ? 'Avg. startup' : 'Démarrage moy.'}</th>
                 <th scope="col">{lang === 'en' ? 'Avg. response' : 'Réponse moy.'}</th>
                 <th scope="col">P95</th>
@@ -214,10 +215,10 @@ const jsonLd = {
             </time>
             {lang === 'en' ? ' — full protocol and limits: ' : ' — protocole complet et limites des résultats : '}
             <a href={withRef(project.repository)} target="_blank" rel="noopener">{lang === 'en' ? 'the repo' : 'le repo'}</a>
-            {project.links.find((l) => l.url.includes('medium.com')) && (
+            {mediumLink && (
               <>
                 {' '}{lang === 'en' ? 'and' : 'et'}{' '}
-                <a href={withRef(project.links.find((l) => l.url.includes('medium.com'))!.url)} target="_blank" rel="noopener">{lang === 'en' ? 'the Medium article' : "l'article Medium"}</a>.
+                <a href={withRef(mediumLink.url)} target="_blank" rel="noopener">{lang === 'en' ? 'the Medium article' : "l'article Medium"}</a>.
               </>
             )}
           </p>
@@ -248,11 +249,27 @@ const jsonLd = {
   }
 
   {
-    detailImage && (
-      <figure class="project-demo-shot">
-        <img src={withBase(detailImage.src)} alt={detailImage.alt[lang]} width={detailImage.width} height={detailImage.height} loading="lazy" decoding="async" />
-        <figcaption>{detailImage.caption[lang]}</figcaption>
-      </figure>
+    leadImage && (
+      <section class="project-gallery" aria-labelledby="gallery-title">
+        <p class="eyebrow">{t.galleryEyebrow}</p>
+        <h2 id="gallery-title">{t.galleryTitle}</h2>
+        <figure class="shot shot--lead">
+          <img src={withBase(leadImage.src)} alt={leadImage.alt[lang]} width={leadImage.width} height={leadImage.height} loading="lazy" decoding="async" />
+          <figcaption>{leadImage.caption[lang]}</figcaption>
+        </figure>
+        {otherImages.length > 0 && (
+          <div class="shot-grid">
+            {otherImages.map((image) => (
+              <figure class="shot">
+                <a href={withBase(image.src)} target="_blank" rel="noopener" aria-label={`${t.enlarge} : ${image.caption[lang]}`}>
+                  <img src={withBase(image.src)} alt={image.alt[lang]} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                </a>
+                <figcaption>{image.caption[lang]}</figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
+      </section>
     )
   }
 

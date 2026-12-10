@@ -26,20 +26,8 @@ export const projects: Project[] = [
       { lang: 'fr', youtubeId: 'w8k4nZndldg', title: 'Quarkus Goblin : le guide complet du chaos engineering pour Quarkus' },
       { lang: 'en', youtubeId: 'm1r9_GVlTNs', title: 'Quarkus Goblin: The Complete Guide to Chaos Engineering for Quarkus' },
     ],
+    cover: { src: '/images/goblin/goblin.webp', width: 1000, height: 1000 },
     gallery: [
-      {
-        src: '/images/goblin/goblin.png',
-        width: 1254,
-        height: 1254,
-        alt: {
-          en: 'Quarkus Goblin project visual.',
-          fr: 'Visuel du projet Quarkus Goblin.',
-        },
-        caption: {
-          en: 'Quarkus Goblin, chaos engineering for Quarkus in development mode.',
-          fr: 'Quarkus Goblin, le chaos engineering pour Quarkus en mode développement.',
-        },
-      },
       {
         src: '/images/goblin/demo.webp',
         width: 960,
@@ -245,9 +233,10 @@ export const projects: Project[] = [
     },
     repository: 'https://github.com/ErwanLT/quarkus-goblin-demo',
     legacyRepository: 'https://github.com/ErwanLT/quarkus-demo',
+    cover: { src: '/images/falling-whale/tavern.webp', width: 1024, height: 682 },
     gallery: [
       {
-        src: '/images/falling-whale/tavern.jpeg',
+        src: '/images/falling-whale/tavern.webp',
         width: 1024,
         height: 682,
         alt: {

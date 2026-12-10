@@ -2,7 +2,7 @@
 import { withRef } from '../consts';
 import { formatDate } from '../data/i18n';
 import type { Lang } from '../data/types';
-import { stageAppearances } from '../data/talks';
+import { stageAppearances, stageStats } from '../data/talks';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -11,8 +11,12 @@ interface Props {
 
 const { lang } = Astro.props;
 const count = stageAppearances.length;
+// The strip also lists dated future events, so the label counts only past ones.
+const { events, upcoming } = stageStats();
 const label =
-  lang === 'en' ? `On stage · ${count} events` : `Déjà sur scène · ${count} événements`;
+  lang === 'en'
+    ? `On stage · ${events} events${upcoming > 0 ? ` + ${upcoming} upcoming` : ''}`
+    : `Déjà sur scène · ${events} événements${upcoming > 0 ? ` + ${upcoming} à venir` : ''}`;
 const videoLabel = lang === 'en' ? 'watch the recording' : 'voir la vidéo';
 
 const groups: { year: string; items: typeof stageAppearances }[] = [];
