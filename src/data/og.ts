@@ -1,6 +1,7 @@
 import type { Lang } from './types';
-import { projectPath, route } from './i18n';
+import { projectPath, route, talkPath } from './i18n';
 import { projects } from './projects';
+import { talks } from './talks';
 
 /** Text drawn on a page's social card (src/pages/og/[...page].png.ts). */
 export interface OgCard {
@@ -56,6 +57,15 @@ for (const lang of ['en', 'fr'] as const) {
       title: project.name,
       subtitle: project.summary[lang],
       tags: project.technologies.slice(0, 4),
+    });
+  }
+  for (const talk of talks) {
+    ogCards.set(talkPath(lang, talk.id), {
+      lang,
+      eyebrow: lang === 'en' ? 'Talk' : 'Conférence',
+      // Talk titles are full sentences: no subtitle, or the card overflows.
+      title: talk.title[lang],
+      tags: talk.topics.slice(0, 4),
     });
   }
 }

@@ -4,8 +4,8 @@ export const talks: Talk[] = [
   {
     id: 'chaos-monkey-spring-boot',
     title: {
-      en: 'Chaos Monkey for Spring Boot',
-      fr: 'Chaos Monkey for Spring Boot',
+      en: 'Unleash the chaos: testing your application’s resilience with Chaos Monkey',
+      fr: 'Déchaînez le chaos : tester la résilience de votre application avec Chaos Monkey',
     },
     abstract: {
       en: 'Modern systems are increasingly complex, distributed and unpredictable. How do you make sure your application can survive the unexpected? This talk introduces chaos engineering and shows how Chaos Monkey for Spring Boot can deliberately inject disruptions into a Spring Boot application to test robustness and resilience before a real incident does.',
@@ -14,6 +14,44 @@ export const talks: Talk[] = [
     topics: ['Chaos Engineering', 'Spring Boot', 'Resilience', 'Java', 'Testing'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'delivered',
+    objective: {
+      en: 'See how Chaos Monkey for Spring Boot simulates unexpected behaviour inside a Spring Boot application, and how to set it up, configure it and read what it reveals.',
+      fr: 'Découvrir comment Chaos Monkey for Spring Boot simule des comportements inattendus au sein d’une application Spring Boot, et comment l’installer, le configurer et lire ce qu’il révèle.',
+    },
+    outline: {
+      en: [
+        { label: 'What chaos engineering is' },
+        { label: 'Chaos Monkey at Netflix, the pioneers' },
+        {
+          label: 'Chaos Monkey for Spring Boot',
+          children: [
+            { label: 'What the tool does' },
+            { label: 'Installing it' },
+            { label: 'Configuration', children: [{ label: 'Watchers' }, { label: 'Assaults' }] },
+            { label: 'Live demo' },
+          ],
+        },
+      ],
+      fr: [
+        { label: 'Présentation du chaos engineering' },
+        { label: 'Chaos Monkey par Netflix, les pionniers du domaine' },
+        {
+          label: 'Chaos Monkey pour Spring Boot',
+          children: [
+            { label: 'Présentation de l’outil' },
+            { label: 'Installation' },
+            { label: 'Configuration', children: [{ label: 'Les watchers' }, { label: 'Les assaults' }] },
+            { label: 'Démo en direct' },
+          ],
+        },
+      ],
+    },
+    slidesUrl: 'https://github.com/ErwanLT/talks/blob/main/back/chaos-monkey/ChaosMonkey.pdf',
+    source: 'https://github.com/ErwanLT/talks/tree/main/back/chaos-monkey',
+    relatedArticles: [
+      'sfeir-introduisez-du-chaos-dans-votre-application-spring-boot',
+      'sfeir-application-a-toute-epreuve-transformez-votre-application-en-forteresse-de-resilience',
+    ],
     audience: {
       en: 'Java developers, Spring Boot users, backend engineers and architects.',
       fr: 'Développeurs Java, utilisateurs de Spring Boot, ingénieurs backend et architectes.',
@@ -51,6 +89,13 @@ export const talks: Talk[] = [
     topics: ['Quarkus', 'Chaos Engineering', 'Fault Tolerance', 'Resilience', 'Dev UI'],
     languages: { en: ['French', 'English'], fr: ['Français', 'Anglais'] },
     status: 'proposed',
+    objective: {
+      en: 'Check, from the development loop, that your resilience mechanisms really hold: inject a chosen failure, watch how the system behaves, compare it with what you expected, and fix. With a live demo proving, in five minutes, that a `@Timeout` and its `@Fallback` work.',
+      fr: 'Vérifier, dès la boucle de développement, que vos mécanismes de résilience tiennent réellement : injecter une panne choisie, observer le comportement du système, comparer avec l’attendu et corriger. Avec en démonstration la preuve, en 5 minutes, qu’un `@Timeout` et son `@Fallback` fonctionnent.',
+    },
+    slidesUrl: 'https://github.com/ErwanLT/talks/blob/main/back/goblin/Goblin.pdf',
+    source: 'https://github.com/ErwanLT/talks/tree/main/back/goblin',
+    relatedArticles: ['goblin-chaos', 'goblin-tavern', 'goblin-horde'],
     audience: {
       en: 'Java developers, Quarkus users, backend engineers and architects.',
       fr: 'Développeurs Java, utilisateurs de Quarkus, ingénieurs backend et architectes.',
@@ -69,8 +114,8 @@ export const talks: Talk[] = [
   {
     id: 'impostor-syndrome',
     title: {
-      en: 'Impostor syndrome: from doubt to confidence',
-      fr: 'Syndrome de l’imposteur : du doute à la confiance',
+      en: 'Impostor syndrome: from roadblock to springboard',
+      fr: 'Syndrome de l’imposteur : de frein à tremplin',
     },
     abstract: {
       en: 'Impostor syndrome affects many people, especially in tech. It shows up as a feeling of illegitimacy and self-doubt despite objective successes. This talk explores what it is, where it comes from, and how to turn it into a lever for confidence and professional growth.',
@@ -79,6 +124,11 @@ export const talks: Talk[] = [
     topics: ['Impostor syndrome', 'Career', 'Soft skills', 'Tech culture'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'proposed',
+    objective: {
+      en: 'Raise awareness of impostor syndrome, share strategies to overcome it, and turn the experience into an asset for your career.',
+      fr: 'Sensibiliser au syndrome de l’imposteur, partager des stratégies pour le surmonter et transformer cette expérience en atout pour sa carrière.',
+    },
+    source: 'https://github.com/ErwanLT/talks/tree/main/story/imposteur',
     audience: {
       en: 'Developers, engineering teams, students and tech communities.',
       fr: 'Développeurs, équipes d’ingénierie, étudiants et communautés tech.',

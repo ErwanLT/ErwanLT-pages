@@ -1,0 +1,20 @@
+---
+import type { TalkOutlineItem } from '../data/types';
+
+interface Props {
+  items: TalkOutlineItem[];
+  ordered?: boolean;
+}
+
+const { items, ordered = false } = Astro.props;
+const List = ordered ? 'ol' : 'ul';
+---
+
+<List class:list={[{ 'talk-outline': ordered }]}>
+  {items.map((entry) => (
+    <li>
+      {entry.label}
+      {entry.children && <Astro.self items={entry.children} />}
+    </li>
+  ))}
+</List>

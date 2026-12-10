@@ -149,10 +149,24 @@ export interface TalkReference {
   photo?: string;
 }
 
+/** One entry of a talk outline; children are nested sub-points. */
+export interface TalkOutlineItem {
+  label: string;
+  children?: TalkOutlineItem[];
+}
+
 export interface Talk {
+  /** Also the URL slug of the talk page. */
   id: string;
   title: Localized;
   abstract: Localized;
+  /** What the audience leaves with (from the talk's README in ErwanLT/talks). */
+  objective?: Localized;
+  outline?: Localized<TalkOutlineItem[]>;
+  /** The talk's folder in the ErwanLT/talks repository. */
+  source?: string;
+  /** Article ids from articles.ts. */
+  relatedArticles?: string[];
   topics: string[];
   languages: Localized<string[]>;
   status: 'proposed' | 'accepted' | 'delivered';

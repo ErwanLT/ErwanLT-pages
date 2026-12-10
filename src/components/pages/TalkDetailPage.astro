@@ -1,0 +1,326 @@
+---
+import { absoluteUrl, withBase, withRef } from '../../consts';
+import { articleById, categoryLabel } from '../../data/articles';
+import { formatDate, inlineCode, route, talkPath, ui } from '../../data/i18n';
+import type { Lang, Talk } from '../../data/types';
+import Icon from '../Icon.astro';
+import TalkOutline from '../TalkOutline.astro';
+
+interface Props {
+  lang: Lang;
+  talk: Talk;
+}
+
+const { lang, talk } = Astro.props;
+const strings = ui[lang];
+const backHref = withBase(route('speaking', lang));
+const contactHref = withBase(route('contact', lang));
+const today = new Date().toISOString().slice(0, 10);
+
+/** `https://youtu.be/ID` or `https://www.youtube.com/watch?v=ID` → video id. The player always starts at 0. */
+function youtube(url?: string): { id: string } | undefined {
+  if (!url) return undefined;
+  const parsed = new URL(url);
+  const id = parsed.hostname === 'youtu.be' ? parsed.pathname.slice(1) : parsed.hostname.endsWith('youtube.com') ? parsed.searchParams.get('v') : null;
+  return id ? { id } : undefined;
+}
+
+const appearances = (talk.references ?? []).map((ref) => ({
+  ...ref,
+  video: youtube(ref.url),
+  upcoming: Boolean(ref.date && ref.date > today),
+}));
+const past = appearances.filter((appearance) => !appearance.upcoming);
+const recordings = past.filter((appearance) => appearance.video);
+// The most recent recording is shown; the others stay one click away in the list.
+const featured = recordings.at(-1);
+const photos = past.filter((appearance) => appearance.photo);
+const related = (talk.relatedArticles ?? [])
+  .map((id) => articleById(id))
+  .filter((article): article is NonNullable<typeof article> => Boolean(article));
+
+const statusLabel = talk.status === 'proposed' ? strings.proposed : talk.status === 'accepted' ? strings.accepted : strings.delivered;
+
+const copy = {
+  en: {
+    back: 'All talks',
+    eyebrow: 'Talk',
+    propose: 'Book this talk',
+    watch: 'Watch a recording',
+    slides: 'Slides (PDF)',
+    atAGlance: 'At a glance',
+    status: 'Status',
+    languages: 'Languages',
+    audience: 'Audience',
+    topics: 'Topics',
+    given: 'Given',
+    times: (n: number) => (n > 1 ? `${n} times` : 'once'),
+    source: 'Talk repository',
+    objective: 'What you will take away',
+    outline: 'Outline',
+    videoEyebrow: 'Recording',
+    videoTitle: 'Watch it',
+    recordedAt: 'Recorded at',
+    play: 'Play the video',
+    datesEyebrow: 'On stage',
+    datesTitle: 'Where it was given',
+    datesEmpty: 'Not given yet: this topic is open to conference programmes and internal events.',
+    upcoming: 'upcoming',
+    video: 'video',
+    noRecording: 'not recorded',
+    ctaTitle: 'This talk for your event?',
+    ctaBody: 'Tell me the audience, the format and the time slot. I can adapt the length, the depth and the demo.',
+    cta: 'Get in touch',
+  },
+  fr: {
+    back: 'Tous les talks',
+    eyebrow: 'Talk',
+    propose: 'Proposer ce talk',
+    watch: 'Voir une captation',
+    slides: 'Slides (PDF)',
+    atAGlance: 'En bref',
+    status: 'Statut',
+    languages: 'Langues',
+    audience: 'Public',
+    topics: 'Sujets',
+    given: 'Donné',
+    times: (n: number) => (n > 1 ? `${n} fois` : 'une fois'),
+    source: 'Dépôt du talk',
+    objective: 'Ce que vous en retirerez',
+    outline: 'Plan',
+    videoEyebrow: 'Captation',
+    videoTitle: 'Le voir en vidéo',
+    recordedAt: 'Enregistré à',
+    play: 'Lancer la vidéo',
+    datesEyebrow: 'Sur scène',
+    datesTitle: 'Où il a été donné',
+    datesEmpty: 'Pas encore donné : ce sujet est ouvert aux programmes de conférences et aux événements internes.',
+    upcoming: 'à venir',
+    video: 'vidéo',
+    noRecording: 'pas de captation',
+    ctaTitle: 'Ce talk pour votre événement ?',
+    ctaBody: 'Précisez le public, le format et le créneau. Je peux adapter la durée, le niveau de détail et la démo.',
+    cta: 'Me contacter',
+  },
+}[lang];
+
+const plainAbstract = talk.abstract[lang].replace(/`/g, '');
+const person = { '@type': 'Person', name: 'Erwan Le Tutour', url: absoluteUrl(route('home', lang)) };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CreativeWork',
+      '@id': absoluteUrl(talkPath(lang, talk.id)),
+      name: talk.title[lang],
+      description: plainAbstract,
+      inLanguage: talk.languages.en.map((language) => (language === 'English' ? 'en' : 'fr')),
+      keywords: talk.topics.join(', '),
+      author: person,
+      ...(talk.slidesUrl ? { encoding: { '@type': 'MediaObject', contentUrl: talk.slidesUrl, encodingFormat: 'application/pdf' } } : {}),
+    },
+    ...appearances
+      .filter((appearance) => appearance.date)
+      .map((appearance) => ({
+        '@type': 'Event',
+        name: `${appearance.label} — ${talk.title[lang]}`,
+        startDate: appearance.date,
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        eventStatus: 'https://schema.org/EventScheduled',
+        location: { '@type': 'Place', name: appearance.label },
+        performer: person,
+        about: { '@id': absoluteUrl(talkPath(lang, talk.id)) },
+        ...(appearance.video ? { recordedIn: { '@type': 'VideoObject', name: `${talk.title[lang]} — ${appearance.label}`, embedUrl: `https://www.youtube-nocookie.com/embed/${appearance.video.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${appearance.video.id}/hqdefault.jpg`, uploadDate: appearance.date } } : {}),
+      })),
+  ],
+};
+---
+
+<article class="wrap project-detail talk-detail">
+  <nav class="breadcrumb" aria-label={lang === 'en' ? 'Breadcrumb' : 'Fil d’Ariane'}>
+    <a href={backHref}><Icon name="arrow-right" size={14} class="breadcrumb__back" /> {copy.back}</a>
+  </nav>
+
+  <header class="project-hero">
+    <div>
+      <p class="eyebrow">{copy.eyebrow} · {statusLabel}</p>
+      <h1>{talk.title[lang]}</h1>
+      <p class="project-hero__lede" set:html={inlineCode(talk.abstract[lang])} />
+      <div class="hero__actions">
+        <a class="button button--primary" href={contactHref}>
+          {copy.propose} <Icon name="arrow-right" size={16} />
+        </a>
+        {featured && (
+          <a class="button button--ghost" href="#video">
+            <Icon name="play" size={14} /> {copy.watch}
+          </a>
+        )}
+        {talk.slidesUrl && (
+          <a class="button button--ghost" href={talk.slidesUrl} target="_blank" rel="noopener">
+            {copy.slides} <Icon name="arrow-up-right" size={14} />
+          </a>
+        )}
+      </div>
+    </div>
+    <aside class="side-card" aria-label={copy.atAGlance}>
+      <p class="mono-label">{copy.atAGlance}</p>
+      <dl>
+        <div><dt>{copy.status}</dt><dd>{statusLabel}</dd></div>
+        {past.length > 0 && <div><dt>{copy.given}</dt><dd>{copy.times(past.length)}</dd></div>}
+        <div><dt>{copy.languages}</dt><dd>{talk.languages[lang].join(', ')}</dd></div>
+        {talk.audience && <div><dt>{copy.audience}</dt><dd>{talk.audience[lang]}</dd></div>}
+        <div><dt>{copy.topics}</dt><dd>{talk.topics.join(', ')}</dd></div>
+      </dl>
+      <div class="side-card__actions">
+        {(talk.links ?? []).map((link) => (
+          <a href={withRef(link.url)} target="_blank" rel="noopener">
+            {link.label[lang]} <Icon name="arrow-up-right" size={13} />
+          </a>
+        ))}
+        {talk.source && (
+          <a href={talk.source} target="_blank" rel="noopener">
+            {copy.source} <Icon name="arrow-up-right" size={13} />
+          </a>
+        )}
+      </div>
+    </aside>
+  </header>
+
+  {(talk.objective || talk.outline) && (
+    <div class="project-sections">
+      {talk.objective && (
+        <section>
+          <h2>{copy.objective}</h2>
+          <p set:html={inlineCode(talk.objective[lang])} />
+        </section>
+      )}
+      {talk.outline && (
+        <section>
+          <h2>{copy.outline}</h2>
+          <TalkOutline items={talk.outline[lang]} ordered />
+        </section>
+      )}
+    </div>
+  )}
+
+  {featured?.video && (
+    <section class="project-videos" id="video" aria-labelledby="video-title">
+      <p class="eyebrow">{copy.videoEyebrow}</p>
+      <h2 id="video-title">{copy.videoTitle}</h2>
+      <div class="video-grid">
+        <figure class="video">
+          <button
+            class="video__facade"
+            type="button"
+            data-youtube={featured.video.id}
+            data-title={`${talk.title[lang]} — ${featured.label}`}
+            aria-label={`${copy.play} : ${featured.label}`}
+          >
+            <img src={`https://i.ytimg.com/vi/${featured.video.id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width="480" height="360" />
+            <span class="video__play" aria-hidden="true"><Icon name="play" size={26} /></span>
+          </button>
+          <figcaption>
+            <span class="mono-label">{copy.recordedAt} {featured.label}</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  )}
+
+  <section class="talk-dates" aria-labelledby="dates-title">
+    <p class="eyebrow">{copy.datesEyebrow}</p>
+    <h2 id="dates-title">{copy.datesTitle}</h2>
+    {appearances.length === 0 ? (
+      <p class="talk-dates__empty">{copy.datesEmpty}</p>
+    ) : (
+      <ol class="talk-dates__list">
+        {[...appearances].reverse().map((appearance) => (
+          <li class:list={['talk-date', { 'talk-date--upcoming': appearance.upcoming }]}>
+            <span class="talk-date__when">{appearance.date ? formatDate(appearance.date, lang) : '—'}</span>
+            <span class="talk-date__event">{appearance.label}</span>
+            <span class="talk-date__extra">
+              {appearance.upcoming ? (
+                <span class="badge">{copy.upcoming}</span>
+              ) : appearance.video ? (
+                <a href={withRef(appearance.url!)} target="_blank" rel="noopener">
+                  {copy.video} <Icon name="arrow-up-right" size={12} />
+                </a>
+              ) : (
+                <span class="talk-date__none">{copy.noRecording}</span>
+              )}
+            </span>
+          </li>
+        ))}
+      </ol>
+    )}
+    {photos.length > 0 && (
+      <div class="talk-dates__photos">
+        {photos.map((photo) => (
+          <figure>
+            <img src={withBase(photo.photo!)} width="1000" height="750" alt={`${talk.title[lang]} — ${photo.label}`} loading="lazy" decoding="async" />
+            <figcaption>{photo.label}</figcaption>
+          </figure>
+        ))}
+      </div>
+    )}
+  </section>
+
+  {related.length > 0 && (
+    <section class="related-section">
+      <h2>{strings.relatedWriting}</h2>
+      <ul class="related-list">
+        {related.map((article) => (
+          <li>
+            <a href={withRef(article.url)} target="_blank" rel="noopener">
+              <span class="related-list__meta">
+                {article.categories.map((id) => categoryLabel(id)?.label[lang]).filter(Boolean)[0]}
+                <span aria-hidden="true">·</span>
+                {formatDate(article.publishedAt, lang)}
+              </span>
+              <span class="related-list__title">{article.title}</span>
+              <span class="related-list__platform">{article.platform}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="contact-band contact-band--light talk-detail__cta">
+    <div class="contact-band__inner">
+      <div>
+        <h2>{copy.ctaTitle}</h2>
+        <p>{copy.ctaBody}</p>
+      </div>
+      <div class="contact-band__actions">
+        <a class="button button--primary" href={contactHref}>
+          {copy.cta} <Icon name="arrow-right" size={16} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="project-footer">
+    <a class="button button--ghost" href={backHref}>
+      <Icon name="arrow-right" size={15} class="breadcrumb__back" /> {copy.back}
+    </a>
+  </footer>
+</article>
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+<script>
+  // Swap the thumbnail for the privacy-enhanced YouTube player on demand.
+  for (const facade of document.querySelectorAll<HTMLButtonElement>('[data-youtube]')) {
+    facade.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${facade.dataset.youtube}?autoplay=1&rel=0`;
+      iframe.title = facade.dataset.title ?? 'YouTube';
+      iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      iframe.className = 'video__frame';
+      facade.replaceWith(iframe);
+      iframe.focus();
+    });
+  }
+</script>

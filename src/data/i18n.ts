@@ -21,6 +21,10 @@ export function projectPath(lang: Lang, slug: string): string {
   return lang === 'en' ? `/en/projects/${slug}/` : `/fr/projets/${slug}/`;
 }
 
+export function talkPath(lang: Lang, id: string): string {
+  return lang === 'en' ? `/en/speaking/${id}/` : `/fr/conferences/${id}/`;
+}
+
 export function otherLang(lang: Lang): Lang {
   return lang === 'en' ? 'fr' : 'en';
 }

@@ -2173,23 +2173,6 @@ main {
   margin-top: 1rem;
 }
 
-.legacy-note {
-  margin-top: 2rem;
-  padding: 1rem 1.2rem;
-  font-size: 0.85rem;
-  color: var(--ink-soft);
-  background: var(--bg-soft);
-  border-left: 3px solid var(--line-strong);
-  border-radius: 0 var(--radius) var(--radius) 0;
-}
-
-.legacy-note a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  color: var(--accent);
-}
-
 .related-section {
   margin-top: 2.5rem;
   padding-top: 2rem;
@@ -2588,6 +2571,23 @@ main {
   max-width: 30ch;
   margin-bottom: 0.5em;
   font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+}
+
+.talk-card h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.talk-card h2 a:hover {
+  color: var(--accent);
+}
+
+.talk-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+  font-size: 0.88rem;
 }
 
 .talk-card__abstract {
@@ -3857,4 +3857,136 @@ main {
 .shot-grid a:hover img,
 .shot-grid a:focus-visible img {
   border-color: var(--accent);
+}
+
+/* Talk page ------------------------------------------------------------------ */
+
+.talk-outline,
+.talk-outline ul {
+  margin: 0.8rem 0 0;
+  padding-left: 1.3rem;
+  color: var(--ink-soft);
+}
+
+.talk-outline li {
+  margin-block: 0.3rem;
+}
+
+.talk-outline > li::marker {
+  color: var(--accent);
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85em;
+}
+
+.talk-outline ul {
+  margin-top: 0.2rem;
+  list-style: '– ';
+}
+
+.talk-dates {
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.talk-dates h2 {
+  font-size: 1.55rem;
+}
+
+.talk-dates__empty {
+  max-width: 64ch;
+  color: var(--ink-soft);
+}
+
+.talk-dates__list {
+  max-width: 760px;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.talk-date {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr auto;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.75rem 0.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.talk-date__when {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.talk-date__event {
+  font-weight: 500;
+}
+
+.talk-date__extra {
+  font-size: 0.85rem;
+}
+
+.talk-date__extra a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--accent);
+}
+
+.talk-date__none {
+  color: var(--muted);
+}
+
+.talk-date--upcoming .talk-date__event {
+  color: var(--ink-soft);
+}
+
+.talk-dates__photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  max-width: 760px;
+  margin-top: 1.5rem;
+}
+
+.talk-dates__photos figure {
+  margin: 0;
+}
+
+.talk-dates__photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.talk-dates__photos figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.talk-detail__cta {
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 560px) {
+  .talk-date {
+    grid-template-columns: 1fr auto;
+  }
+
+  .talk-date__when {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Talk titles are sentences, not product names: a smaller display size. */
+.talk-detail .project-hero h1 {
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  line-height: 1.08;
 }

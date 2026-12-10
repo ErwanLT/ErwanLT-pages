@@ -1,6 +1,6 @@
 ---
 import { withBase, withRef } from '../../consts';
-import { inlineCode, route, ui } from '../../data/i18n';
+import { inlineCode, route, talkPath, ui } from '../../data/i18n';
 import { talks } from '../../data/talks';
 import type { Lang } from '../../data/types';
 import Icon from '../Icon.astro';
@@ -36,6 +36,7 @@ const copy = {
     linksLabel: 'Links',
     referencesLabel: 'References',
     watch: 'Watch',
+    details: 'Talk details',
     ctaTitle: 'Have a programme in mind?',
     ctaBody:
       'Tell me the audience, the format and the level of depth you need. I can adapt an abstract, propose a live demo and prepare a slide outline.',
@@ -61,6 +62,7 @@ const copy = {
     linksLabel: 'Liens',
     referencesLabel: 'Références',
     watch: 'Voir',
+    details: 'Voir le détail du talk',
     ctaTitle: 'Un programme en tête ?',
     ctaBody:
       'Précisez le public, le format et le niveau de profondeur souhaité. Je peux adapter un résumé, proposer une démo en direct et préparer un plan de slides.',
@@ -151,8 +153,11 @@ const talkPhotos = appearances.filter((ref) => ref.photo);
             <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
             <span class:list={['badge', 'badge--status', talk.status === 'delivered' && 'badge--delivered']}>{statusLabel(talk.status)}</span>
           </div>
-          <h2>{talk.title[lang]}</h2>
+          <h2><a href={withBase(talkPath(lang, talk.id))}>{talk.title[lang]}</a></h2>
           <p class="talk-card__abstract" set:html={inlineCode(talk.abstract[lang])} />
+          <a class="text-link talk-card__more" href={withBase(talkPath(lang, talk.id))}>
+            {t.details} <Icon name="arrow-right" size={14} />
+          </a>
           <dl class="talk-card__meta">
             <div>
               <dt>{t.languagesLabel}</dt>

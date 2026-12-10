@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TalkDetailPage from '../../../components/pages/TalkDetailPage.astro';
+import { talkPath } from '../../../data/i18n';
+import { talks } from '../../../data/talks';
+import type { Lang } from '../../../data/types';
+
+export function getStaticPaths() {
+  return talks.map((talk) => ({ params: { slug: talk.id }, props: { talk } }));
+}
+
+const { talk } = Astro.props;
+const lang: Lang = 'en';
+const description = talk.abstract[lang].replace(/`/g, '');
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${talk.title[lang]} — Erwan Le Tutour`}
+  description={description.length > 160 ? `${description.slice(0, 157).replace(/\s+\S*$/, '')}…` : description}
+  path={talkPath(lang, talk.id)}
+  alternatePath={talkPath('fr', talk.id)}
+  ogType="article"
+>
+  <TalkDetailPage lang={lang} talk={talk} />
+</BaseLayout>
