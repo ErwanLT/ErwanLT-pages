@@ -174,6 +174,7 @@ export const talks: Talk[] = [
     topics: ['Impostor syndrome', 'Career', 'Soft skills', 'Tech culture'],
     languages: { en: ['French'], fr: ['Français'] },
     status: 'proposed',
+    featured: true,
     objective: {
       en: 'Raise awareness of impostor syndrome, share strategies to overcome it, and turn the experience into an asset for your career.',
       fr: 'Sensibiliser au syndrome de l’imposteur, partager des stratégies pour le surmonter et transformer cette expérience en atout pour sa carrière.',

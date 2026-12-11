@@ -62,6 +62,10 @@ const copy = {
     speakingBody:
       'I give talks in French and English on Spring Boot, Quarkus, chaos engineering, resilience and the human side of tech. Some are already on stage; others are ready for your programme.',
     speakingCta: 'See talks & speaker kit',
+    newTalk: 'New talk',
+    newTalkBody:
+      'Impostor syndrome, Dunning-Kruger, and the two springboards that turned self-doubt into a driver. The plan and the slides are online.',
+    newTalkCta: 'Read the outline',
     aboutEyebrow: '05 — About',
     aboutTitle: 'Engineering, then the story.',
     aboutBody:
@@ -105,6 +109,10 @@ const copy = {
     speakingBody:
       'Je donne des conférences en français et en anglais sur Spring Boot, Quarkus, le chaos engineering, la résilience et la face humaine de la tech. Certaines ont déjà été jouées ; d’autres sont prêtes pour votre programme.',
     speakingCta: 'Voir les talks & le kit conférencier',
+    newTalk: 'Nouveau talk',
+    newTalkBody:
+      'Le syndrome de l’imposteur, Dunning-Kruger et les deux tremplins qui ont transformé le doute en moteur. Le plan et les slides sont en ligne.',
+    newTalkCta: 'Lire le plan',
     aboutEyebrow: '05 — À propos',
     aboutTitle: 'L’ingénierie, puis le récit.',
     aboutBody:
@@ -121,6 +129,9 @@ const copy = {
 };
 
 const t = copy[lang];
+// The talk currently being worked on gets a highlight above the topic list.
+const featuredTalk = talks.find((talk) => talk.featured);
+const otherTalks = talks.filter((talk) => talk.id !== featuredTalk?.id);
 ---
 
 <section class="hero wrap">
@@ -307,19 +318,31 @@ const t = copy[lang];
       {t.speakingCta} <Icon name="arrow-right" size={15} />
     </a>
   </div>
-  <ol class="topic-list">
-    {talks.slice(0, 3).map((talk, index) => (
-      <li>
-        <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
-        <span class="topic-list__title">
-          <a href={withBase(talkPath(lang, talk.id))}>{talk.title[lang]}</a>
-          {talk.status === 'delivered' && (
-            <span class="badge badge--delivered">{strings.delivered}</span>
-          )}
-        </span>
-      </li>
-    ))}
-  </ol>
+  <div class="speaking-topics">
+    {featuredTalk && (
+      <article class="talk-highlight">
+        <p class="mono-label">{t.newTalk}</p>
+        <h3><a href={withBase(talkPath(lang, featuredTalk.id))}>{featuredTalk.title[lang]}</a></h3>
+        <p>{t.newTalkBody}</p>
+        <a class="text-link" href={withBase(talkPath(lang, featuredTalk.id))}>
+          {t.newTalkCta} <Icon name="arrow-right" size={14} />
+        </a>
+      </article>
+    )}
+    <ol class="topic-list">
+      {otherTalks.map((talk, index) => (
+        <li>
+          <span class="mono-label">{String(index + 1).padStart(2, '0')}</span>
+          <span class="topic-list__title">
+            <a href={withBase(talkPath(lang, talk.id))}>{talk.title[lang]}</a>
+            {talk.status === 'delivered' && (
+              <span class="badge badge--delivered">{strings.delivered}</span>
+            )}
+          </span>
+        </li>
+      ))}
+    </ol>
+  </div>
 </section>
 
 <section class="section wrap split-section split-section--about">

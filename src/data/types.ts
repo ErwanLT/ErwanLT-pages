@@ -170,6 +170,8 @@ export interface Talk {
   topics: string[];
   languages: Localized<string[]>;
   status: 'proposed' | 'accepted' | 'delivered';
+  /** Highlighted on the home page as the current talk. */
+  featured?: boolean;
   /** Who the talk is for (shown in the speaker kit). */
   audience?: Localized;
   duration?: string;
