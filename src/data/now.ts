@@ -6,7 +6,7 @@ import type { Localized } from './types';
  * Hand-written and dated: update `updatedAt` whenever an entry changes.
  * The home page's "Now" card shows the `short` label of each entry.
  */
-export const nowUpdatedAt = '2026-12-07';
+export const nowUpdatedAt = '2026-12-11';
 
 /** After this many days without an update, the page says it may be stale. */
 export const NOW_STALE_AFTER_DAYS = 90;
@@ -70,6 +70,19 @@ export const nowEntries: NowEntry[] = [
     body: {
       en: 'After a season with Chaos Monkey for Spring Boot, I am submitting “Taming chaos in Quarkus” to conference programmes, in French or English, with a live Goblin demo.',
       fr: 'Après une saison avec Chaos Monkey for Spring Boot, je propose « Apprivoisez le chaos dans Quarkus » aux programmes de conférences, en français ou en anglais, avec une démo de Goblin en direct.',
+    },
+    link: { label: { en: 'Talks & speaker kit', fr: 'Talks & kit conférencier' }, route: 'speaking' },
+  },
+  {
+    id: 'impostor-talk',
+    short: {
+      en: 'Writing “From roadblock to springboard”, a talk on impostor syndrome',
+      fr: 'Écrire « De frein à tremplin », un talk sur le syndrome de l’imposteur',
+    },
+    title: { en: 'From impostor syndrome to springboard', fr: 'Du syndrome de l’imposteur au tremplin' },
+    body: {
+      en: 'The plan and the slides are done: the syndrome and its five faces, Dunning-Kruger and the perception duel, then the two springboards — writing, then stepping on stage — and a toolbox for individuals and teams. Ready to submit, in French, with an Among Us-style twist at the end.',
+      fr: 'Le plan et les slides sont prêts : le syndrome et ses cinq visages, Dunning-Kruger et le duel de la perception, puis les deux tremplins — écrire, puis monter sur scène — et une boîte à outils pour soi et pour l’équipe. Prêt à être proposé, en français, avec une chute façon Among Us.',
     },
     link: { label: { en: 'Talks & speaker kit', fr: 'Talks & kit conférencier' }, route: 'speaking' },
   },
