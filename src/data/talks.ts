@@ -201,6 +201,7 @@ export const talks: Talk[] = [
             { label: 'Pittsburgh, 1995: the lemon-juice robber behind Dunning and Kruger’s work' },
             { label: 'The Dunning-Kruger effect (Cornell, 1999): the least skilled outperform only 12% of others, yet believe they outperform 62% of them' },
             { label: 'Two mirror biases: the beginner’s blindness and the expert’s burden, both rooted in misjudging where we stand' },
+            { label: 'Finding your true level: the real competence / self-confidence matrix. The goal is not to sit at the top, but on the diagonal' },
             { label: 'Impact on the team: a silent loss of value, fragile decisions, and the weakest ideas taking up the room' },
             { label: 'The cost of doubt: missed opportunities, help we dare not ask for, burnout — and where it all comes from' },
           ],
@@ -219,7 +220,13 @@ export const talks: Talk[] = [
             { label: 'For the team: objective markers (quality criteria, code reviews), structured feedback, and the right to say “I don’t know”' },
           ],
         },
-        { label: 'Conclusion: knowing how to do is a skill; knowing where you stand is another' },
+        {
+          label: 'Conclusion',
+          children: [
+            { label: '“Erwan was not the impostor”: the Among Us-style twist' },
+            { label: 'Knowing how to do is a skill; knowing where you stand is another' },
+          ],
+        },
       ],
       fr: [
         {
@@ -243,6 +250,7 @@ export const talks: Talk[] = [
             { label: 'Pittsburgh, 1995 : le braqueur au jus de citron, à l’origine des travaux de Dunning et Kruger' },
             { label: 'L’effet Dunning-Kruger (Cornell, 1999) : les moins performants font mieux que 12 % des autres, mais pensent faire mieux que 62 % d’entre eux' },
             { label: 'Deux biais en miroir : l’aveuglement du débutant et le fardeau de l’expert, tous deux nés de la difficulté à se situer avec justesse' },
+            { label: 'Se situer avec justesse : la matrice compétence réelle / confiance en soi. Le but n’est pas d’être en haut, mais sur la diagonale' },
             { label: 'Impact sur l’équipe : une perte de valeur silencieuse, des décisions fragiles et les idées les moins solides qui dominent l’espace' },
             { label: 'Le prix du doute : les opportunités refusées, l’aide qu’on n’ose pas demander, le surmenage — et d’où tout cela vient' },
           ],
@@ -261,7 +269,13 @@ export const talks: Talk[] = [
             { label: 'Pour l’équipe : des repères objectifs (critères de qualité, revues de code), du feedback structuré et le droit de dire « je ne sais pas »' },
           ],
         },
-        { label: 'Conclusion : savoir faire est une compétence, savoir se situer en est une seconde' },
+        {
+          label: 'Conclusion',
+          children: [
+            { label: '« Erwan n’était pas l’imposteur. » : la chute façon Among Us' },
+            { label: 'Savoir faire est une compétence, savoir se situer en est une seconde' },
+          ],
+        },
       ],
     },
     slidesUrl: 'https://github.com/ErwanLT/talks/blob/main/story/imposteur/Syndrome-imposteur-de-frein-a-tremplin.pdf',
