@@ -178,7 +178,99 @@ export const talks: Talk[] = [
       en: 'Raise awareness of impostor syndrome, share strategies to overcome it, and turn the experience into an asset for your career.',
       fr: 'Sensibiliser au syndrome de l’imposteur, partager des stratégies pour le surmonter et transformer cette expérience en atout pour sa carrière.',
     },
+    outline: {
+      en: [
+        {
+          label: 'Opening',
+          children: [
+            { label: 'Who am I? Ten years of development, a blog built on tutorials, the SFEIR.dev editorial board — and my own worst critic' },
+          ],
+        },
+        {
+          label: 'Understanding the syndrome',
+          children: [
+            { label: 'Sound familiar? The phrases we repeat to ourselves, with a show of hands' },
+            { label: 'Definition: the “impostor phenomenon”, named in 1978 by Pauline Rose Clance and Suzanne Imes — constant doubt despite evidence, not a psychiatric diagnosis' },
+            { label: 'Why tech? Hidden complexity, tools that change constantly, and permanent comparison (GitHub, LinkedIn, talks)' },
+            { label: 'The five faces of the impostor, after Valérie Young: the perfectionist, the genius, the soloist, the expert and the superhero' },
+          ],
+        },
+        {
+          label: 'The perception duel',
+          children: [
+            { label: 'Pittsburgh, 1995: the lemon-juice robber behind Dunning and Kruger’s work' },
+            { label: 'The Dunning-Kruger effect (Cornell, 1999): the least skilled outperform only 12% of others, yet believe they outperform 62% of them' },
+            { label: 'Two mirror biases: the beginner’s blindness and the expert’s burden, both rooted in misjudging where we stand' },
+            { label: 'Impact on the team: a silent loss of value, fragile decisions, and the weakest ideas taking up the room' },
+            { label: 'The cost of doubt: missed opportunities, help we dare not ask for, burnout — and where it all comes from' },
+          ],
+        },
+        {
+          label: 'From roadblock to springboard: a personal story',
+          children: [
+            { label: 'Springboard #1, writing: a CV generator built during the May 2020 lockdown, a first article on HTML to PDF in Java, then the SFEIR.dev editorial board' },
+            { label: 'Springboard #2, taking the stage: the DevQuest × Crafts Records springboard, the CFP, the coaching, the big day and the bloopers that gave birth to Chaos Monkey Interface' },
+          ],
+        },
+        {
+          label: 'The toolbox',
+          children: [
+            { label: 'For yourself, five habits: keep a wins journal, aim for right rather than perfect, accept failure, delegate and ask for help, talk about it and take care of yourself' },
+            { label: 'For the team: objective markers (quality criteria, code reviews), structured feedback, and the right to say “I don’t know”' },
+          ],
+        },
+        { label: 'Conclusion: knowing how to do is a skill; knowing where you stand is another' },
+      ],
+      fr: [
+        {
+          label: 'Ouverture',
+          children: [
+            { label: 'Qui suis-je ? Dix ans de développement, un blog construit sur des tutoriels, le comité de rédaction de SFEIR.dev — et mon propre pire critique' },
+          ],
+        },
+        {
+          label: 'Comprendre le syndrome',
+          children: [
+            { label: 'Ça vous parle ? Les petites phrases qu’on se répète, avec un sondage à main levée' },
+            { label: 'Définition : le « phénomène de l’imposteur », nommé en 1978 par Pauline Rose Clance et Suzanne Imes — un doute constant malgré les preuves, pas un diagnostic psychiatrique' },
+            { label: 'Pourquoi la tech ? La complexité cachée, des technologies qui changent sans cesse et la comparaison permanente (GitHub, LinkedIn, talks)' },
+            { label: 'Les cinq visages de l’imposteur selon Valérie Young : le perfectionniste, le génie, le solitaire, l’expert et le super-héros' },
+          ],
+        },
+        {
+          label: 'Le duel de la perception',
+          children: [
+            { label: 'Pittsburgh, 1995 : le braqueur au jus de citron, à l’origine des travaux de Dunning et Kruger' },
+            { label: 'L’effet Dunning-Kruger (Cornell, 1999) : les moins performants font mieux que 12 % des autres, mais pensent faire mieux que 62 % d’entre eux' },
+            { label: 'Deux biais en miroir : l’aveuglement du débutant et le fardeau de l’expert, tous deux nés de la difficulté à se situer avec justesse' },
+            { label: 'Impact sur l’équipe : une perte de valeur silencieuse, des décisions fragiles et les idées les moins solides qui dominent l’espace' },
+            { label: 'Le prix du doute : les opportunités refusées, l’aide qu’on n’ose pas demander, le surmenage — et d’où tout cela vient' },
+          ],
+        },
+        {
+          label: 'De frein à tremplin : retour d’expérience',
+          children: [
+            { label: 'Tremplin n°1, écrire : un générateur de CV codé pendant le confinement de mai 2020, un premier article « HTML to PDF — Java », puis le comité de rédaction de SFEIR.dev' },
+            { label: 'Tremplin n°2, monter sur scène : le Tremplin DevQuest × Crafts Records, le CFP, le coaching, le jour J et le bêtisier qui a fait naître Chaos Monkey Interface' },
+          ],
+        },
+        {
+          label: 'La boîte à outils',
+          children: [
+            { label: 'Pour soi, cinq réflexes : tenir son journal de victoires, viser juste plutôt que parfait, accepter l’échec, déléguer et demander de l’aide, en parler et prendre soin de soi' },
+            { label: 'Pour l’équipe : des repères objectifs (critères de qualité, revues de code), du feedback structuré et le droit de dire « je ne sais pas »' },
+          ],
+        },
+        { label: 'Conclusion : savoir faire est une compétence, savoir se situer en est une seconde' },
+      ],
+    },
+    slidesUrl: 'https://github.com/ErwanLT/talks/blob/main/story/imposteur/Syndrome-imposteur-de-frein-a-tremplin.pdf',
     source: 'https://github.com/ErwanLT/talks/tree/main/story/imposteur',
+    relatedArticles: [
+      'sfeir-syndrome-de-limposteur-vs-effet-dunning-kruger-le-duel-de-la-perception',
+      'sfeir-mais-pourquoi-ecris-tu',
+      'sfeir-vous-revez-de-donner-un-talk-mais-nosez-pas-voici-mon-retour-dexperience',
+    ],
     audience: {
       en: 'Developers, engineering teams, students and tech communities.',
       fr: 'Développeurs, équipes d’ingénierie, étudiants et communautés tech.',
