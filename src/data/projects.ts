@@ -497,6 +497,162 @@ export const projects: Project[] = [
     ],
     relatedArticles: ['java-benchmark'],
   },
+  {
+    slug: 'micronaut-demo',
+    name: 'Micronaut Demo',
+    order: 4,
+    featured: false,
+    role: { en: 'Author & maintainer', fr: 'Auteur & mainteneur' },
+    status: { en: 'Open source · French-language tutorial series', fr: 'Open source · Série de tutoriels en français' },
+    summary: {
+      en: 'A French-language Micronaut series that assembles a fictional orbital station module by module, from compile-time dependency injection to a native binary.',
+      fr: 'Une série Micronaut en français qui assemble une station orbitale fictive module par module, de l’injection de dépendances à la compilation au binaire natif.',
+    },
+    description: {
+      en: 'Fifteen episodes and seven side explorations, built around one idea: Micronaut decides much of its wiring at compile time.',
+      fr: 'Quinze épisodes et sept explorations à part, construits autour d’une idée : Micronaut règle une grande partie de son câblage à la compilation.',
+    },
+    repository: 'https://github.com/ErwanLT/micronaut-demo',
+    quickStart: 'https://github.com/ErwanLT/micronaut-demo#d%C3%A9marrer-ici',
+    cover: { src: '/images/micronaut/cover.webp', width: 1280, height: 853 },
+    gallery: [
+      {
+        src: '/images/micronaut/cover.webp',
+        width: 1280,
+        height: 853,
+        alt: {
+          en: 'Illustration of the AOT-1 station, the fictional orbital station assembled over the course of the Micronaut episodes.',
+          fr: 'Illustration de la station AOT-1, la station orbitale fictive assemblée au fil des épisodes Micronaut.',
+        },
+        caption: {
+          en: 'The AOT-1 station: one module per episode, ending with a native build.',
+          fr: 'La station AOT-1 : un module par épisode, jusqu’au build natif final.',
+        },
+      },
+    ],
+    stats: [
+      { value: '15', label: { en: 'episodes assembling the station', fr: 'épisodes pour assembler la station' } },
+      { value: '7', label: { en: 'side explorations', fr: 'explorations à part' } },
+      { value: '22', label: { en: 'independent Maven modules', fr: 'modules Maven indépendants' } },
+      { value: 'JDK 25', label: { en: 'for the whole series', fr: 'pour toute la série' } },
+    ],
+    repoMap: {
+      root: 'micronaut-demo/',
+      nodes: [
+        {
+          name: 'ep01-noyau-central … ep15-blindage-titane',
+          url: 'https://github.com/ErwanLT/micronaut-demo/tree/main/ep01-noyau-central',
+          count: '15',
+          description: { en: 'the station, one episode after another', fr: 'la station, épisode après épisode' },
+        },
+        {
+          name: 'expl01-orbis … expl07-oracula',
+          url: 'https://github.com/ErwanLT/micronaut-demo/tree/main/expl01-orbis',
+          count: '7',
+          description: { en: 'one planetary mission per exploration', fr: 'une mission planétaire par exploration' },
+        },
+        {
+          name: 'scripts/derive.sh',
+          url: 'https://github.com/ErwanLT/micronaut-demo/blob/main/scripts/derive.sh',
+          description: { en: 'inherited-code drift check', fr: 'contrôle de la dérive du code hérité' },
+          detached: true,
+        },
+      ],
+      legend: {
+        en: 'Each module is autonomous and declares its own HTTP port.',
+        fr: 'Chaque module est autonome et déclare son propre port HTTP.',
+      },
+    },
+    technologies: [
+      'Java',
+      'Micronaut',
+      'Maven',
+      'Micronaut Data',
+      'GraalVM',
+      'OpenTelemetry',
+      'Kafka',
+      'LangChain4j',
+    ],
+    sections: [
+      {
+        title: { en: 'Why it exists', fr: 'Pourquoi ce projet existe' },
+        paragraphs: {
+          en: [
+            'Micronaut resolves much of its wiring at compile time: no reflection, no runtime proxies. This French-language series makes that difference visible by assembling a fictional orbital station, one module at a time.',
+            'Each episode adds a section to the station and a concrete capability, ending with a complete native binary. The story is a teaching device; the compile-time mechanics are the subject.',
+          ],
+          fr: [
+            'Micronaut règle une grande partie de son câblage à la compilation : pas de réflexion, pas de proxy au runtime. Cette série en français rend cette différence visible en assemblant une station orbitale fictive, module par module.',
+            'Chaque épisode ajoute une section à la station et une capacité concrète, jusqu’au binaire natif complet. L’histoire est un outil pédagogique ; les mécanismes à la compilation sont le sujet.',
+          ],
+        },
+      },
+      {
+        title: { en: 'The station, episode by episode', fr: 'La station, épisode par épisode' },
+        paragraphs: {
+          en: [
+            'The fifteen episodes form a linear trunk: each one reuses the previous code and adds a section. They cover dependency injection, configuration and conditional beans, compile-time AOP, REST and Serde, validation, OpenAPI, declarative HTTP clients, resilience, SQL persistence, caching, Basic Auth and JWT security, scheduling, observability and finally GraalVM native compilation.',
+            'Every station module is meant to compile natively as the series progresses, not only in the last episode.',
+          ],
+          fr: [
+            'Les quinze épisodes forment un tronc linéaire : chacun reprend le code du précédent et ajoute une section. Ils couvrent l’injection de dépendances, la configuration et les beans conditionnels, l’AOP à la compilation, REST et Serde, la validation, OpenAPI, les clients HTTP déclaratifs, la résilience, la persistance SQL, le cache, la sécurité Basic Auth et JWT, la planification, l’observabilité et enfin la compilation native GraalVM.',
+            'Chaque module de la station doit pouvoir compiler en natif au fil de la série, pas seulement dans le dernier épisode.',
+          ],
+        },
+        bullets: {
+          en: [
+            'Compile-time generated bean definitions, serializers and queries instead of runtime reflection.',
+            'One application per module, with its own HTTP port so several episodes can run together.',
+            'Test Resources for PostgreSQL, MongoDB and Kafka; a Docker-based observability stack.',
+          ],
+          fr: [
+            'Définitions de beans, sérialiseurs et requêtes générés à la compilation, sans réflexion au runtime.',
+            'Une application par module, avec son port HTTP, pour lancer plusieurs épisodes ensemble.',
+            'Test Resources pour PostgreSQL, MongoDB et Kafka ; une stack d’observabilité via Docker.',
+          ],
+        },
+      },
+      {
+        title: { en: 'The explorations', fr: 'Les explorations' },
+        paragraphs: {
+          en: [
+            'Seven missions leave the station for a planet and bring back one technology: GraphQL, server-side templates, WebSocket and SSE, MongoDB, Kafka, a Picocli CLI, and a local LLM through LangChain4j and Ollama.',
+            'An exploration starts from an episode but does not rejoin the station. It stays in its own module so that the main series is not weighed down by technologies that do not belong on board.',
+          ],
+          fr: [
+            'Sept missions quittent la station pour une planète et en rapportent une technologie : GraphQL, les templates côté serveur, WebSocket et SSE, MongoDB, Kafka, une CLI Picocli et un LLM local via LangChain4j et Ollama.',
+            'Une exploration part d’un épisode mais ne revient pas à bord. Elle reste dans son module, pour ne pas alourdir la série avec des technologies qui n’ont pas vocation à rester sur la station.',
+          ],
+        },
+      },
+      {
+        title: { en: 'Protocol and limits', fr: 'Protocole et limites' },
+        paragraphs: {
+          en: [
+            'The baseline is JDK 25 with the Maven wrapper; Docker is needed for Test Resources, the observability stack and Ollama, and GraalVM 25 for native builds. CI builds and tests every module in JVM mode, in parallel; native compilation is run locally because of build time.',
+            'Because modules inherit code from earlier ones, a check compares each inherited file with its source and requires a recorded reason for intentional differences. The articles that accompany the episodes are still to come: this is a demonstration series, not a production recommendation.',
+          ],
+          fr: [
+            'Le socle est JDK 25 avec le wrapper Maven ; Docker est nécessaire pour Test Resources, la stack d’observabilité et Ollama, et GraalVM 25 pour les builds natifs. La CI construit et teste chaque module en mode JVM, en parallèle ; la compilation native se lance localement, pour des raisons de temps de build.',
+            'Comme les modules héritent du code des précédents, un contrôle compare chaque fichier hérité à sa source et exige une raison enregistrée pour les écarts voulus. Les articles qui accompagnent les épisodes restent à écrire : c’est une série de démonstration, pas une recommandation de production.',
+          ],
+        },
+      },
+    ],
+    links: [
+      {
+        label: { en: 'Source repository', fr: 'Dépôt source' },
+        url: 'https://github.com/ErwanLT/micronaut-demo',
+        external: true,
+      },
+      {
+        label: { en: 'Start here (README)', fr: 'Démarrer ici (README)' },
+        url: 'https://github.com/ErwanLT/micronaut-demo#d%C3%A9marrer-ici',
+        external: true,
+      },
+    ],
+    relatedArticles: [],
+  },
 ];
 
 export function projectBySlug(slug: string): Project | undefined {

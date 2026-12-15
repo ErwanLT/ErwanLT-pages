@@ -45,7 +45,7 @@ const copy = {
 const t = copy[lang];
 
 const kindLabel = (slug: string) =>
-  slug === 'quarkus-goblin' ? t.openSource : slug === 'the-falling-whale' ? t.demo : t.benchmark;
+  slug === 'quarkus-goblin' ? t.openSource : slug === 'java-benchmark' ? t.benchmark : t.demo;
 ---
 
 <PageHeader eyebrow={t.eyebrow} title={t.title} lede={t.lede} lang={lang} />
