@@ -74,6 +74,7 @@ export const talks: Talk[] = [
       { label: 'Touraine Tech 2026', url: 'https://www.youtube.com/watch?v=bjDRvj5V4dU&list=PLLh1aYCogl4eIU0IabERKBrdvjbtapzhh&index=4', date: '2026-02-13' },
       { label: 'DevLille 2026', url: 'https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s', date: '2026-06-12', photo: '/images/talks/dev-lille.webp' },
       { label: 'Snowcamp 2027 (Grenoble)', url: 'https://snowcamp.io/', date: '2027-01-15' },
+      { label: 'DevFest Nantes 2027', url: 'https://devfest2027.gdgnantes.com/', date: '2027-03-11' },
     ],
   },
   {
