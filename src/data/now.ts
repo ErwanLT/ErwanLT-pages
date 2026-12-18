@@ -6,7 +6,7 @@ import type { Localized } from './types';
  * Hand-written and dated: update `updatedAt` whenever an entry changes.
  * The home page's "Now" card shows the `short` label of each entry.
  */
-export const nowUpdatedAt = '2026-12-11';
+export const nowUpdatedAt = '2026-12-18';
 
 /** After this many days without an update, the page says it may be stale. */
 export const NOW_STALE_AFTER_DAYS = 90;
@@ -24,13 +24,13 @@ export const nowEntries: NowEntry[] = [
   {
     id: 'goblin',
     short: {
-      en: 'Quarkus Goblin 1.0.2 and its Dev MCP playbook',
-      fr: 'Quarkus Goblin 1.0.2 et son playbook Dev MCP',
+      en: 'Quarkus Goblin 2.0.0 and its Dev MCP playbook',
+      fr: 'Quarkus Goblin 2.0.0 et son playbook Dev MCP',
     },
     title: { en: 'Keeping Quarkus Goblin moving', fr: 'Faire vivre Quarkus Goblin' },
     body: {
-      en: 'The extension is past 1.0 in the Quarkiverse. The current work is the Dev MCP playbook: letting an AI agent run chaos experiments under a strict authorisation model, while the developer keeps the final say.',
-      fr: 'L’extension a passé la 1.0 dans le Quarkiverse. Le chantier du moment, c’est le playbook Dev MCP : laisser un agent IA mener les expériences de chaos sous un modèle d’autorisation strict, le développeur gardant le dernier mot.',
+      en: 'Version 2.0.0 moved the extension to Quarkus 4 in the Quarkiverse. The current work is the Dev MCP playbook: letting an AI agent run chaos experiments under a strict authorisation model, while the developer keeps the final say.',
+      fr: 'La version 2.0.0 a fait passer l’extension à Quarkus 4 dans le Quarkiverse. Le chantier du moment, c’est le playbook Dev MCP : laisser un agent IA mener les expériences de chaos sous un modèle d’autorisation strict, le développeur gardant le dernier mot.',
     },
     link: { label: { en: 'Project page', fr: 'Page du projet' }, project: 'quarkus-goblin' },
   },
