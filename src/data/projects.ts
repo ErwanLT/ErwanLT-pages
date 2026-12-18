@@ -409,10 +409,10 @@ export const projects: Project[] = [
     order: 3,
     featured: false,
     role: { en: 'Author & maintainer', fr: 'Auteur & mainteneur' },
-    status: { en: 'Open source · Experimental benchmark', fr: 'Open source · Benchmark expérimental' },
+    status: { en: 'Open source · Experimental benchmark, two rounds', fr: 'Open source · Benchmark expérimental, deux manches' },
     summary: {
-      en: 'A practical comparison of Java backend frameworks using the same application, dataset and JVM, with an emphasis on protocol and the limits of benchmark results.',
-      fr: 'Une comparaison pratique de frameworks backend Java avec la même application, le même jeu de données et la même JVM, en insistant sur le protocole et les limites des résultats.',
+      en: 'A practical comparison of Java backend frameworks built on the same application and dataset: Spring Boot, Quarkus and Struts 2 on the JVM first, then Spring Boot, Quarkus and Micronaut compiled to native with GraalVM.',
+      fr: 'Une comparaison pratique de frameworks backend Java construite sur la même application et le même jeu de données : Spring Boot, Quarkus et Struts 2 sur la JVM d’abord, puis Spring Boot, Quarkus et Micronaut compilés en natif avec GraalVM.',
     },
     description: {
       en: 'Less a ranking, more an experiment in making framework comparisons reproducible and honest.',
@@ -420,30 +420,65 @@ export const projects: Project[] = [
     },
     repository: 'https://github.com/ErwanLT/java-benchmark',
     stats: [
-      { value: '3', label: { en: 'implementations, same application', fr: 'implémentations, même application' } },
-      { value: '4', label: { en: 'criteria: startup, response, deps, memory', fr: 'critères : démarrage, réponse, deps, mémoire' } },
-      { value: '10', label: { en: 'iterations, cold then warm JVM', fr: 'itérations, JVM froide puis chaude' } },
-      { value: 'JVM', label: { en: 'JVM mode only, same JDK 21', fr: 'mode JVM uniquement, même JDK 21' } },
+      { value: '4', label: { en: 'frameworks over two rounds', fr: 'frameworks sur deux manches' } },
+      { value: '6', label: { en: 'routes, same API and dataset', fr: 'routes, même API et mêmes données' } },
+      { value: '10', label: { en: 'iterations per combination', fr: 'itérations par combinaison' } },
+      { value: 'JVM + native', label: { en: 'JDK 21, then GraalVM 25', fr: 'JDK 21, puis GraalVM 25' } },
     ],
-    benchmark: {
-      caption: { en: 'Key results — Spring Boot vs Quarkus vs Struts 2', fr: 'Résultats clés — Spring Boot vs Quarkus vs Struts 2' },
-      rows: [
-        { framework: 'Spring Boot', startup: '1.52 s', response: '14.88 ms', p95: '20 ms', artifact: '56.3 MB' },
-        { framework: 'Quarkus', startup: '1.01 s', response: '14.55 ms', p95: '19 ms', artifact: '42 MB', best: ['startup', 'response'] },
-        { framework: 'Struts 2', startup: '3.32 s', response: '14.66 ms', p95: '18 ms', artifact: '33.1 MB', best: ['p95', 'artifact'] },
-      ],
-      measuredAt: '2026-06',
-    },
-    technologies: ['Java', 'Spring Boot', 'Quarkus', 'Struts 2', 'JVM'],
+    benchmarks: [
+      {
+        caption: { en: 'Round 1, JVM — Spring Boot vs Quarkus vs Struts 2', fr: 'Manche 1, JVM — Spring Boot vs Quarkus vs Struts 2' },
+        rows: [
+          { framework: 'Spring Boot', startup: '1.52 s', response: '14.88 ms', p95: '20 ms', artifact: '56.3 MB' },
+          { framework: 'Quarkus', startup: '1.01 s', response: '14.55 ms', p95: '19 ms', artifact: '42 MB', best: ['startup', 'response'] },
+          { framework: 'Struts 2', startup: '3.32 s', response: '14.66 ms', p95: '18 ms', artifact: '33.1 MB', best: ['p95', 'artifact'] },
+        ],
+        measuredAt: '2026-06',
+        note: {
+          en: 'Same application, same dataset, same JVM (JDK 21); averages over 10 runs.',
+          fr: 'Même application, même jeu de données, même JVM (JDK 21) ; moyennes sur 10 lancements.',
+        },
+        sourceUrl: 'https://github.com/ErwanLT/java-benchmark',
+        articleUrl: 'https://medium.com/javarevisited/spring-boot-vs-quarkus-vs-struts-2-a-practical-java-backend-benchmark-96b1f41d669e',
+      },
+      {
+        caption: { en: 'Round 2, native — Spring Boot vs Quarkus vs Micronaut', fr: 'Manche 2, natif — Spring Boot vs Quarkus vs Micronaut' },
+        rows: [
+          { framework: 'Spring Boot', startup: '64 ms', response: '0.14 ms', p95: '0.19 ms', artifact: '143.6 MB', best: ['startup'] },
+          { framework: 'Quarkus', startup: '87 ms', response: '0.13 ms', p95: '0.16 ms', artifact: '87.0 MB', best: ['response', 'artifact'] },
+          { framework: 'Micronaut', startup: '78 ms', response: '0.13 ms', p95: '0.15 ms', artifact: '137.3 MB', best: ['response', 'p95'] },
+        ],
+        measuredAt: '2026-12',
+        note: {
+          en: 'GraalVM 25 native binaries, same JPA/Hibernate stack and H2 dataset; medians over 10 runs. Startup differences under 30 ms are within the noise, and response times come from a local client after warm-up, so they are not comparable with round 1.',
+          fr: 'Binaires natifs GraalVM 25, même pile JPA/Hibernate et même jeu de données H2 ; médianes sur 10 lancements. Les écarts de démarrage sous 30 ms restent dans le bruit, et les temps de réponse viennent d’un client local après échauffement : ils ne se comparent pas à la manche 1.',
+        },
+        sourceUrl: 'https://github.com/ErwanLT/java-benchmark/tree/benchmark-natif',
+      },
+    ],
+    technologies: ['Java', 'Spring Boot', 'Quarkus', 'Struts 2', 'Micronaut', 'JVM', 'GraalVM'],
     sections: [
       {
         title: { en: 'Why another benchmark?', fr: 'Pourquoi un benchmark de plus ?' },
         paragraphs: {
           en: [
-            'Framework comparisons are often a collection of marketing numbers produced on different applications. This project starts from a simpler question: what happens when the same application, the same dataset and the same JVM are used to compare Spring Boot, Quarkus and Struts 2?',
+            'Framework comparisons are often a collection of marketing numbers produced on different applications. This project starts from a simpler question: what happens when the same application, the same dataset and the same JVM are used to compare Spring Boot, Quarkus and Struts 2? A second round asks the same question in native mode, with Micronaut in place of Struts 2.',
           ],
           fr: [
-            'Les comparaisons de frameworks sont souvent une collection de chiffres marketing produits sur des applications différentes. Ce projet part d’une question plus simple : que se passe-t-il quand la même application, le même jeu de données et la même JVM servent à comparer Spring Boot, Quarkus et Struts 2 ?',
+            'Les comparaisons de frameworks sont souvent une collection de chiffres marketing produits sur des applications différentes. Ce projet part d’une question plus simple : que se passe-t-il quand la même application, le même jeu de données et la même JVM servent à comparer Spring Boot, Quarkus et Struts 2 ? Une deuxième manche pose la même question en natif, avec Micronaut à la place de Struts 2.',
+          ],
+        },
+      },
+      {
+        title: { en: 'Round 2: native', fr: 'Manche 2 : le natif' },
+        paragraphs: {
+          en: [
+            'The second round drops Struts 2, adds a Micronaut module written on the same JPA/Hibernate stack, and compiles all three applications to native with GraalVM 25. Each framework is measured on the JVM and as a native binary: startup, first call, latency, throughput, memory, build time and artifact size.',
+            'Native startup falls under 100 ms for all three and memory roughly halves; the cost moves to the build, between one and two and a half minutes per binary. Quarkus needed nothing, Spring Boot one Maven plugin, Micronaut one exclusion to keep Hibernate from loading ByteBuddy at runtime. The code and raw results live on the benchmark-natif branch, so the main branch keeps the first round intact.',
+          ],
+          fr: [
+            'La deuxième manche retire Struts 2, ajoute un module Micronaut écrit sur la même pile JPA/Hibernate, et compile les trois applications en natif avec GraalVM 25. Chaque framework est mesuré sur la JVM et en binaire natif : démarrage, premier appel, latence, débit, mémoire, durée du build et taille de l’artefact.',
+            'En natif, les trois démarrent en moins de 100 ms et la mémoire est à peu près divisée par deux ; le coût se déplace vers le build, entre une et deux minutes et demie par binaire. Quarkus n’a rien demandé, Spring Boot un plugin Maven, Micronaut une exclusion pour empêcher Hibernate de charger ByteBuddy à l’exécution. Le code et les résultats bruts sont sur la branche benchmark-natif, la branche main garde la première manche intacte.',
           ],
         },
       },
@@ -492,8 +527,13 @@ export const projects: Project[] = [
         external: true,
       },
       {
-        label: { en: 'Benchmark article on Medium', fr: 'Article du benchmark sur Medium' },
+        label: { en: 'Round 1 article on Medium', fr: 'Article de la manche 1 sur Medium' },
         url: 'https://medium.com/javarevisited/spring-boot-vs-quarkus-vs-struts-2-a-practical-java-backend-benchmark-96b1f41d669e',
+        external: true,
+      },
+      {
+        label: { en: 'Round 2 code and results (benchmark-natif branch)', fr: 'Code et résultats de la manche 2 (branche benchmark-natif)' },
+        url: 'https://github.com/ErwanLT/java-benchmark/tree/benchmark-natif',
         external: true,
       },
     ],

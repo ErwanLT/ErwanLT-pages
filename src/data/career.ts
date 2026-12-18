@@ -39,7 +39,7 @@ export const roles: CareerRole[] = [
         'Nouvelles fonctionnalités, maintenance, tests unitaires et chiffrage en poker planning.',
       ],
     },
-    stack: ['Java', 'JasperReports'],
+    stack: ['Java', 'JasperReports', 'Spring Boot', 'OpenAPI'],
   },
   {
     start: '2019-06',
@@ -63,7 +63,7 @@ export const roles: CareerRole[] = [
         'Scrum Master suppléant.',
       ],
     },
-    stack: ['Swagger', 'FitNesse'],
+    stack: ['Swagger', 'FitNesse', 'Spring Boot'],
     team: {
       en: '1 PO, 1 tech lead, 6 developers · Scrum, Kanban, SAFe',
       fr: '1 PO, 1 tech lead, 6 développeurs · Scrum, Kanban, SAFe',

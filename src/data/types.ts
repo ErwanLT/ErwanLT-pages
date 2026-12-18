@@ -85,6 +85,12 @@ export interface ProjectBenchmark {
   rows: ProjectBenchmarkRow[];
   /** Display date for the measurement (e.g. "2026-06"). */
   measuredAt: string;
+  /** What the numbers are (conditions, statistic), shown under the table. */
+  note: Localized;
+  /** Where the code and raw results of this round live. */
+  sourceUrl: string;
+  /** Article describing this round, if published. */
+  articleUrl?: string;
 }
 
 /** One node in a repository/domain map. */
@@ -126,7 +132,7 @@ export interface Project {
   /** Headline numbers shown above the project overview. */
   stats?: ProjectStat[];
   /** Benchmark results table (e.g. Java Benchmark). */
-  benchmark?: ProjectBenchmark;
+  benchmarks?: ProjectBenchmark[];
   /** Repository/domain map (e.g. The Falling Whale). */
   repoMap?: ProjectRepoMap;
   technologies: string[];

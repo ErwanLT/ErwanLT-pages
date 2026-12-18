@@ -24,7 +24,6 @@ const videos = sameLang.length > 0 ? sameLang : allVideos;
 const otherVideos = sameLang.length > 0 ? allVideos.filter((video) => video.lang !== lang) : [];
 const mentions = project.mentions ?? [];
 const [leadImage, ...otherImages] = project.gallery ?? [];
-const mediumLink = project.links.find((link) => link.url.includes('medium.com'));
 
 const copy = {
   en: {
@@ -180,22 +179,22 @@ const jsonLd = {
   }
 
   {
-    project.benchmark && (
-      <div class="project-benchmark" aria-label={project.benchmark.caption[lang]}>
+    project.benchmarks?.map((benchmark) => (
+      <div class="project-benchmark" aria-label={benchmark.caption[lang]}>
         <div class="project-benchmark__wrap">
           <table>
-            <caption>{project.benchmark.caption[lang]}</caption>
+            <caption>{benchmark.caption[lang]}</caption>
             <thead>
               <tr>
                 <th scope="col">Framework</th>
-                <th scope="col">{lang === 'en' ? 'Avg. startup' : 'Démarrage moy.'}</th>
-                <th scope="col">{lang === 'en' ? 'Avg. response' : 'Réponse moy.'}</th>
+                <th scope="col">{lang === 'en' ? 'Startup' : 'Démarrage'}</th>
+                <th scope="col">{lang === 'en' ? 'Response' : 'Réponse'}</th>
                 <th scope="col">P95</th>
                 <th scope="col">{lang === 'en' ? 'Artifact size' : 'Taille artefact'}</th>
               </tr>
             </thead>
             <tbody>
-              {project.benchmark.rows.map((row) => (
+              {benchmark.rows.map((row) => (
                 <tr>
                   <th scope="row">{row.framework}</th>
                   <td class:list={{ 'project-benchmark__best': row.best?.includes('startup') }}>{row.startup}</td>
@@ -207,24 +206,23 @@ const jsonLd = {
             </tbody>
           </table>
           <p class="project-benchmark__foot">
-            {lang === 'en'
-              ? 'Same application, same dataset, same JVM. Measured '
-              : 'Même application, même jeu de données, même JVM. Mesures '}
-            <time datetime={project.benchmark.measuredAt}>
-              {new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${project.benchmark.measuredAt}-01`))}
+            {benchmark.note[lang]}{' '}
+            {lang === 'en' ? 'Measured ' : 'Mesures '}
+            <time datetime={benchmark.measuredAt}>
+              {new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${benchmark.measuredAt}-01`))}
             </time>
             {lang === 'en' ? ' — full protocol and limits: ' : ' — protocole complet et limites des résultats : '}
-            <a href={withRef(project.repository)} target="_blank" rel="noopener">{lang === 'en' ? 'the repo' : 'le repo'}</a>
-            {mediumLink && (
+            <a href={withRef(benchmark.sourceUrl)} target="_blank" rel="noopener">{lang === 'en' ? 'the repo' : 'le repo'}</a>
+            {benchmark.articleUrl ? (
               <>
                 {' '}{lang === 'en' ? 'and' : 'et'}{' '}
-                <a href={withRef(mediumLink.url)} target="_blank" rel="noopener">{lang === 'en' ? 'the Medium article' : "l'article Medium"}</a>.
+                <a href={withRef(benchmark.articleUrl)} target="_blank" rel="noopener">{lang === 'en' ? 'the article' : "l'article"}</a>.
               </>
-            )}
+            ) : '.'}
           </p>
         </div>
       </div>
-    )
+    ))
   }
 
   {
